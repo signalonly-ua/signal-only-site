@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:05:06+00:00",
+ "updated": "2026-11-28T22:12:01+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -27,7 +27,10 @@
    "link": "https://t.me/kievavto2/149321",
    "photo": "data/cars/9528.jpg",
    "photos": [
-    "data/cars/9528.jpg"
+    "data/cars/9528.jpg",
+    "data/cars/9528_2.jpg",
+    "data/cars/9528_3.jpg",
+    "data/cars/9528_4.jpg"
    ]
   },
   {
@@ -123,18 +126,6 @@
    "market_usd": 25300,
    "why": "на 15% дешевше за схожі (≈ $25 300)",
    "link": "https://t.me/kievavto2/149136",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2006,
-   "price_usd": 6475,
-   "city": "",
-   "pct": 44,
-   "market_usd": 11550,
-   "why": "на 44% дешевше за схожі (≈ $11 550)",
-   "link": "https://t.me/autobazarivanofrankivsk/43359",
    "photo": "",
    "photos": []
   },
@@ -568,6 +559,20 @@
    "photo": "data/cars/9648.jpg",
    "photos": [
     "data/cars/9648.jpg"
+   ]
+  },
+  {
+   "title": "Peugeot 207",
+   "year": 2008,
+   "price_usd": 4500,
+   "city": "",
+   "pct": 15,
+   "market_usd": 5300,
+   "why": "на 15% дешевше за схожі (≈ $5 300)",
+   "link": "https://t.me/avtobazar_group/221219",
+   "photo": "data/cars/9732.jpg",
+   "photos": [
+    "data/cars/9732.jpg"
    ]
   }
  ]
