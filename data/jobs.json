@@ -1,7 +1,25 @@
 {
- "updated": "2026-11-28T19:10:35+00:00",
+ "updated": "2026-11-28T21:10:35+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Електрик",
+   "city": "Полтава",
+   "district": "",
+   "salary": "від 35 000 грн",
+   "employment": "Повна зайнятість",
+   "date": "2026-11-28T19:29:04+00:00",
+   "link": "https://t.me/rabota_robotaq_vakansiiq/6538"
+  },
+  {
+   "position": "Кухар",
+   "city": "Чернівці",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2026-11-28T19:23:46+00:00",
+   "link": "https://t.me/vakansii_chernovtsy_rabota2/33694"
+  },
   {
    "position": "Менеджер з підтримки клієнтів",
    "city": "Хмельницький",
@@ -163,24 +181,6 @@
    "employment": "Повна зайнятість",
    "date": "2026-11-28T16:01:05+00:00",
    "link": "https://t.me/workua_chernivtsi/65316"
-  },
-  {
-   "position": "Столяр",
-   "city": "Київ",
-   "district": "",
-   "salary": "",
-   "employment": "",
-   "date": "2026-11-28T15:52:43+00:00",
-   "link": "https://t.me/rabota_kieve01/812866"
-  },
-  {
-   "position": "Прибиральник",
-   "city": "Одеса",
-   "district": "",
-   "salary": "від 12 800 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-11-28T15:49:57+00:00",
-   "link": "https://t.me/workua_odesa/81942"
   }
  ]
 }
