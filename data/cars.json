@@ -1,7 +1,24 @@
 {
- "updated": "2026-11-29T10:12:01+00:00",
+ "updated": "2026-11-29T14:12:03+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
+  {
+   "title": "Mercedes-Benz GLE",
+   "year": 2021,
+   "price_usd": 43900,
+   "city": "Київ",
+   "pct": 33,
+   "market_usd": 65500,
+   "why": "на 33% дешевше за схожі (≈ $65 500)",
+   "link": "https://t.me/imperiya_auto/94996",
+   "photo": "data/cars/9817.jpg",
+   "photos": [
+    "data/cars/9817.jpg",
+    "data/cars/9817_2.jpg",
+    "data/cars/9817_3.jpg",
+    "data/cars/9817_4.jpg"
+   ]
+  },
   {
    "title": "BMW 5 Series",
    "year": 2017,
@@ -44,7 +61,10 @@
    "link": "https://t.me/imperiya_auto/94932",
    "photo": "data/cars/9632.jpg",
    "photos": [
-    "data/cars/9632.jpg"
+    "data/cars/9632.jpg",
+    "data/cars/9632_2.jpg",
+    "data/cars/9632_3.jpg",
+    "data/cars/9632_4.jpg"
    ]
   },
   {
@@ -62,17 +82,17 @@
    ]
   },
   {
-   "title": "Toyota Camry",
-   "year": 2018,
-   "price_usd": 17900,
-   "city": "Бориспіль",
-   "pct": 20,
-   "market_usd": 22400,
-   "why": "на 20% дешевше за схожі (≈ $22 400)",
-   "link": "https://t.me/ua_autobazar/78990",
-   "photo": "data/cars/9366.jpg",
+   "title": "Hyundai Sonata",
+   "year": 2016,
+   "price_usd": 8500,
+   "city": "Київ",
+   "pct": 19,
+   "market_usd": 10500,
+   "why": "на 19% дешевше за схожі (≈ $10 500)",
+   "link": "https://t.me/imperiya_auto/94988",
+   "photo": "data/cars/9808.jpg",
    "photos": [
-    "data/cars/9366.jpg"
+    "data/cars/9808.jpg"
    ]
   },
   {
@@ -239,18 +259,6 @@
   {
    "title": "Ford Edge",
    "year": 2016,
-   "price_usd": 11500,
-   "city": "Одеса",
-   "pct": 29,
-   "market_usd": 16200,
-   "why": "на 29% дешевше за схожі (≈ $16 200)",
-   "link": "https://t.me/avtobazar_group/220035",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Ford Edge",
-   "year": 2016,
    "price_usd": 11499,
    "city": "Одеса",
    "pct": 28,
@@ -263,20 +271,6 @@
     "data/cars/9473_2.jpg",
     "data/cars/9473_3.jpg",
     "data/cars/9473_4.jpg"
-   ]
-  },
-  {
-   "title": "Skoda Fabia",
-   "year": 2008,
-   "price_usd": 3900,
-   "city": "Львів",
-   "pct": 26,
-   "market_usd": 5250,
-   "why": "на 26% дешевше за схожі (≈ $5 250)",
-   "link": "https://t.me/GoldCarsLviv/38273",
-   "photo": "data/cars/9321.jpg",
-   "photos": [
-    "data/cars/9321.jpg"
    ]
   },
   {
@@ -322,17 +316,17 @@
    ]
   },
   {
-   "title": "BMW X5",
-   "year": 2016,
-   "price_usd": 21550,
-   "city": "Кривий Ріг",
-   "pct": 20,
-   "market_usd": 26950,
-   "why": "на 20% дешевше за схожі (≈ $26 950)",
-   "link": "https://t.me/vechirnii20/22598",
-   "photo": "data/cars/9359.jpg",
+   "title": "Audi A4",
+   "year": 2015,
+   "price_usd": 10900,
+   "city": "Запоріжжя",
+   "pct": 22,
+   "market_usd": 13950,
+   "why": "на 22% дешевше за схожі (≈ $13 950)",
+   "link": "https://t.me/avto1_zp/18279",
+   "photo": "data/cars/9785.jpg",
    "photos": [
-    "data/cars/9359.jpg"
+    "data/cars/9785.jpg"
    ]
   },
   {
@@ -390,17 +384,17 @@
    ]
   },
   {
-   "title": "Ford Fusion",
-   "year": 2020,
-   "price_usd": 10900,
-   "city": "",
-   "pct": 17,
-   "market_usd": 13150,
-   "why": "на 17% дешевше за схожі (≈ $13 150)",
-   "link": "https://t.me/avtorynok_odesa/22757",
-   "photo": "data/cars/9354.jpg",
+   "title": "Nissan X-Trail",
+   "year": 2017,
+   "price_usd": 13200,
+   "city": "Запоріжжя",
+   "pct": 18,
+   "market_usd": 16100,
+   "why": "на 18% дешевше за схожі (≈ $16 100)",
+   "link": "https://t.me/avto1_zp/18272",
+   "photo": "data/cars/9777.jpg",
    "photos": [
-    "data/cars/9354.jpg"
+    "data/cars/9777.jpg"
    ]
   },
   {
@@ -432,20 +426,6 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2007,
-   "price_usd": 4600,
-   "city": "",
-   "pct": 16,
-   "market_usd": 5500,
-   "why": "на 16% дешевше за схожі (≈ $5 500)",
-   "link": "https://t.me/autobazarlvivua/48434",
-   "photo": "data/cars/9357.jpg",
-   "photos": [
-    "data/cars/9357.jpg"
-   ]
-  },
-  {
    "title": "BMW 5 Series",
    "year": 2018,
    "price_usd": 23000,
@@ -460,17 +440,17 @@
    ]
   },
   {
-   "title": "Jeep Cherokee",
-   "year": 2015,
-   "price_usd": 11500,
-   "city": "Одеса",
-   "pct": 15,
-   "market_usd": 13550,
-   "why": "на 15% дешевше за схожі (≈ $13 550)",
-   "link": "https://t.me/avtobazar_group/220085",
-   "photo": "data/cars/9326.jpg",
+   "title": "Ford Fusion",
+   "year": 2020,
+   "price_usd": 10800,
+   "city": "",
+   "pct": 16,
+   "market_usd": 12850,
+   "why": "на 16% дешевше за схожі (≈ $12 850)",
+   "link": "https://t.me/avtobazar_group/221456",
+   "photo": "data/cars/9778.jpg",
    "photos": [
-    "data/cars/9326.jpg"
+    "data/cars/9778.jpg"
    ]
   },
   {
