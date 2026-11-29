@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:12:03+00:00",
+ "updated": "2026-11-29T22:12:04+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -30,10 +30,7 @@
    "link": "https://t.me/kievavto2/149321",
    "photo": "data/cars/9528.jpg",
    "photos": [
-    "data/cars/9528.jpg",
-    "data/cars/9528_2.jpg",
-    "data/cars/9528_3.jpg",
-    "data/cars/9528_4.jpg"
+    "data/cars/9528.jpg"
    ]
   },
   {
@@ -243,6 +240,23 @@
     "data/cars/9832_2.jpg",
     "data/cars/9832_3.jpg",
     "data/cars/9832_4.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Tiguan",
+   "year": 2012,
+   "price_usd": 8100,
+   "city": "Рівне",
+   "pct": 32,
+   "market_usd": 11900,
+   "why": "на 32% дешевше за схожі (≈ $11 900)",
+   "link": "https://t.me/lutsk_autobazar/33073",
+   "photo": "data/cars/9864.jpg",
+   "photos": [
+    "data/cars/9864.jpg",
+    "data/cars/9864_2.jpg",
+    "data/cars/9864_3.jpg",
+    "data/cars/9864_4.jpg"
    ]
   },
   {
