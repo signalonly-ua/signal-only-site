@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-29T15:37:24+00:00",
+ "updated": "2026-11-29T16:37:23+00:00",
  "news": [
+  {
+   "title": "«Ми думали, що це наша щаслива старість. Потім прийшли і все це відібрали»: історія жінки з Олешок про окупацію",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/uzhhorod/1449619-mi-dumali-so-ce-nasa-sasliva-starist-potim-prijsli-i-vse-ce-vidibrali-istoria-zinki-z-olesok-pro-okupaciu/",
+   "photo": "data/news/8507a425df24.jpg",
+   "date": "2026-11-29"
+  },
   {
    "title": "Найскандальніша спадкоємиця XX століття: як Пеггі Гуггенгайм обдурила Гітлера, врятувала шедеври і відкрила світу геніїв",
    "source": "BBC News Україна",
@@ -17,16 +24,9 @@
   },
   {
    "title": "Українські полярники показали тюленятко, яке народилось поблизу станції «Вернадського»",
-   "source": "Укрінформ",
+   "source": "Укрінформ: суспільство",
    "link": "https://www.ukrinform.ua/rubric-society/4189776-ukrainski-polarniki-pokazali-tulenatko-ake-narodilos-poblizu-stancii-vernadskogo.html",
    "photo": "data/news/deecf01f994b.jpg",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "У Полтавській громаді за тиждень народилося 58 немовлят",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/poltava/1458430-u-poltavskij-gromadi-za-tizden-narodilosa-58-nemovlat/",
-   "photo": "data/news/eb8689e72e50.jpg",
    "date": "2026-11-29"
   }
  ]
