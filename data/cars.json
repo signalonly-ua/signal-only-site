@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:12:01+00:00",
+ "updated": "2026-11-29T06:12:01+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -344,18 +344,6 @@
    "photos": [
     "data/cars/9700.jpg"
    ]
-  },
-  {
-   "title": "Porsche Cayenne",
-   "year": 2014,
-   "price_usd": 16800,
-   "city": "Умань",
-   "pct": 20,
-   "market_usd": 21000,
-   "why": "на 20% дешевше за схожі (≈ $21 000)",
-   "link": "https://t.me/avtobazar_group/219857",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "Volkswagen Golf",
