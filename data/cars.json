@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:12:01+00:00",
+ "updated": "2026-11-29T10:12:01+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -116,18 +116,6 @@
    "photos": [
     "data/cars/9701.jpg"
    ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2017,
-   "price_usd": 21500,
-   "city": "Київ",
-   "pct": 15,
-   "market_usd": 25300,
-   "why": "на 15% дешевше за схожі (≈ $25 300)",
-   "link": "https://t.me/kievavto2/149136",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "Mercedes-Benz GLE",
@@ -249,18 +237,6 @@
    ]
   },
   {
-   "title": "Mitsubishi Lancer",
-   "year": 2007,
-   "price_usd": 4200,
-   "city": "",
-   "pct": 29,
-   "market_usd": 5900,
-   "why": "на 29% дешевше за схожі (≈ $5 900)",
-   "link": "https://t.me/avtosnab_poltava/4354",
-   "photo": "",
-   "photos": []
-  },
-  {
    "title": "Ford Edge",
    "year": 2016,
    "price_usd": 11500,
@@ -346,18 +322,6 @@
    ]
   },
   {
-   "title": "Volkswagen Golf",
-   "year": 2008,
-   "price_usd": 4900,
-   "city": "Харків",
-   "pct": 20,
-   "market_usd": 6100,
-   "why": "на 20% дешевше за схожі (≈ $6 100)",
-   "link": "https://t.me/avto_kh/105654",
-   "photo": "",
-   "photos": []
-  },
-  {
    "title": "BMW X5",
    "year": 2016,
    "price_usd": 21550,
@@ -424,18 +388,6 @@
    "photos": [
     "data/cars/9709.jpg"
    ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2014,
-   "price_usd": 18450,
-   "city": "Львів",
-   "pct": 17,
-   "market_usd": 22250,
-   "why": "на 17% дешевше за схожі (≈ $22 250)",
-   "link": "https://t.me/imperiya_auto/94822",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "Ford Fusion",
