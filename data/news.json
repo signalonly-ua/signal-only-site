@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-29T10:37:25+00:00",
+ "updated": "2026-11-29T11:38:11+00:00",
  "news": [
+  {
+   "title": "Переїхала з Одеси до Кролевця і врятувала бізнес завдяки гранту: історія підприємиці Ольги Толкачової",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/sumy/1458015-pereihala-z-odesi-do-krolevca-i-vratuvala-biznes-zavdaki-grantu-istoria-pidpriemici-olgi-tolkacovoi/",
+   "photo": "data/news/f9f6cbc21046.jpg",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Українські полярники показали тюленятко, яке народилось поблизу станції «Вернадського»",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4189776-ukrainski-polarniki-pokazali-tulenatko-ake-narodilos-poblizu-stancii-vernadskogo.html",
+   "photo": "data/news/deecf01f994b.jpg",
+   "date": "2026-11-29"
+  },
   {
    "title": "У Полтавській громаді за тиждень народилося 58 немовлят",
    "source": "Суспільне",
@@ -14,13 +28,6 @@
    "link": "https://www.ukrinform.ua/rubric-world/4189659-bila-kritu-u-mori-vratuvali-ponad-900-migrantiv.html",
    "photo": "data/news/fdc92d9661c8.jpg",
    "date": "2026-11-29"
-  },
-  {
-   "title": "Україна вперше вручила міжнародну кінонагороду Free World Award - Bird of Freedom from Ukraine",
-   "source": "Укрінформ: культура",
-   "link": "https://www.ukrinform.ua/rubric-culture/4189507-ukraina-vperse-vrucila-miznarodnu-kinonagorodu-free-world-award-bird-of-freedom-from-ukraine.html",
-   "photo": "data/news/0582bc6a2d9e.jpg",
-   "date": "2026-11-28"
   }
  ]
 }
