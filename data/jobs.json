@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-29T21:10:34+00:00",
+ "updated": "2026-11-29T23:10:34+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Адміністратор",
+   "city": "Київ",
+   "district": "Дарницький р-н",
+   "salary": "від 25 000 грн",
+   "employment": "Позмінно (2/2)",
+   "date": "2026-11-29T21:34:21+00:00",
+   "link": "https://t.me/beejob_kyiv/9885"
+  },
   {
    "position": "Вантажник",
    "city": "Полтава",
@@ -172,15 +181,6 @@
    "employment": "Повна зайнятість",
    "date": "2026-11-29T16:13:13+00:00",
    "link": "https://t.me/workua_kharkiv/73554"
-  },
-  {
-   "position": "Бухгалтер",
-   "city": "Київ",
-   "district": "Голосіївський р-н",
-   "salary": "від 35 000 грн",
-   "employment": "",
-   "date": "2026-11-29T16:07:46+00:00",
-   "link": "https://t.me/kiev_rabota_podrabotka/42370"
   }
  ]
 }
