@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-29T19:37:23+00:00",
+ "updated": "2026-11-29T20:37:23+00:00",
  "news": [
+  {
+   "title": "Щасливий шлюб і старіння: вчені виявили несподіваний зв’язок",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/shchaslyvyy-shliub-i-starinnia-vcheni-vyiavyly-nespodivanyy-zviazok-3230223.html",
+   "photo": "data/news/930e1c615bbd.jpg",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Час щось змінювати. Чотири типи стосунків, що зайшли в глухий кут, і як їх врятувати",
+   "source": "NV",
+   "link": "https://nv.ua/ukr/blogs/poradi-psihologa-param-4-tipi-bezperspektivnih-stosunkiv-i-yak-jih-vipraviti-50663269.html",
+   "photo": "data/news/f459249614a3.jpg",
+   "date": "2026-11-29"
+  },
   {
    "title": "Чотири голи та драма з VAR: \"Арсенал\" врятувався від поразки у суперматчі з \"Манчестер Сіті\"",
    "source": "РБК-Україна",
@@ -13,20 +27,6 @@
    "source": "Mezha",
    "link": "https://mezha.ua/news/koristuvach-viyaviv-plavlennya-rtx-5090-cherez-monitor-yakosti-povitrya-317689/",
    "photo": "data/news/663707f5c38b.jpg",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "«Ми думали, що це наша щаслива старість. Потім прийшли і все це відібрали»: історія жінки з Олешків про окупацію",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/uzhhorod/1449619-mi-dumali-so-ce-nasa-sasliva-starist-potim-prijsli-i-vse-ce-vidibrali-istoria-zinki-z-olesok-pro-okupaciu/",
-   "photo": "data/news/8507a425df24.jpg",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Найскандальніша спадкоємиця XX століття: як Пеггі Гуггенгайм обдурила Гітлера, врятувала шедеври і відкрила світу геніїв",
-   "source": "BBC News Україна",
-   "link": "https://www.bbc.com/ukrainian/articles/cv98xwn7p2n4o?at_medium=RSS&at_campaign=rss",
-   "photo": "data/news/6c6a9c65640f.jpg",
    "date": "2026-11-29"
   }
  ]
