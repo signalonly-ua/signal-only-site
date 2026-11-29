@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:12:03+00:00",
+ "updated": "2026-11-29T18:12:03+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -17,20 +17,6 @@
     "data/cars/9817_2.jpg",
     "data/cars/9817_3.jpg",
     "data/cars/9817_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2017,
-   "price_usd": 18500,
-   "city": "Київ",
-   "pct": 27,
-   "market_usd": 25350,
-   "why": "на 27% дешевше за схожі (≈ $25 350)",
-   "link": "https://t.me/kievavto2/149212",
-   "photo": "data/cars/9399.jpg",
-   "photos": [
-    "data/cars/9399.jpg"
    ]
   },
   {
@@ -61,10 +47,7 @@
    "link": "https://t.me/imperiya_auto/94932",
    "photo": "data/cars/9632.jpg",
    "photos": [
-    "data/cars/9632.jpg",
-    "data/cars/9632_2.jpg",
-    "data/cars/9632_3.jpg",
-    "data/cars/9632_4.jpg"
+    "data/cars/9632.jpg"
    ]
   },
   {
@@ -96,34 +79,6 @@
    ]
   },
   {
-   "title": "Mazda CX-30",
-   "year": 2021,
-   "price_usd": 16800,
-   "city": "Київ",
-   "pct": 18,
-   "market_usd": 20500,
-   "why": "на 18% дешевше за схожі (≈ $20 500)",
-   "link": "https://t.me/kievavto2/149222",
-   "photo": "data/cars/9416.jpg",
-   "photos": [
-    "data/cars/9416.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz C-Class",
-   "year": 2015,
-   "price_usd": 14500,
-   "city": "Біла Церква",
-   "pct": 16,
-   "market_usd": 17250,
-   "why": "на 16% дешевше за схожі (≈ $17 250)",
-   "link": "https://t.me/imperiya_auto_bila_ts/12223",
-   "photo": "data/cars/9398.jpg",
-   "photos": [
-    "data/cars/9398.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Touareg",
    "year": 2018,
    "price_usd": 34490,
@@ -135,6 +90,23 @@
    "photo": "data/cars/9701.jpg",
    "photos": [
     "data/cars/9701.jpg"
+   ]
+  },
+  {
+   "title": "Opel Insignia",
+   "year": 2010,
+   "price_usd": 3250,
+   "city": "",
+   "pct": 55,
+   "market_usd": 7200,
+   "why": "на 55% дешевше за схожі (≈ $7 200)",
+   "link": "https://t.me/ua_autobazar/79142",
+   "photo": "data/cars/9828.jpg",
+   "photos": [
+    "data/cars/9828.jpg",
+    "data/cars/9828_2.jpg",
+    "data/cars/9828_3.jpg",
+    "data/cars/9828_4.jpg"
    ]
   },
   {
@@ -254,6 +226,23 @@
     "data/cars/9644_2.jpg",
     "data/cars/9644_3.jpg",
     "data/cars/9644_4.jpg"
+   ]
+  },
+  {
+   "title": "Mitsubishi Lancer",
+   "year": 2007,
+   "price_usd": 3900,
+   "city": "",
+   "pct": 32,
+   "market_usd": 5750,
+   "why": "на 32% дешевше за схожі (≈ $5 750)",
+   "link": "https://t.me/autobazarlvivua/48531",
+   "photo": "data/cars/9832.jpg",
+   "photos": [
+    "data/cars/9832.jpg",
+    "data/cars/9832_2.jpg",
+    "data/cars/9832_3.jpg",
+    "data/cars/9832_4.jpg"
    ]
   },
   {
@@ -395,20 +384,6 @@
    "photo": "data/cars/9777.jpg",
    "photos": [
     "data/cars/9777.jpg"
-   ]
-  },
-  {
-   "title": "Mazda CX-5",
-   "year": 2015,
-   "price_usd": 11200,
-   "city": "Кременчук",
-   "pct": 17,
-   "market_usd": 13500,
-   "why": "на 17% дешевше за схожі (≈ $13 500)",
-   "link": "https://t.me/avtobazar_group/220229",
-   "photo": "data/cars/9404.jpg",
-   "photos": [
-    "data/cars/9404.jpg"
    ]
   },
   {
