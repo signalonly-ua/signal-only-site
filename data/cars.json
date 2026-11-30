@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:14:13+00:00",
+ "updated": "2026-11-30T15:14:14+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -34,20 +34,6 @@
     "data/cars/9932_2.jpg",
     "data/cars/9932_3.jpg",
     "data/cars/9932_4.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2018,
-   "price_usd": 34000,
-   "city": "Київ",
-   "pct": 27,
-   "market_usd": 46600,
-   "why": "на 27% дешевше за схожі (≈ $46 600)",
-   "link": "https://t.me/kievavto2/149321",
-   "photo": "data/cars/9528.jpg",
-   "photos": [
-    "data/cars/9528.jpg"
    ]
   },
   {
@@ -138,20 +124,20 @@
    ]
   },
   {
-   "title": "Mercedes-Benz GLE",
-   "year": 2019,
-   "price_usd": 23000,
-   "city": "Львів",
-   "pct": 42,
-   "market_usd": 39650,
-   "why": "на 42% дешевше за схожі (≈ $39 650)",
-   "link": "https://t.me/GoldCarsLviv/38336",
-   "photo": "data/cars/9518.jpg",
+   "title": "BMW X5",
+   "year": 2015,
+   "price_usd": 11100,
+   "city": "",
+   "pct": 51,
+   "market_usd": 22650,
+   "why": "на 51% дешевше за схожі (≈ $22 650)",
+   "link": "https://t.me/robota_in_uzhgorod/26562",
+   "photo": "data/cars/9936.jpg",
    "photos": [
-    "data/cars/9518.jpg",
-    "data/cars/9518_2.jpg",
-    "data/cars/9518_3.jpg",
-    "data/cars/9518_4.jpg"
+    "data/cars/9936.jpg",
+    "data/cars/9936_2.jpg",
+    "data/cars/9936_3.jpg",
+    "data/cars/9936_4.jpg"
    ]
   },
   {
@@ -190,19 +176,19 @@
   },
   {
    "title": "BMW X5",
-   "year": 2012,
-   "price_usd": 10800,
-   "city": "Луцьк",
+   "year": 2006,
+   "price_usd": 7100,
+   "city": "",
    "pct": 35,
-   "market_usd": 16600,
-   "why": "на 35% дешевше за схожі (≈ $16 600)",
-   "link": "https://t.me/lutsk_autobazar/33064",
-   "photo": "data/cars/9511.jpg",
+   "market_usd": 10900,
+   "why": "на 35% дешевше за схожі (≈ $10 900)",
+   "link": "https://t.me/autobazar_nikolaev/41726",
+   "photo": "data/cars/9944.jpg",
    "photos": [
-    "data/cars/9511.jpg",
-    "data/cars/9511_2.jpg",
-    "data/cars/9511_3.jpg",
-    "data/cars/9511_4.jpg"
+    "data/cars/9944.jpg",
+    "data/cars/9944_2.jpg",
+    "data/cars/9944_3.jpg",
+    "data/cars/9944_4.jpg"
    ]
   },
   {
@@ -257,17 +243,20 @@
    ]
   },
   {
-   "title": "Audi A8",
-   "year": 2012,
-   "price_usd": 11499,
+   "title": "Renault Megane",
+   "year": 2009,
+   "price_usd": 3600,
    "city": "",
-   "pct": 23,
-   "market_usd": 14950,
-   "why": "на 23% дешевше за схожі (≈ $14 950)",
-   "link": "https://t.me/ua_autobazar/79064",
-   "photo": "data/cars/9548.jpg",
+   "pct": 29,
+   "market_usd": 5050,
+   "why": "на 29% дешевше за схожі (≈ $5 050)",
+   "link": "https://t.me/autobazar_zp/44389",
+   "photo": "data/cars/9980.jpg",
    "photos": [
-    "data/cars/9548.jpg"
+    "data/cars/9980.jpg",
+    "data/cars/9980_2.jpg",
+    "data/cars/9980_3.jpg",
+    "data/cars/9980_4.jpg"
    ]
   },
   {
@@ -395,20 +384,6 @@
    ]
   },
   {
-   "title": "Volkswagen Tiguan",
-   "year": 2011,
-   "price_usd": 9000,
-   "city": "Запоріжжя",
-   "pct": 17,
-   "market_usd": 10850,
-   "why": "на 17% дешевше за схожі (≈ $10 850)",
-   "link": "https://t.me/avto1_zp/18158",
-   "photo": "data/cars/9497.jpg",
-   "photos": [
-    "data/cars/9497.jpg"
-   ]
-  },
-  {
    "title": "BMW X5",
    "year": 2022,
    "price_usd": 44500,
@@ -421,6 +396,18 @@
    "photos": [
     "data/cars/9902.jpg"
    ]
+  },
+  {
+   "title": "Mazda 3",
+   "year": 2017,
+   "price_usd": 10900,
+   "city": "",
+   "pct": 17,
+   "market_usd": 13150,
+   "why": "на 17% дешевше за схожі (≈ $13 150)",
+   "link": "https://t.me/metra_avto/8198",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "BMW 5 Series",

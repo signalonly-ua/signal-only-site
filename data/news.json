@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:37:27+00:00",
+ "updated": "2026-11-30T15:37:24+00:00",
  "news": [
   {
    "title": "Ірина Федишин розчулилася через звернення українців до Зеленського: \"Найбільшу нагороду я вже маю\"",
@@ -16,17 +16,17 @@
    "date": "2026-11-30"
   },
   {
-   "title": "У Черкасах протягом тижня народилося 31 немовля",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/cherkasy/1459138-u-cerkasah-protagom-tizna-narodilosa-31-nemovla/",
-   "photo": "data/news/b6fb2572d7b4.jpg",
-   "date": "2026-11-30"
-  },
-  {
    "title": "Навіть Алькарас не врятував Іспанію: Італія вчетверте поспіль виграла Кубок Девіса",
    "source": "РБК-Україна",
    "link": "https://sport.rbc.ua/rus/tennis/navit-alkaras-vryatuvav-ispaniyu-italiya-1795991007.html",
    "photo": "data/news/95c39697b794.jpg",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Щасливий шлюб і старіння: вчені виявили несподіваний зв’язок",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/shchaslyvyy-shliub-i-starinnia-vcheni-vyiavyly-nespodivanyy-zviazok-3230223.html",
+   "photo": "data/news/930e1c615bbd.jpg",
    "date": "2026-11-29"
   }
  ]
