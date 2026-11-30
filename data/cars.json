@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:14:11+00:00",
+ "updated": "2026-11-30T07:14:12+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -189,23 +189,6 @@
     "data/cars/9511_2.jpg",
     "data/cars/9511_3.jpg",
     "data/cars/9511_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2000,
-   "price_usd": 3699,
-   "city": "",
-   "pct": 34,
-   "market_usd": 5600,
-   "why": "на 34% дешевше за схожі (≈ $5 600)",
-   "link": "https://t.me/ua_autobazar/79016",
-   "photo": "data/cars/9435.jpg",
-   "photos": [
-    "data/cars/9435.jpg",
-    "data/cars/9435_2.jpg",
-    "data/cars/9435_3.jpg",
-    "data/cars/9435_4.jpg"
    ]
   },
   {
