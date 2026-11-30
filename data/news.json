@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-30T12:37:24+00:00",
+ "updated": "2026-11-30T13:37:23+00:00",
  "news": [
+  {
+   "title": "Гол-шедевр не врятував: \"Кудрівка\" влаштувала \"Харкову\" драматичну розв'язку в УПЛ (відео)",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/football/gol-shedevr-vryatuvav-kudrivka-vlashtuvala-1796044773.html",
+   "photo": "data/news/30c2573c4f90.jpg",
+   "date": "2026-11-30"
+  },
   {
    "title": "У Черкасах протягом тижня народилося 31 немовля",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/other/shchaslyvyy-shliub-i-starinnia-vcheni-vyiavyly-nespodivanyy-zviazok-3230223.html",
    "photo": "data/news/930e1c615bbd.jpg",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Чотири голи та драма з VAR: \"Арсенал\" врятувався від поразки у суперматчі з \"Манчестер Сіті\"",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/football/chotiri-goli-ta-drama-var-arsenal-vryatuvavsya-1795980030.html",
-   "photo": "data/news/33d38a2258c8.jpg",
    "date": "2026-11-29"
   }
  ]
