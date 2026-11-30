@@ -1,13 +1,6 @@
 {
- "updated": "2026-11-30T04:37:22+00:00",
+ "updated": "2026-11-30T05:37:40+00:00",
  "news": [
-  {
-   "title": "Навіть Алькарас не врятував Іспанію: Італія вчетверте поспіль виграла Кубок Девіса",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/tennis/navit-alkaras-vryatuvav-ispaniyu-italiya-1795991007.html",
-   "photo": "data/news/95c39697b794.jpg",
-   "date": "2026-11-29"
-  },
   {
    "title": "Щасливий шлюб і старіння: вчені виявили несподіваний зв’язок",
    "source": "ТСН",
@@ -27,6 +20,13 @@
    "source": "РБК-Україна",
    "link": "https://sport.rbc.ua/rus/football/chotiri-goli-ta-drama-var-arsenal-vryatuvavsya-1795980030.html",
    "photo": "data/news/33d38a2258c8.jpg",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Користувач виявив плавлення RTX 5090 через кімнатний монітор якості повітря, однак врятувати відеокарту вже не вдалося",
+   "source": "Mezha",
+   "link": "https://mezha.ua/news/koristuvach-viyaviv-plavlennya-rtx-5090-cherez-monitor-yakosti-povitrya-317689/",
+   "photo": "data/news/663707f5c38b.jpg",
    "date": "2026-11-29"
   }
  ]
