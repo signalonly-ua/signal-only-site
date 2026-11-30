@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:14:12+00:00",
+ "updated": "2026-11-30T11:14:13+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -17,6 +17,23 @@
     "data/cars/9817_2.jpg",
     "data/cars/9817_3.jpg",
     "data/cars/9817_4.jpg"
+   ]
+  },
+  {
+   "title": "Audi Q7",
+   "year": 2012,
+   "price_usd": 10500,
+   "city": "Київ",
+   "pct": 33,
+   "market_usd": 15650,
+   "why": "на 33% дешевше за схожі (≈ $15 650)",
+   "link": "https://t.me/kievavto2/149623",
+   "photo": "data/cars/9932.jpg",
+   "photos": [
+    "data/cars/9932.jpg",
+    "data/cars/9932_2.jpg",
+    "data/cars/9932_3.jpg",
+    "data/cars/9932_4.jpg"
    ]
   },
   {
@@ -45,6 +62,20 @@
    "photo": "data/cars/9632.jpg",
    "photos": [
     "data/cars/9632.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz GLC-Class",
+   "year": 2018,
+   "price_usd": 22700,
+   "city": "Київ",
+   "pct": 24,
+   "market_usd": 29850,
+   "why": "на 24% дешевше за схожі (≈ $29 850)",
+   "link": "https://t.me/kievavto2/149588",
+   "photo": "data/cars/9887.jpg",
+   "photos": [
+    "data/cars/9887.jpg"
    ]
   },
   {
@@ -141,23 +172,6 @@
    ]
   },
   {
-   "title": "Mitsubishi Outlander",
-   "year": 2008,
-   "price_usd": 5500,
-   "city": "",
-   "pct": 39,
-   "market_usd": 9000,
-   "why": "на 39% дешевше за схожі (≈ $9 000)",
-   "link": "https://t.me/KievavtoSale/18515",
-   "photo": "data/cars/9477.jpg",
-   "photos": [
-    "data/cars/9477.jpg",
-    "data/cars/9477_2.jpg",
-    "data/cars/9477_3.jpg",
-    "data/cars/9477_4.jpg"
-   ]
-  },
-  {
    "title": "Audi A4",
    "year": 2001,
    "price_usd": 2700,
@@ -240,23 +254,6 @@
     "data/cars/9864_2.jpg",
     "data/cars/9864_3.jpg",
     "data/cars/9864_4.jpg"
-   ]
-  },
-  {
-   "title": "Ford Edge",
-   "year": 2016,
-   "price_usd": 11499,
-   "city": "Одеса",
-   "pct": 28,
-   "market_usd": 15950,
-   "why": "на 28% дешевше за схожі (≈ $15 950)",
-   "link": "https://t.me/avtobazar_group/220526",
-   "photo": "data/cars/9473.jpg",
-   "photos": [
-    "data/cars/9473.jpg",
-    "data/cars/9473_2.jpg",
-    "data/cars/9473_3.jpg",
-    "data/cars/9473_4.jpg"
    ]
   },
   {
@@ -356,6 +353,20 @@
    ]
   },
   {
+   "title": "Skoda Fabia",
+   "year": 2011,
+   "price_usd": 3850,
+   "city": "Кропивницький",
+   "pct": 19,
+   "market_usd": 4750,
+   "why": "на 19% дешевше за схожі (≈ $4 750)",
+   "link": "https://t.me/autoexpert_kropyvnytskyi/5373",
+   "photo": "data/cars/9888.jpg",
+   "photos": [
+    "data/cars/9888.jpg"
+   ]
+  },
+  {
    "title": "BMW 5 Series",
    "year": 1996,
    "price_usd": 3400,
@@ -398,6 +409,20 @@
    ]
   },
   {
+   "title": "BMW X5",
+   "year": 2022,
+   "price_usd": 44500,
+   "city": "Луцьк",
+   "pct": 17,
+   "market_usd": 53600,
+   "why": "на 17% дешевше за схожі (≈ $53 600)",
+   "link": "https://t.me/avto_lutsk1/8690",
+   "photo": "data/cars/9902.jpg",
+   "photos": [
+    "data/cars/9902.jpg"
+   ]
+  },
+  {
    "title": "BMW 5 Series",
    "year": 2018,
    "price_usd": 23000,
@@ -424,6 +449,18 @@
    "photos": [
     "data/cars/9778.jpg"
    ]
+  },
+  {
+   "title": "Toyota RAV4",
+   "year": 2017,
+   "price_usd": 17990,
+   "city": "",
+   "pct": 16,
+   "market_usd": 21400,
+   "why": "на 16% дешевше за схожі (≈ $21 400)",
+   "link": "https://t.me/autofocus_ua_tg/72371",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "Audi A8",
@@ -465,6 +502,20 @@
    "photo": "data/cars/9732.jpg",
    "photos": [
     "data/cars/9732.jpg"
+   ]
+  },
+  {
+   "title": "Nissan Rogue",
+   "year": 2021,
+   "price_usd": 16990,
+   "city": "Запоріжжя",
+   "pct": 15,
+   "market_usd": 20000,
+   "why": "на 15% дешевше за схожі (≈ $20 000)",
+   "link": "https://t.me/topavtozp/36244",
+   "photo": "data/cars/9899.jpg",
+   "photos": [
+    "data/cars/9899.jpg"
    ]
   }
  ]
