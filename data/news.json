@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01T17:37:46+00:00",
+ "updated": "2026-12-01T18:37:27+00:00",
  "news": [
+  {
+   "title": "«Крило зламане, кістка стирчала»: на Чернігівщині врятували травмованого лебедя й передадуть його на лікування до Києва",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/chernihiv/1460002-krilo-zlamane-kistka-stircala-na-cernigivsini-vratuvali-travmovanogo-lebeda-j-peredadut-jogo-na-likuvanna-do-kieva/",
+   "photo": "data/news/76897df94f1c.jpg",
+   "date": "2026-12-01"
+  },
   {
    "title": "Історії про стійкість української енергетики: два проєкти ДТЕК претендують на нагороди Epica Awards 2026",
    "source": "РБК-Україна",
@@ -20,13 +27,6 @@
    "source": "Укрінформ: культура",
    "link": "https://www.ukrinform.ua/rubric-culture/4190428-ukrainska-stricka-ostannij-prometej-donbasu-zdobula-nagorodu-na-kinofestivali-u-moldovi.html",
    "photo": "data/news/6834fa29aad2.jpg",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Виявили пухлину: у Львові медики врятували 62-річному пацієнту єдину нирку",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/lviv/1459765-viavili-puhlinu-u-lvovi-mediki-vratuvali-62-ricnomu-pacientu-edinu-nirku/",
-   "photo": "data/news/80b52516d833.jpg",
    "date": "2026-12-01"
   }
  ]
