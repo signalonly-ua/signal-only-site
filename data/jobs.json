@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-01T21:10:34+00:00",
+ "updated": "2026-12-01T23:10:34+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Оператор call-центру",
+   "city": "Віддалено",
+   "district": "",
+   "salary": "від 8 800 грн",
+   "employment": "Повна зайнятість · Неповна / підробіток · Позмінно · Віддалено",
+   "date": "2026-12-01T21:23:43+00:00",
+   "link": "https://t.me/robotaua_now_remote/142599"
+  },
   {
    "position": "Бариста",
    "city": "Київ",
@@ -172,15 +181,6 @@
    "employment": "",
    "date": "2026-12-01T18:04:46+00:00",
    "link": "https://t.me/kharkov_robota_vakansiiq/43086"
-  },
-  {
-   "position": "Адміністратор",
-   "city": "Київ",
-   "district": "Солом'янський р-н",
-   "salary": "від 26 350 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-01T18:01:49+00:00",
-   "link": "https://t.me/workua_kyiv/93204"
   }
  ]
 }
