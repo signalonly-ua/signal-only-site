@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01T13:37:27+00:00",
+ "updated": "2026-12-01T14:37:24+00:00",
  "news": [
+  {
+   "title": "Документальна стрічка Останній Прометей Донбасу про працівників Курахівської ТЕС отримала нагороду в Молдові",
+   "source": "NV",
+   "link": "https://nv.ua/ukr/kultura/ostanniy-prometey-donbasu-nagoroda-na-moldox-za-film-pro-kurahivsku-tes-50664204.html",
+   "photo": "data/news/825669efdedd.jpg",
+   "date": "2026-12-01"
+  },
   {
    "title": "У перинатальному центрі Херсона протягом листопада народились четверо хлопчиків",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/lviv/1459765-viavili-puhlinu-u-lvovi-mediki-vratuvali-62-ricnomu-pacientu-edinu-nirku/",
    "photo": "data/news/80b52516d833.jpg",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Карма винагородить три знаки Зодіаку в грудні 2026 року",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/astrology/goroskop-na-gruden-2026-roku-karma-vinagorodit-ci-znaki-zodiaku-13576716.html",
-   "photo": "data/news/fc5f598b8d76.jpg",
    "date": "2026-12-01"
   }
  ]
