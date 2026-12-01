@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:14:16+00:00",
+ "updated": "2026-12-01T07:14:16+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -305,20 +305,6 @@
    ]
   },
   {
-   "title": "Skoda Octavia",
-   "year": 2006,
-   "price_usd": 4200,
-   "city": "Луцьк",
-   "pct": 23,
-   "market_usd": 5450,
-   "why": "на 23% дешевше за схожі (≈ $5 450)",
-   "link": "https://t.me/avtobazar_group/220848",
-   "photo": "data/cars/9601.jpg",
-   "photos": [
-    "data/cars/9601.jpg"
-   ]
-  },
-  {
    "title": "Mercedes-Benz GLE",
    "year": 2017,
    "price_usd": 24000,
@@ -331,6 +317,18 @@
    "photos": [
     "data/cars/9700.jpg"
    ]
+  },
+  {
+   "title": "Skoda Octavia",
+   "year": 2006,
+   "price_usd": 4200,
+   "city": "Запоріжжя",
+   "pct": 22,
+   "market_usd": 5400,
+   "why": "на 22% дешевше за схожі (≈ $5 400)",
+   "link": "https://t.me/avto1_zp/18235",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "Audi A4",
