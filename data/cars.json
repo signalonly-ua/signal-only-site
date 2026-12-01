@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:14:16+00:00",
+ "updated": "2026-12-01T11:14:17+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -34,20 +34,6 @@
     "data/cars/9932_2.jpg",
     "data/cars/9932_3.jpg",
     "data/cars/9932_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2016,
-   "price_usd": 20000,
-   "city": "Київ",
-   "pct": 24,
-   "market_usd": 26300,
-   "why": "на 24% дешевше за схожі (≈ $26 300)",
-   "link": "https://t.me/imperiya_auto/94932",
-   "photo": "data/cars/9632.jpg",
-   "photos": [
-    "data/cars/9632.jpg"
    ]
   },
   {
@@ -291,6 +277,32 @@
    ]
   },
   {
+   "title": "Ford Edge",
+   "year": 2016,
+   "price_usd": 10999,
+   "city": "Одеса",
+   "pct": 31,
+   "market_usd": 15950,
+   "why": "на 31% дешевше за схожі (≈ $15 950)",
+   "link": "https://t.me/avtobazar_group/222269",
+   "photo": "data/cars/10103.jpg",
+   "photos": [
+    "data/cars/10103.jpg"
+   ]
+  },
+  {
+   "title": "MINI Cooper",
+   "year": 2013,
+   "price_usd": 7540,
+   "city": "Харків",
+   "pct": 31,
+   "market_usd": 10950,
+   "why": "на 31% дешевше за схожі (≈ $10 950)",
+   "link": "https://t.me/autoparkua4/85293",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Renault Megane",
    "year": 2009,
    "price_usd": 3600,
@@ -359,6 +371,20 @@
    ]
   },
   {
+   "title": "Mitsubishi Lancer",
+   "year": 2006,
+   "price_usd": 3490,
+   "city": "",
+   "pct": 22,
+   "market_usd": 4450,
+   "why": "на 22% дешевше за схожі (≈ $4 450)",
+   "link": "https://t.me/autofocus_ua_tg/72518",
+   "photo": "data/cars/10146.jpg",
+   "photos": [
+    "data/cars/10146.jpg"
+   ]
+  },
+  {
    "title": "Toyota Land Cruiser",
    "year": 2013,
    "price_usd": 23500,
@@ -370,20 +396,6 @@
    "photo": "data/cars/10077.jpg",
    "photos": [
     "data/cars/10077.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q7",
-   "year": 2020,
-   "price_usd": 31000,
-   "city": "Одеса",
-   "pct": 19,
-   "market_usd": 38250,
-   "why": "на 19% дешевше за схожі (≈ $38 250)",
-   "link": "https://t.me/kievavto2/149409",
-   "photo": "data/cars/9633.jpg",
-   "photos": [
-    "data/cars/9633.jpg"
    ]
   },
   {
@@ -455,6 +467,20 @@
    "photos": []
   },
   {
+   "title": "Toyota Land Cruiser Prado",
+   "year": 2019,
+   "price_usd": 33000,
+   "city": "Дніпро",
+   "pct": 18,
+   "market_usd": 40250,
+   "why": "на 18% дешевше за схожі (≈ $40 250)",
+   "link": "https://t.me/kievavto2/149689",
+   "photo": "data/cars/10143.jpg",
+   "photos": [
+    "data/cars/10143.jpg"
+   ]
+  },
+  {
    "title": "BMW X5",
    "year": 2022,
    "price_usd": 44500,
@@ -479,20 +505,6 @@
    "link": "https://t.me/metra_avto/8198",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2018,
-   "price_usd": 23000,
-   "city": "Кропивницький",
-   "pct": 16,
-   "market_usd": 27400,
-   "why": "на 16% дешевше за схожі (≈ $27 400)",
-   "link": "https://t.me/kievavto2/149400",
-   "photo": "data/cars/9621.jpg",
-   "photos": [
-    "data/cars/9621.jpg"
-   ]
   },
   {
    "title": "Ford Fusion",
@@ -531,20 +543,6 @@
    "link": "https://t.me/autoparkua4/85288",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Audi A8",
-   "year": 2011,
-   "price_usd": 12600,
-   "city": "",
-   "pct": 15,
-   "market_usd": 14800,
-   "why": "на 15% дешевше за схожі (≈ $14 800)",
-   "link": "https://t.me/autobazarchernihivua/35842",
-   "photo": "data/cars/9611.jpg",
-   "photos": [
-    "data/cars/9611.jpg"
-   ]
   },
   {
    "title": "Mitsubishi Lancer",
