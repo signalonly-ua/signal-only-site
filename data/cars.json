@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:14:17+00:00",
+ "updated": "2026-12-01T15:14:18+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -37,6 +37,20 @@
    ]
   },
   {
+   "title": "Mercedes-Benz GLE",
+   "year": 2022,
+   "price_usd": 56000,
+   "city": "Київ",
+   "pct": 25,
+   "market_usd": 74650,
+   "why": "на 25% дешевше за схожі (≈ $74 650)",
+   "link": "https://t.me/kievavto2/149721",
+   "photo": "data/cars/10203.jpg",
+   "photos": [
+    "data/cars/10203.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz GLC-Class",
    "year": 2018,
    "price_usd": 22700,
@@ -48,20 +62,6 @@
    "photo": "data/cars/9887.jpg",
    "photos": [
     "data/cars/9887.jpg"
-   ]
-  },
-  {
-   "title": "Porsche Panamera",
-   "year": 2017,
-   "price_usd": 35000,
-   "city": "Київ",
-   "pct": 22,
-   "market_usd": 44850,
-   "why": "на 22% дешевше за схожі (≈ $44 850)",
-   "link": "https://t.me/kievavto2/149432",
-   "photo": "data/cars/9651.jpg",
-   "photos": [
-    "data/cars/9651.jpg"
    ]
   },
   {
@@ -79,20 +79,6 @@
    ]
   },
   {
-   "title": "Volkswagen Touareg",
-   "year": 2018,
-   "price_usd": 34490,
-   "city": "Київ",
-   "pct": 16,
-   "market_usd": 41050,
-   "why": "на 16% дешевше за схожі (≈ $41 050)",
-   "link": "https://t.me/autofocus_ua_tg/72161",
-   "photo": "data/cars/9701.jpg",
-   "photos": [
-    "data/cars/9701.jpg"
-   ]
-  },
-  {
    "title": "Opel Insignia",
    "year": 2010,
    "price_usd": 3250,
@@ -107,6 +93,23 @@
     "data/cars/9828_2.jpg",
     "data/cars/9828_3.jpg",
     "data/cars/9828_4.jpg"
+   ]
+  },
+  {
+   "title": "Mazda 3",
+   "year": 2007,
+   "price_usd": 2600,
+   "city": "",
+   "pct": 54,
+   "market_usd": 5650,
+   "why": "на 54% дешевше за схожі (≈ $5 650)",
+   "link": "https://t.me/autobazarvinnytsia/45757",
+   "photo": "data/cars/10188.jpg",
+   "photos": [
+    "data/cars/10188.jpg",
+    "data/cars/10188_2.jpg",
+    "data/cars/10188_3.jpg",
+    "data/cars/10188_4.jpg"
    ]
   },
   {
@@ -161,20 +164,20 @@
    ]
   },
   {
-   "title": "BMW 7 Series",
-   "year": 1999,
-   "price_usd": 3300,
-   "city": "",
-   "pct": 40,
-   "market_usd": 5500,
-   "why": "на 40% дешевше за схожі (≈ $5 500)",
-   "link": "https://t.me/autobazarlvivua/48510",
-   "photo": "data/cars/9645.jpg",
+   "title": "Volkswagen Touareg",
+   "year": 2018,
+   "price_usd": 25000,
+   "city": "Черкаси",
+   "pct": 38,
+   "market_usd": 40300,
+   "why": "на 38% дешевше за схожі (≈ $40 300)",
+   "link": "https://t.me/a1_in_ua/7165",
+   "photo": "data/cars/10206.jpg",
    "photos": [
-    "data/cars/9645.jpg",
-    "data/cars/9645_2.jpg",
-    "data/cars/9645_3.jpg",
-    "data/cars/9645_4.jpg"
+    "data/cars/10206.jpg",
+    "data/cars/10206_2.jpg",
+    "data/cars/10206_3.jpg",
+    "data/cars/10206_4.jpg"
    ]
   },
   {
@@ -192,23 +195,6 @@
     "data/cars/9944_2.jpg",
     "data/cars/9944_3.jpg",
     "data/cars/9944_4.jpg"
-   ]
-  },
-  {
-   "title": "Audi A4",
-   "year": 2018,
-   "price_usd": 12400,
-   "city": "",
-   "pct": 33,
-   "market_usd": 18500,
-   "why": "на 33% дешевше за схожі (≈ $18 500)",
-   "link": "https://t.me/autobazarchernivtsi/43883",
-   "photo": "data/cars/9644.jpg",
-   "photos": [
-    "data/cars/9644.jpg",
-    "data/cars/9644_2.jpg",
-    "data/cars/9644_3.jpg",
-    "data/cars/9644_4.jpg"
    ]
   },
   {
@@ -317,30 +303,32 @@
    ]
   },
   {
-   "title": "Mercedes-Benz GLE",
-   "year": 2017,
-   "price_usd": 24000,
+   "title": "Nissan Maxima",
+   "year": 1998,
+   "price_usd": 2100,
    "city": "Харків",
-   "pct": 23,
-   "market_usd": 31150,
-   "why": "на 23% дешевше за схожі (≈ $31 150)",
-   "link": "https://t.me/kievavto2/149445",
-   "photo": "data/cars/9700.jpg",
+   "pct": 28,
+   "market_usd": 2900,
+   "why": "на 28% дешевше за схожі (≈ $2 900)",
+   "link": "https://t.me/avto_kh/105882",
+   "photo": "data/cars/10183.jpg",
    "photos": [
-    "data/cars/9700.jpg"
+    "data/cars/10183.jpg"
    ]
   },
   {
-   "title": "Skoda Octavia",
-   "year": 2006,
-   "price_usd": 4200,
-   "city": "Запоріжжя",
-   "pct": 22,
-   "market_usd": 5400,
-   "why": "на 22% дешевше за схожі (≈ $5 400)",
-   "link": "https://t.me/avto1_zp/18235",
-   "photo": "",
-   "photos": []
+   "title": "Volkswagen Passat",
+   "year": 2011,
+   "price_usd": 7000,
+   "city": "Луцьк",
+   "pct": 24,
+   "market_usd": 9200,
+   "why": "на 24% дешевше за схожі (≈ $9 200)",
+   "link": "https://t.me/lutsk_autobazar/33103",
+   "photo": "data/cars/10213.jpg",
+   "photos": [
+    "data/cars/10213.jpg"
+   ]
   },
   {
    "title": "Audi A4",
@@ -396,6 +384,20 @@
    "photo": "data/cars/10077.jpg",
    "photos": [
     "data/cars/10077.jpg"
+   ]
+  },
+  {
+   "title": "Audi A5 Sportback",
+   "year": 2021,
+   "price_usd": 23900,
+   "city": "Львів",
+   "pct": 20,
+   "market_usd": 29900,
+   "why": "на 20% дешевше за схожі (≈ $29 900)",
+   "link": "https://t.me/kievavto2/149711",
+   "photo": "data/cars/10179.jpg",
+   "photos": [
+    "data/cars/10179.jpg"
    ]
   },
   {
@@ -543,20 +545,6 @@
    "link": "https://t.me/autoparkua4/85288",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Mitsubishi Lancer",
-   "year": 2009,
-   "price_usd": 5600,
-   "city": "Запоріжжя",
-   "pct": 15,
-   "market_usd": 6600,
-   "why": "на 15% дешевше за схожі (≈ $6 600)",
-   "link": "https://t.me/avto1_zp/18221",
-   "photo": "data/cars/9648.jpg",
-   "photos": [
-    "data/cars/9648.jpg"
-   ]
   },
   {
    "title": "Peugeot 207",
