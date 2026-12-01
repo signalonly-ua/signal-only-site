@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:37:23+00:00",
+ "updated": "2026-12-01T21:37:32+00:00",
  "news": [
   {
    "title": "«Крило зламане, кістка стирчала»: на Чернігівщині врятували травмованого лебедя й передадуть його на лікування до Києва",
@@ -16,17 +16,17 @@
    "date": "2026-12-01"
   },
   {
-   "title": "У перинатальному центрі Херсона протягом листопада народились четверо хлопчиків",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/kherson/1459880-u-perinatalnomu-centri-hersona-protagom-listopada-narodilis-cetvero-hlopcikiv/",
-   "photo": "data/news/60cf40c16a92.jpg",
-   "date": "2026-12-01"
-  },
-  {
    "title": "Українська стрічка «Останній Прометей Донбасу» здобула нагороду на кінофестивалі у Молдові",
    "source": "Укрінформ: культура",
    "link": "https://www.ukrinform.ua/rubric-culture/4190428-ukrainska-stricka-ostannij-prometej-donbasu-zdobula-nagorodu-na-kinofestivali-u-moldovi.html",
    "photo": "data/news/6834fa29aad2.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "В які періоди життя людина почувається найщасливішою: таких аж два — пояснення експертів",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/v-iaki-periody-zyttia-liudyna-pochuvayetsia-nayshchaslyvishoiu-takykh-az-dva-poiasnennia-ekspertiv-3231411.html",
+   "photo": "data/news/74d373eec2a3.jpg",
    "date": "2026-12-01"
   }
  ]
