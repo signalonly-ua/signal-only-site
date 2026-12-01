@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-01T15:37:26+00:00",
+ "updated": "2026-12-01T16:37:30+00:00",
  "news": [
-  {
-   "title": "Документальна стрічка Останній Прометей Донбасу про працівників Курахівської ТЕС отримала нагороду в Молдові",
-   "source": "NV",
-   "link": "https://nv.ua/ukr/kultura/ostanniy-prometey-donbasu-nagoroda-na-moldox-za-film-pro-kurahivsku-tes-50664204.html",
-   "photo": "data/news/825669efdedd.jpg",
-   "date": "2026-12-01"
-  },
   {
    "title": "У перинатальному центрі Херсона протягом листопада народились четверо хлопчиків",
    "source": "Суспільне",
@@ -27,6 +20,13 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/lviv/1459765-viavili-puhlinu-u-lvovi-mediki-vratuvali-62-ricnomu-pacientu-edinu-nirku/",
    "photo": "data/news/80b52516d833.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "В які періоди життя людина почувається найщасливішою: таких аж два — пояснення експертів",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/v-iaki-periody-zyttia-liudyna-pochuvayetsia-nayshchaslyvishoiu-takykh-az-dva-poiasnennia-ekspertiv-3231411.html",
+   "photo": "data/news/74d373eec2a3.jpg",
    "date": "2026-12-01"
   }
  ]
