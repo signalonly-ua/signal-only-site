@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:14:21+00:00",
+ "updated": "2026-12-02T07:14:21+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -471,6 +471,20 @@
    ]
   },
   {
+   "title": "BMW 3 Series",
+   "year": 2015,
+   "price_usd": 10600,
+   "city": "",
+   "pct": 21,
+   "market_usd": 13400,
+   "why": "на 21% дешевше за схожі (≈ $13 400)",
+   "link": "https://t.me/autobazarkropyvnytskyiua/36384",
+   "photo": "data/cars/10325.jpg",
+   "photos": [
+    "data/cars/10325.jpg"
+   ]
+  },
+  {
    "title": "Audi A5 Sportback",
    "year": 2021,
    "price_usd": 23900,
@@ -482,6 +496,20 @@
    "photo": "data/cars/10179.jpg",
    "photos": [
     "data/cars/10179.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2012,
+   "price_usd": 7600,
+   "city": "Запоріжжя",
+   "pct": 20,
+   "market_usd": 9500,
+   "why": "на 20% дешевше за схожі (≈ $9 500)",
+   "link": "https://t.me/avtobazar_group/222774",
+   "photo": "data/cars/10326.jpg",
+   "photos": [
+    "data/cars/10326.jpg"
    ]
   },
   {
@@ -564,32 +592,6 @@
    "photo": "data/cars/9902.jpg",
    "photos": [
     "data/cars/9902.jpg"
-   ]
-  },
-  {
-   "title": "Mazda 3",
-   "year": 2017,
-   "price_usd": 10900,
-   "city": "",
-   "pct": 17,
-   "market_usd": 13150,
-   "why": "на 17% дешевше за схожі (≈ $13 150)",
-   "link": "https://t.me/metra_avto/8198",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Skoda Octavia",
-   "year": 2006,
-   "price_usd": 4300,
-   "city": "Одеса",
-   "pct": 17,
-   "market_usd": 5200,
-   "why": "на 17% дешевше за схожі (≈ $5 200)",
-   "link": "https://t.me/auto_price_odesa/17014",
-   "photo": "data/cars/10302.jpg",
-   "photos": [
-    "data/cars/10302.jpg"
    ]
   }
  ]
