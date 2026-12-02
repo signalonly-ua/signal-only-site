@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:14:21+00:00",
+ "updated": "2026-12-02T11:14:22+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -76,6 +76,20 @@
    ]
   },
   {
+   "title": "Toyota Camry",
+   "year": 2017,
+   "price_usd": 16990,
+   "city": "Київ",
+   "pct": 24,
+   "market_usd": 22350,
+   "why": "на 24% дешевше за схожі (≈ $22 350)",
+   "link": "https://t.me/autofocus_ua_tg/72675",
+   "photo": "data/cars/10398.jpg",
+   "photos": [
+    "data/cars/10398.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Passat",
    "year": 2015,
    "price_usd": 9000,
@@ -101,6 +115,20 @@
    "photo": "data/cars/9808.jpg",
    "photos": [
     "data/cars/9808.jpg"
+   ]
+  },
+  {
+   "title": "BMW 3 Series",
+   "year": 2013,
+   "price_usd": 9950,
+   "city": "Київ",
+   "pct": 18,
+   "market_usd": 12150,
+   "why": "на 18% дешевше за схожі (≈ $12 150)",
+   "link": "https://t.me/kievautotrade/11637",
+   "photo": "data/cars/10354.jpg",
+   "photos": [
+    "data/cars/10354.jpg"
    ]
   },
   {
@@ -513,6 +541,20 @@
    ]
   },
   {
+   "title": "Toyota Camry",
+   "year": 2023,
+   "price_usd": 32500,
+   "city": "Одеса",
+   "pct": 20,
+   "market_usd": 40600,
+   "why": "на 20% дешевше за схожі (≈ $40 600)",
+   "link": "https://t.me/imperiya_auto/95093",
+   "photo": "data/cars/10362.jpg",
+   "photos": [
+    "data/cars/10362.jpg"
+   ]
+  },
+  {
    "title": "Skoda Fabia",
    "year": 2011,
    "price_usd": 3850,
@@ -541,20 +583,6 @@
    ]
   },
   {
-   "title": "Nissan X-Trail",
-   "year": 2017,
-   "price_usd": 13200,
-   "city": "Запоріжжя",
-   "pct": 18,
-   "market_usd": 16100,
-   "why": "на 18% дешевше за схожі (≈ $16 100)",
-   "link": "https://t.me/avto1_zp/18272",
-   "photo": "data/cars/9777.jpg",
-   "photos": [
-    "data/cars/9777.jpg"
-   ]
-  },
-  {
    "title": "Renault Megane",
    "year": 2011,
    "price_usd": 5400,
@@ -565,34 +593,6 @@
    "link": "https://t.me/autosellkyiv/67247",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Toyota Land Cruiser Prado",
-   "year": 2019,
-   "price_usd": 33000,
-   "city": "Дніпро",
-   "pct": 18,
-   "market_usd": 40250,
-   "why": "на 18% дешевше за схожі (≈ $40 250)",
-   "link": "https://t.me/kievavto2/149689",
-   "photo": "data/cars/10143.jpg",
-   "photos": [
-    "data/cars/10143.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2022,
-   "price_usd": 44500,
-   "city": "Луцьк",
-   "pct": 17,
-   "market_usd": 53600,
-   "why": "на 17% дешевше за схожі (≈ $53 600)",
-   "link": "https://t.me/avto_lutsk1/8690",
-   "photo": "data/cars/9902.jpg",
-   "photos": [
-    "data/cars/9902.jpg"
-   ]
   }
  ]
 }
