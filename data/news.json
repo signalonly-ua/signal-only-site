@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-02T08:37:23+00:00",
+ "updated": "2026-12-02T09:37:22+00:00",
  "news": [
   {
-   "title": "31-річна донька Алека Болдвіна народила вдруге та показала фото з крихітним малям з незвичним ім'ям",
-   "source": "ТСН",
-   "link": "https://tsn.ua/glamur/31-richna-donka-aleka-boldvina-narodyla-vdruhe-ta-pokazala-foto-z-krykhitnym-maliam-z-nezvychnym-imiam-3232479.html",
-   "photo": "data/news/4bf7309a7165.jpg",
+   "title": "Вперше в історії з'явився авіалайнер із системою автоматичного зльоту",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/economics/transport/vpershe-v-istoriji-z-yavivsya-avialayner-iz-sistemoyu-avtomatichnogo-zlotu-13578018.html",
+   "photo": "data/news/fc8de70cf495.jpg",
    "date": "2026-12-02"
   },
   {
-   "title": "12 нагород. Українські сири стали переможцями міжнародного конкурсу World Cheese Awards 2026",
-   "source": "NV",
-   "link": "https://nv.ua/ukr/food/eat/world-cheese-awards-2026-ukrajinski-siri-zdobuli-12-nagorod-sered-46-krajin-50664395.html",
-   "photo": "data/news/5c9ba31bfaa7.jpg",
+   "title": "На Місяці знайшли загадковий слід: це може врятувати астронавтів",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/science/zagadkova-borozna-na-misyaci-prihovuye-deshcho-pid-poverhneyu-shcho-viyavili-vcheni-13577961.html",
+   "photo": "data/news/b326e925f961.jpg",
    "date": "2026-12-02"
   },
   {
-   "title": "«Крило зламане, кістка стирчала»: на Чернігівщині врятували травмованого лебедя й передадуть його на лікування до Києва",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/chernihiv/1460002-krilo-zlamane-kistka-stircala-na-cernigivsini-vratuvali-travmovanogo-lebeda-j-peredadut-jogo-na-likuvanna-do-kieva/",
-   "photo": "data/news/76897df94f1c.jpg",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Історії про стійкість української енергетики: два проєкти ДТЕК претендують на нагороди Epica Awards 2026",
+   "title": "\"Я просто щасливіша\": зірка \"Ейфорії\" розповіла про важливий етап гендерного переходу",
    "source": "РБК-Україна",
-   "link": "https://www.rbc.ua/rus/news/istoriyi-stiykist-ukrayinskoyi-energetiki-1796143999.html",
-   "photo": "data/news/e5cbebe4f2fe.jpg",
-   "date": "2026-12-01"
+   "link": "https://wave.rbc.ua/rus/stars/ya-prosto-shchaslivisha-zirka-eyforiyi-rozpovila-1796201540.html",
+   "photo": "data/news/e11f6fc205ea.jpg",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Собаку врятували з водойми на Хмельниччині",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/khmelnytskiy/1460146-sobaku-vratuvali-z-vodojmi-na-hmelniccini/",
+   "photo": "data/news/e35e2ff41bfb.jpg",
+   "date": "2026-12-02"
   }
  ]
 }
