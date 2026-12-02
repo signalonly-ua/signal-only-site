@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:14:23+00:00",
+ "updated": "2026-12-02T19:14:23+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -302,20 +302,6 @@
    ]
   },
   {
-   "title": "Volkswagen Tiguan",
-   "year": 2012,
-   "price_usd": 8100,
-   "city": "Рівне",
-   "pct": 32,
-   "market_usd": 11900,
-   "why": "на 32% дешевше за схожі (≈ $11 900)",
-   "link": "https://t.me/lutsk_autobazar/33073",
-   "photo": "data/cars/9864.jpg",
-   "photos": [
-    "data/cars/9864.jpg"
-   ]
-  },
-  {
    "title": "Audi A4",
    "year": 2015,
    "price_usd": 9600,
@@ -398,6 +384,20 @@
    ]
   },
   {
+   "title": "Volkswagen Golf",
+   "year": 1999,
+   "price_usd": 2300,
+   "city": "",
+   "pct": 28,
+   "market_usd": 3200,
+   "why": "на 28% дешевше за схожі (≈ $3 200)",
+   "link": "https://t.me/autobazarkhersonua/32831",
+   "photo": "data/cars/10502.jpg",
+   "photos": [
+    "data/cars/10502.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Passat",
    "year": 2011,
    "price_usd": 7000,
@@ -468,6 +468,20 @@
    ]
   },
   {
+   "title": "Volkswagen Tiguan",
+   "year": 2012,
+   "price_usd": 9500,
+   "city": "",
+   "pct": 21,
+   "market_usd": 12050,
+   "why": "на 21% дешевше за схожі (≈ $12 050)",
+   "link": "https://t.me/auto_ua777/25250",
+   "photo": "data/cars/10514.jpg",
+   "photos": [
+    "data/cars/10514.jpg"
+   ]
+  },
+  {
    "title": "Audi A5 Sportback",
    "year": 2021,
    "price_usd": 23900,
@@ -507,6 +521,20 @@
    "photo": "data/cars/10362.jpg",
    "photos": [
     "data/cars/10362.jpg"
+   ]
+  },
+  {
+   "title": "BMW 3 Series",
+   "year": 2010,
+   "price_usd": 8000,
+   "city": "Харків",
+   "pct": 20,
+   "market_usd": 10000,
+   "why": "на 20% дешевше за схожі (≈ $10 000)",
+   "link": "https://t.me/avto_kh/105939",
+   "photo": "data/cars/10501.jpg",
+   "photos": [
+    "data/cars/10501.jpg"
    ]
   },
   {
@@ -562,32 +590,6 @@
    "photos": [
     "data/cars/10143.jpg"
    ]
-  },
-  {
-   "title": "Ford Fusion",
-   "year": 2020,
-   "price_usd": 10600,
-   "city": "",
-   "pct": 18,
-   "market_usd": 12950,
-   "why": "на 18% дешевше за схожі (≈ $12 950)",
-   "link": "https://t.me/Avto_Odesa/31810",
-   "photo": "data/cars/10444.jpg",
-   "photos": [
-    "data/cars/10444.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2022,
-   "price_usd": 44500,
-   "city": "Луцьк",
-   "pct": 17,
-   "market_usd": 53600,
-   "why": "на 17% дешевше за схожі (≈ $53 600)",
-   "link": "https://t.me/avto_lutsk1/8690",
-   "photo": "",
-   "photos": []
   }
  ]
 }
