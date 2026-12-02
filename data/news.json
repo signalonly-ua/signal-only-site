@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-02T14:37:24+00:00",
+ "updated": "2026-12-02T15:37:24+00:00",
  "news": [
+  {
+   "title": "Йшла до цієї нагороди майже десять років: у Сумах зустріли срібну призерку Кубка світу з черлідингу Уляну Парфенюк",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/sumy/1460395-jsla-do-ciei-nagorodi-majze-desat-rokiv-u-sumah-zustrili-sribnu-prizerku-kubka-svitu-z-cerlidingu-ulanu-parfenuk/",
+   "photo": "data/news/9644b3bf0451.jpg",
+   "date": "2026-12-02"
+  },
   {
    "title": "Українські стрибуни у воду претендують на нагороди Європи: як підтримати їх голосами",
    "source": "РБК-Україна",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/glamur/trener-zvazenykh-ta-shchaslyvykh-novikov-pislia-rozluchennia-zakrutyv-novyy-roman-i-vpershe-pokazav-kokhanu-3232639.html",
    "photo": "data/news/d3f3e2e25b86.jpg",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Тренер шоу \"Зважені та щасливі\" вперше показав свою кохану",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/stars/zvazheni-ta-shchaslivi-oleksiy-novikov-pokazav-svoyu-divchinu-13578033.html",
-   "photo": "data/news/1acd8ec997eb.jpg",
    "date": "2026-12-02"
   }
  ]
