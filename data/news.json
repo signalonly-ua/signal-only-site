@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T15:39:25+00:00",
+ "updated": "2026-12-03T16:37:37+00:00",
  "news": [
+  {
+   "title": "«Просто випийте парацетамол»: британські лікарі не врятували вагітність українки — шокувальна історія",
+   "source": "ТСН",
+   "link": "https://tsn.ua/svit/prosto-vypyyte-paratsetamol-brytanski-likari-ne-vriatuvaly-vahitnist-ukrayinky-shokuvalna-istoriia-3234151.html",
+   "photo": "data/news/ff56465a0923.jpg",
+   "date": "2026-12-03"
+  },
   {
    "title": "Метінвест Ахметова здобув дві міжнародні нагороди за підтримку ветеранів та розвиток корпоративної культури",
    "source": "УНІАН",
@@ -20,13 +27,6 @@
    "source": "Укрінформ: суспільство",
    "link": "https://www.ukrinform.ua/rubric-society/4191264-zelenskij-nagorodiv-komanduvaca-dsv-apostola-imennou-zbroeu.html",
    "photo": "data/news/46c33f97ddf8.jpg",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Зірка ПСЖ вдруге поспіль забрав головну футбольну нагороду Африки, обійшовши легенду \"Ліверпуля\"",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/football/zirka-pszh-vdruge-pospil-zabrav-golovnu-futbolnu-1796284111.html",
-   "photo": "data/news/6c6670744821.jpg",
    "date": "2026-12-03"
   }
  ]
