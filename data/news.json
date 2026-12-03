@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-03T04:37:22+00:00",
+ "updated": "2026-12-03T05:37:25+00:00",
  "news": [
-  {
-   "title": "Став повним кавалером нагороди. Зеленський вручив Прокопенку орден Богдана Хмельницького I ступеня — відео",
-   "source": "NV",
-   "link": "https://nv.ua/ukr/ukraine/events/denis-prokopenko-redis-zelenskiy-vruchiv-generalu-shche-odin-orden-bogdana-hmelnickogo-50664701.html",
-   "photo": "data/news/d2402b866b81.jpg",
-   "date": "2026-12-02"
-  },
   {
    "title": "Удача сама йде їм до рук: народжені в ці дати люди притягують щасливі випадковості, як магніт",
    "source": "ТСН",
@@ -27,6 +20,13 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/sumy/1460395-jsla-do-ciei-nagorodi-majze-desat-rokiv-u-sumah-zustrili-sribnu-prizerku-kubka-svitu-z-cerlidingu-ulanu-parfenuk/",
    "photo": "data/news/9644b3bf0451.jpg",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Українські стрибуни у воду претендують на нагороди Європи: як підтримати їх голосами",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/othersport/ukrayinski-stribuni-vodu-pretenduyut-nagorodi-1796209673.html",
+   "photo": "data/news/4fde185bf177.jpg",
    "date": "2026-12-02"
   }
  ]
