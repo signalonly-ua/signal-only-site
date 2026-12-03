@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T07:37:23+00:00",
+ "updated": "2026-12-03T08:37:24+00:00",
  "news": [
+  {
+   "title": "Зірка ПСЖ вдруге поспіль забрав головну футбольну нагороду Африки, обійшовши легенду \"Ліверпуля\"",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/football/zirka-pszh-vdruge-pospil-zabrav-golovnu-futbolnu-1796284111.html",
+   "photo": "data/news/6c6670744821.jpg",
+   "date": "2026-12-03"
+  },
   {
    "title": "Удача сама йде їм до рук: народжені в ці дати люди притягують щасливі випадковості, як магніт",
    "source": "ТСН",
@@ -20,13 +27,6 @@
    "source": "РБК-Україна",
    "link": "https://sport.rbc.ua/rus/othersport/ukrayinski-stribuni-vodu-pretenduyut-nagorodi-1796209673.html",
    "photo": "data/news/4fde185bf177.jpg",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Асоціація тенісистів-професіоналів назвала номінантів на нагороди за підсумками року",
-   "source": "Укрінформ: спорт",
-   "link": "https://www.ukrinform.ua/rubric-sports/4190830-asociacia-tenisistivprofesionaliv-nazvala-nominantiv-na-nagorodi-za-pidsumkami-roku.html",
-   "photo": "data/news/bee3a7bfab1e.jpg",
    "date": "2026-12-02"
   }
  ]
