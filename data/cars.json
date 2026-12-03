@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:14:24+00:00",
+ "updated": "2026-12-03T15:14:25+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -17,6 +17,23 @@
     "data/cars/10552_2.jpg",
     "data/cars/10552_3.jpg",
     "data/cars/10552_4.jpg"
+   ]
+  },
+  {
+   "title": "Mitsubishi Lancer",
+   "year": 2008,
+   "price_usd": 3790,
+   "city": "Київ",
+   "pct": 31,
+   "market_usd": 5500,
+   "why": "на 31% дешевше за схожі (≈ $5 500)",
+   "link": "https://t.me/autofocus_ua_tg/72842",
+   "photo": "data/cars/10680.jpg",
+   "photos": [
+    "data/cars/10680.jpg",
+    "data/cars/10680_2.jpg",
+    "data/cars/10680_3.jpg",
+    "data/cars/10680_4.jpg"
    ]
   },
   {
@@ -104,6 +121,20 @@
    ]
   },
   {
+   "title": "Ford Edge",
+   "year": 2017,
+   "price_usd": 12490,
+   "city": "Київ",
+   "pct": 20,
+   "market_usd": 15600,
+   "why": "на 20% дешевше за схожі (≈ $15 600)",
+   "link": "https://t.me/autofocus_ua_tg/72822",
+   "photo": "data/cars/10638.jpg",
+   "photos": [
+    "data/cars/10638.jpg"
+   ]
+  },
+  {
    "title": "BMW 3 Series",
    "year": 2013,
    "price_usd": 9950,
@@ -132,23 +163,6 @@
     "data/cars/10188_2.jpg",
     "data/cars/10188_3.jpg",
     "data/cars/10188_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2015,
-   "price_usd": 11100,
-   "city": "",
-   "pct": 51,
-   "market_usd": 22650,
-   "why": "на 51% дешевше за схожі (≈ $22 650)",
-   "link": "https://t.me/robota_in_uzhgorod/26562",
-   "photo": "data/cars/9936.jpg",
-   "photos": [
-    "data/cars/9936.jpg",
-    "data/cars/9936_2.jpg",
-    "data/cars/9936_3.jpg",
-    "data/cars/9936_4.jpg"
    ]
   },
   {
@@ -288,23 +302,6 @@
    ]
   },
   {
-   "title": "BMW X5",
-   "year": 2006,
-   "price_usd": 7100,
-   "city": "",
-   "pct": 35,
-   "market_usd": 10900,
-   "why": "на 35% дешевше за схожі (≈ $10 900)",
-   "link": "https://t.me/autobazar_nikolaev/41726",
-   "photo": "data/cars/9944.jpg",
-   "photos": [
-    "data/cars/9944.jpg",
-    "data/cars/9944_2.jpg",
-    "data/cars/9944_3.jpg",
-    "data/cars/9944_4.jpg"
-   ]
-  },
-  {
    "title": "Audi A4",
    "year": 2015,
    "price_usd": 9600,
@@ -357,20 +354,6 @@
    "link": "https://t.me/autoparkua4/85293",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Renault Megane",
-   "year": 2009,
-   "price_usd": 3600,
-   "city": "",
-   "pct": 29,
-   "market_usd": 5050,
-   "why": "на 29% дешевше за схожі (≈ $5 050)",
-   "link": "https://t.me/autobazar_zp/44389",
-   "photo": "data/cars/9980.jpg",
-   "photos": [
-    "data/cars/9980.jpg"
-   ]
   },
   {
    "title": "Nissan Maxima",
@@ -552,6 +535,20 @@
    "photo": "data/cars/10067.jpg",
    "photos": [
     "data/cars/10067.jpg"
+   ]
+  },
+  {
+   "title": "Mazda CX-5",
+   "year": 2015,
+   "price_usd": 11000,
+   "city": "Кременчук",
+   "pct": 19,
+   "market_usd": 13600,
+   "why": "на 19% дешевше за схожі (≈ $13 600)",
+   "link": "https://t.me/avtobazar_group/223587",
+   "photo": "data/cars/10637.jpg",
+   "photos": [
+    "data/cars/10637.jpg"
    ]
   },
   {
