@@ -1,19 +1,22 @@
 {
- "updated": "2026-12-03T07:14:23+00:00",
+ "updated": "2026-12-03T11:14:24+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
-   "title": "Audi Q7",
-   "year": 2012,
-   "price_usd": 10500,
+   "title": "Mazda 3",
+   "year": 2023,
+   "price_usd": 12500,
    "city": "Київ",
-   "pct": 33,
-   "market_usd": 15650,
-   "why": "на 33% дешевше за схожі (≈ $15 650)",
-   "link": "https://t.me/kievavto2/149623",
-   "photo": "data/cars/9932.jpg",
+   "pct": 37,
+   "market_usd": 19850,
+   "why": "на 37% дешевше за схожі (≈ $19 850)",
+   "link": "https://t.me/avtobazar_group/223394",
+   "photo": "data/cars/10552.jpg",
    "photos": [
-    "data/cars/9932.jpg"
+    "data/cars/10552.jpg",
+    "data/cars/10552_2.jpg",
+    "data/cars/10552_3.jpg",
+    "data/cars/10552_4.jpg"
    ]
   },
   {
@@ -59,20 +62,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz GLC-Class",
-   "year": 2018,
-   "price_usd": 22700,
-   "city": "Київ",
-   "pct": 24,
-   "market_usd": 29850,
-   "why": "на 24% дешевше за схожі (≈ $29 850)",
-   "link": "https://t.me/kievavto2/149588",
-   "photo": "data/cars/9887.jpg",
-   "photos": [
-    "data/cars/9887.jpg"
-   ]
-  },
-  {
    "title": "Toyota Camry",
    "year": 2017,
    "price_usd": 16990,
@@ -84,6 +73,20 @@
    "photo": "data/cars/10398.jpg",
    "photos": [
     "data/cars/10398.jpg"
+   ]
+  },
+  {
+   "title": "Mitsubishi Outlander",
+   "year": 2008,
+   "price_usd": 6900,
+   "city": "Київ",
+   "pct": 23,
+   "market_usd": 8950,
+   "why": "на 23% дешевше за схожі (≈ $8 950)",
+   "link": "https://t.me/imperiya_auto/95134",
+   "photo": "data/cars/10594.jpg",
+   "photos": [
+    "data/cars/10594.jpg"
    ]
   },
   {
@@ -538,20 +541,6 @@
    ]
   },
   {
-   "title": "Skoda Fabia",
-   "year": 2011,
-   "price_usd": 3850,
-   "city": "Кропивницький",
-   "pct": 19,
-   "market_usd": 4750,
-   "why": "на 19% дешевше за схожі (≈ $4 750)",
-   "link": "https://t.me/autoexpert_kropyvnytskyi/5373",
-   "photo": "data/cars/9888.jpg",
-   "photos": [
-    "data/cars/9888.jpg"
-   ]
-  },
-  {
    "title": "BMW 3 Series",
    "year": 2001,
    "price_usd": 3400,
@@ -589,6 +578,20 @@
    "photo": "data/cars/10143.jpg",
    "photos": [
     "data/cars/10143.jpg"
+   ]
+  },
+  {
+   "title": "Ford Fusion",
+   "year": 2020,
+   "price_usd": 10600,
+   "city": "",
+   "pct": 18,
+   "market_usd": 12950,
+   "why": "на 18% дешевше за схожі (≈ $12 950)",
+   "link": "https://t.me/Avto_Odesa/31810",
+   "photo": "data/cars/10444.jpg",
+   "photos": [
+    "data/cars/10444.jpg"
    ]
   }
  ]

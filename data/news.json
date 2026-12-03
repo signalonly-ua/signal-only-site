@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T10:37:42+00:00",
+ "updated": "2026-12-03T11:37:24+00:00",
  "news": [
+  {
+   "title": "«Мали бути саме там». Злата Огнєвіч розповіла про зйомки біля Національної опери і що врятувало її та команду",
+   "source": "NV",
+   "link": "https://life.nv.ua/ukr/znamenitosti/zlata-ognyevich-rozpovila-yak-divom-ne-opinilasya-na-misci-udaru-rf-bilya-nacionalnoji-operi-2-grudnya-50664854.html",
+   "photo": "data/news/c7be14c4208d.jpg",
+   "date": "2026-12-03"
+  },
   {
    "title": "У Києві нагородили переможців Конкурсу імені Єжи Ґедройця 2026",
    "source": "Укрінформ",
@@ -9,25 +16,18 @@
    "date": "2026-12-03"
   },
   {
+   "title": "Зеленський нагородив командувача ДШВ Апостола іменною зброєю",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4191264-zelenskij-nagorodiv-komanduvaca-dsv-apostola-imennou-zbroeu.html",
+   "photo": "data/news/46c33f97ddf8.jpg",
+   "date": "2026-12-03"
+  },
+  {
    "title": "Зірка ПСЖ вдруге поспіль забрав головну футбольну нагороду Африки, обійшовши легенду \"Ліверпуля\"",
    "source": "РБК-Україна",
    "link": "https://sport.rbc.ua/rus/football/zirka-pszh-vdruge-pospil-zabrav-golovnu-futbolnu-1796284111.html",
    "photo": "data/news/6c6670744821.jpg",
    "date": "2026-12-03"
-  },
-  {
-   "title": "Удача сама йде їм до рук: народжені в ці дати люди притягують щасливі випадковості, як магніт",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/udacha-sama-yde-yim-u-ruky-narodzeni-v-tsi-daty-liudy-prytiahuiut-shchaslyvi-vypadkovosti-iak-mahnit-3233259.html",
-   "photo": "data/news/de9ebf15a26c.jpg",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Українські стрибуни у воду претендують на нагороди Європи: як підтримати їх голосами",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/othersport/ukrayinski-stribuni-vodu-pretenduyut-nagorodi-1796209673.html",
-   "photo": "data/news/4fde185bf177.jpg",
-   "date": "2026-12-02"
   }
  ]
 }
