@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-04T15:00:44+00:00",
+ "updated": "2026-12-04T19:00:46+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
+  {
+   "title": "Toyota Camry",
+   "year": 2022,
+   "price_usd": 18500,
+   "city": "Київ",
+   "pct": 44,
+   "market_usd": 33050,
+   "why": "на 44% дешевше за схожі (≈ $33 050)",
+   "link": "https://t.me/kievavto2/150106",
+   "photo": "data/cars/10872.jpg",
+   "photos": [
+    "data/cars/10872.jpg",
+    "data/cars/10872_2.jpg",
+    "data/cars/10872_3.jpg",
+    "data/cars/10872_4.jpg"
+   ]
+  },
   {
    "title": "Mazda 3",
    "year": 2023,
@@ -37,20 +54,6 @@
    ]
   },
   {
-   "title": "Porsche Cayenne",
-   "year": 2012,
-   "price_usd": 14800,
-   "city": "Київ",
-   "pct": 30,
-   "market_usd": 21150,
-   "why": "на 30% дешевше за схожі (≈ $21 150)",
-   "link": "https://t.me/avtobazar_group/222536",
-   "photo": "data/cars/10265.jpg",
-   "photos": [
-    "data/cars/10265.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Tiguan",
    "year": 2018,
    "price_usd": 12500,
@@ -78,7 +81,10 @@
    "link": "https://t.me/kievavto2/150019",
    "photo": "data/cars/10745.jpg",
    "photos": [
-    "data/cars/10745.jpg"
+    "data/cars/10745.jpg",
+    "data/cars/10745_2.jpg",
+    "data/cars/10745_3.jpg",
+    "data/cars/10745_4.jpg"
    ]
   },
   {
@@ -107,20 +113,6 @@
    "photo": "data/cars/10594.jpg",
    "photos": [
     "data/cars/10594.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2015,
-   "price_usd": 9000,
-   "city": "Київ",
-   "pct": 22,
-   "market_usd": 11550,
-   "why": "на 22% дешевше за схожі (≈ $11 550)",
-   "link": "https://t.me/KievavtoSale/18599",
-   "photo": "data/cars/10258.jpg",
-   "photos": [
-    "data/cars/10258.jpg"
    ]
   },
   {
@@ -183,40 +175,6 @@
    ]
   },
   {
-   "title": "Volvo V50",
-   "year": 2010,
-   "price_usd": 3350,
-   "city": "",
-   "pct": 47,
-   "market_usd": 6300,
-   "why": "на 47% дешевше за схожі (≈ $6 300)",
-   "link": "https://t.me/ua_autobazar/79208",
-   "photo": "data/cars/10252.jpg",
-   "photos": [
-    "data/cars/10252.jpg",
-    "data/cars/10252_2.jpg",
-    "data/cars/10252_3.jpg",
-    "data/cars/10252_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2003,
-   "price_usd": 5100,
-   "city": "",
-   "pct": 45,
-   "market_usd": 9250,
-   "why": "на 45% дешевше за схожі (≈ $9 250)",
-   "link": "https://t.me/autobazar_lutsk_ua/45381",
-   "photo": "data/cars/10256.jpg",
-   "photos": [
-    "data/cars/10256.jpg",
-    "data/cars/10256_2.jpg",
-    "data/cars/10256_3.jpg",
-    "data/cars/10256_4.jpg"
-   ]
-  },
-  {
    "title": "Skoda Octavia",
    "year": 2008,
    "price_usd": 3500,
@@ -231,23 +189,6 @@
     "data/cars/10681_2.jpg",
     "data/cars/10681_3.jpg",
     "data/cars/10681_4.jpg"
-   ]
-  },
-  {
-   "title": "Skoda Octavia",
-   "year": 2006,
-   "price_usd": 3100,
-   "city": "",
-   "pct": 42,
-   "market_usd": 5350,
-   "why": "на 42% дешевше за схожі (≈ $5 350)",
-   "link": "https://t.me/ua_autobazar/79220",
-   "photo": "data/cars/10255.jpg",
-   "photos": [
-    "data/cars/10255.jpg",
-    "data/cars/10255_2.jpg",
-    "data/cars/10255_3.jpg",
-    "data/cars/10255_4.jpg"
    ]
   },
   {
@@ -326,7 +267,10 @@
    "link": "https://t.me/ua_autobazar/79424",
    "photo": "data/cars/10857.jpg",
    "photos": [
-    "data/cars/10857.jpg"
+    "data/cars/10857.jpg",
+    "data/cars/10857_2.jpg",
+    "data/cars/10857_3.jpg",
+    "data/cars/10857_4.jpg"
    ]
   },
   {
@@ -496,20 +440,6 @@
    ]
   },
   {
-   "title": "Skoda Octavia",
-   "year": 2006,
-   "price_usd": 4300,
-   "city": "Одеса",
-   "pct": 17,
-   "market_usd": 5200,
-   "why": "на 17% дешевше за схожі (≈ $5 200)",
-   "link": "https://t.me/auto_price_odesa/17014",
-   "photo": "data/cars/10302.jpg",
-   "photos": [
-    "data/cars/10302.jpg"
-   ]
-  },
-  {
    "title": "Mazda CX-5",
    "year": 2015,
    "price_usd": 11300,
@@ -591,6 +521,20 @@
    "photo": "data/cars/10629.jpg",
    "photos": [
     "data/cars/10629.jpg"
+   ]
+  },
+  {
+   "title": "Audi Q5",
+   "year": 2013,
+   "price_usd": 12000,
+   "city": "Харків",
+   "pct": 15,
+   "market_usd": 14100,
+   "why": "на 15% дешевше за схожі (≈ $14 100)",
+   "link": "https://t.me/avto_kh/106023",
+   "photo": "data/cars/10841.jpg",
+   "photos": [
+    "data/cars/10841.jpg"
    ]
   }
  ]
