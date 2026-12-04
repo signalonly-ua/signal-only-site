@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:00:42+00:00",
+ "updated": "2026-12-04T11:00:43+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -61,7 +61,24 @@
    "link": "https://t.me/avtobazar_group/223095",
    "photo": "data/cars/10435.jpg",
    "photos": [
-    "data/cars/10435.jpg"
+    "data/cars/10435.jpg",
+    "data/cars/10435_2.jpg",
+    "data/cars/10435_3.jpg",
+    "data/cars/10435_4.jpg"
+   ]
+  },
+  {
+   "title": "BMW X6",
+   "year": 2023,
+   "price_usd": 69900,
+   "city": "Київ",
+   "pct": 26,
+   "market_usd": 94450,
+   "why": "на 26% дешевше за схожі (≈ $94 450)",
+   "link": "https://t.me/kievavto2/150019",
+   "photo": "data/cars/10745.jpg",
+   "photos": [
+    "data/cars/10745.jpg"
    ]
   },
   {
@@ -285,32 +302,6 @@
    ]
   },
   {
-   "title": "Ford Edge",
-   "year": 2016,
-   "price_usd": 10999,
-   "city": "Одеса",
-   "pct": 31,
-   "market_usd": 15950,
-   "why": "на 31% дешевше за схожі (≈ $15 950)",
-   "link": "https://t.me/avtobazar_group/222269",
-   "photo": "data/cars/10103.jpg",
-   "photos": [
-    "data/cars/10103.jpg"
-   ]
-  },
-  {
-   "title": "MINI Cooper",
-   "year": 2013,
-   "price_usd": 7540,
-   "city": "Харків",
-   "pct": 31,
-   "market_usd": 10950,
-   "why": "на 31% дешевше за схожі (≈ $10 950)",
-   "link": "https://t.me/autoparkua4/85293",
-   "photo": "",
-   "photos": []
-  },
-  {
    "title": "Nissan Maxima",
    "year": 1998,
    "price_usd": 2100,
@@ -350,20 +341,6 @@
    "photo": "data/cars/10213.jpg",
    "photos": [
     "data/cars/10213.jpg"
-   ]
-  },
-  {
-   "title": "Mitsubishi Lancer",
-   "year": 2006,
-   "price_usd": 3490,
-   "city": "",
-   "pct": 22,
-   "market_usd": 4450,
-   "why": "на 22% дешевше за схожі (≈ $4 450)",
-   "link": "https://t.me/autofocus_ua_tg/72518",
-   "photo": "data/cars/10146.jpg",
-   "photos": [
-    "data/cars/10146.jpg"
    ]
   },
   {
@@ -462,20 +439,6 @@
    "photo": "data/cars/10637.jpg",
    "photos": [
     "data/cars/10637.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Land Cruiser Prado",
-   "year": 2019,
-   "price_usd": 33000,
-   "city": "Дніпро",
-   "pct": 18,
-   "market_usd": 40250,
-   "why": "на 18% дешевше за схожі (≈ $40 250)",
-   "link": "https://t.me/kievavto2/149689",
-   "photo": "data/cars/10143.jpg",
-   "photos": [
-    "data/cars/10143.jpg"
    ]
   },
   {
@@ -588,6 +551,20 @@
    "photo": "data/cars/10445.jpg",
    "photos": [
     "data/cars/10445.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2024,
+   "price_usd": 30090,
+   "city": "",
+   "pct": 15,
+   "market_usd": 35400,
+   "why": "на 15% дешевше за схожі (≈ $35 400)",
+   "link": "https://t.me/avtobazar_group/223578",
+   "photo": "data/cars/10629.jpg",
+   "photos": [
+    "data/cars/10629.jpg"
    ]
   }
  ]
