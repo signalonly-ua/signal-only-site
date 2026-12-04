@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:00:43+00:00",
+ "updated": "2026-12-04T15:00:44+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -82,20 +82,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz GLE",
-   "year": 2022,
-   "price_usd": 56000,
-   "city": "Київ",
-   "pct": 25,
-   "market_usd": 74650,
-   "why": "на 25% дешевше за схожі (≈ $74 650)",
-   "link": "https://t.me/kievavto2/149721",
-   "photo": "data/cars/10203.jpg",
-   "photos": [
-    "data/cars/10203.jpg"
-   ]
-  },
-  {
    "title": "Toyota Camry",
    "year": 2017,
    "price_usd": 16990,
@@ -166,20 +152,34 @@
    ]
   },
   {
-   "title": "Mazda 3",
-   "year": 2007,
-   "price_usd": 2600,
-   "city": "",
-   "pct": 54,
-   "market_usd": 5650,
-   "why": "на 54% дешевше за схожі (≈ $5 650)",
-   "link": "https://t.me/autobazarvinnytsia/45757",
-   "photo": "data/cars/10188.jpg",
+   "title": "Volkswagen Passat",
+   "year": 2012,
+   "price_usd": 8000,
+   "city": "Київ",
+   "pct": 16,
+   "market_usd": 9500,
+   "why": "на 16% дешевше за схожі (≈ $9 500)",
+   "link": "https://t.me/auto_residence_ua/19343",
+   "photo": "data/cars/10808.jpg",
    "photos": [
-    "data/cars/10188.jpg",
-    "data/cars/10188_2.jpg",
-    "data/cars/10188_3.jpg",
-    "data/cars/10188_4.jpg"
+    "data/cars/10808.jpg"
+   ]
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2012,
+   "price_usd": 6600,
+   "city": "",
+   "pct": 48,
+   "market_usd": 12700,
+   "why": "на 48% дешевше за схожі (≈ $12 700)",
+   "link": "https://t.me/robota_in_lutsk/27792",
+   "photo": "data/cars/10852.jpg",
+   "photos": [
+    "data/cars/10852.jpg",
+    "data/cars/10852_2.jpg",
+    "data/cars/10852_3.jpg",
+    "data/cars/10852_4.jpg"
    ]
   },
   {
@@ -268,20 +268,20 @@
    ]
   },
   {
-   "title": "Volkswagen Touareg",
-   "year": 2018,
-   "price_usd": 25000,
-   "city": "Черкаси",
-   "pct": 38,
-   "market_usd": 40300,
-   "why": "на 38% дешевше за схожі (≈ $40 300)",
-   "link": "https://t.me/a1_in_ua/7165",
-   "photo": "data/cars/10206.jpg",
+   "title": "Hyundai Sonata",
+   "year": 2012,
+   "price_usd": 4600,
+   "city": "",
+   "pct": 37,
+   "market_usd": 7300,
+   "why": "на 37% дешевше за схожі (≈ $7 300)",
+   "link": "https://t.me/autobazarlvivua/48593",
+   "photo": "data/cars/10849.jpg",
    "photos": [
-    "data/cars/10206.jpg",
-    "data/cars/10206_2.jpg",
-    "data/cars/10206_3.jpg",
-    "data/cars/10206_4.jpg"
+    "data/cars/10849.jpg",
+    "data/cars/10849_2.jpg",
+    "data/cars/10849_3.jpg",
+    "data/cars/10849_4.jpg"
    ]
   },
   {
@@ -302,20 +302,6 @@
    ]
   },
   {
-   "title": "Nissan Maxima",
-   "year": 1998,
-   "price_usd": 2100,
-   "city": "Харків",
-   "pct": 28,
-   "market_usd": 2900,
-   "why": "на 28% дешевше за схожі (≈ $2 900)",
-   "link": "https://t.me/avto_kh/105882",
-   "photo": "data/cars/10183.jpg",
-   "photos": [
-    "data/cars/10183.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Golf",
    "year": 1999,
    "price_usd": 2300,
@@ -330,18 +316,30 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2011,
-   "price_usd": 7000,
-   "city": "Луцьк",
-   "pct": 24,
-   "market_usd": 9200,
-   "why": "на 24% дешевше за схожі (≈ $9 200)",
-   "link": "https://t.me/lutsk_autobazar/33103",
-   "photo": "data/cars/10213.jpg",
+   "title": "Audi A4",
+   "year": 2017,
+   "price_usd": 11950,
+   "city": "Львів",
+   "pct": 28,
+   "market_usd": 16600,
+   "why": "на 28% дешевше за схожі (≈ $16 600)",
+   "link": "https://t.me/ua_autobazar/79424",
+   "photo": "data/cars/10857.jpg",
    "photos": [
-    "data/cars/10213.jpg"
+    "data/cars/10857.jpg"
    ]
+  },
+  {
+   "title": "Volkswagen Tiguan",
+   "year": 2016,
+   "price_usd": 10790,
+   "city": "Львів",
+   "pct": 22,
+   "market_usd": 13850,
+   "why": "на 22% дешевше за схожі (≈ $13 850)",
+   "link": "https://t.me/autoparkua4/85335",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "BMW 3 Series",
@@ -372,17 +370,17 @@
    ]
   },
   {
-   "title": "Audi A5 Sportback",
-   "year": 2021,
-   "price_usd": 23900,
-   "city": "Львів",
-   "pct": 20,
-   "market_usd": 29900,
-   "why": "на 20% дешевше за схожі (≈ $29 900)",
-   "link": "https://t.me/kievavto2/149711",
-   "photo": "data/cars/10179.jpg",
+   "title": "Hyundai Santa FE",
+   "year": 2022,
+   "price_usd": 21550,
+   "city": "Кривий Ріг",
+   "pct": 21,
+   "market_usd": 27300,
+   "why": "на 21% дешевше за схожі (≈ $27 300)",
+   "link": "https://t.me/vechirnii20/22788",
+   "photo": "data/cars/10804.jpg",
    "photos": [
-    "data/cars/10179.jpg"
+    "data/cars/10804.jpg"
    ]
   },
   {
@@ -439,6 +437,20 @@
    "photo": "data/cars/10637.jpg",
    "photos": [
     "data/cars/10637.jpg"
+   ]
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2018,
+   "price_usd": 22500,
+   "city": "Одеса",
+   "pct": 19,
+   "market_usd": 27800,
+   "why": "на 19% дешевше за схожі (≈ $27 800)",
+   "link": "https://t.me/avtobazar_group/224099",
+   "photo": "data/cars/10853.jpg",
+   "photos": [
+    "data/cars/10853.jpg"
    ]
   },
   {
@@ -537,6 +549,20 @@
    "photo": "data/cars/10577.jpg",
    "photos": [
     "data/cars/10577.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz GLS-Class",
+   "year": 2018,
+   "price_usd": 33500,
+   "city": "Полтава",
+   "pct": 16,
+   "market_usd": 39900,
+   "why": "на 16% дешевше за схожі (≈ $39 900)",
+   "link": "https://t.me/borodaautoo/16033",
+   "photo": "data/cars/10802.jpg",
+   "photos": [
+    "data/cars/10802.jpg"
    ]
   },
   {
