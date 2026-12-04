@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-04T17:37:25+00:00",
+ "updated": "2026-12-04T18:37:25+00:00",
  "news": [
+  {
+   "title": "Венера у Скорпіоні змінить життя 3 знаків Зодіаку: астролог Рубі назвала щасливчиків",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/horoscopes/venera-skorpioni-zminit-zhittya-troh-znakiv-1796377133.html",
+   "photo": "data/news/397b1759d8de.jpg",
+   "date": "2026-12-04"
+  },
   {
    "title": "На Полтавщину привезли врятованих лебедів із замерзлої водойми в Охтирці",
    "source": "Суспільне",
@@ -21,13 +28,6 @@
    "link": "https://www.ukrinform.ua/rubric-culture/4191743-britanska-aktorka-tilda-svinton-otrimala-nagorodu-stand-with-ukraine-awards.html",
    "photo": "data/news/81f2fbbfe251.jpg",
    "date": "2026-12-04"
-  },
-  {
-   "title": "Зірка ПСЖ вдруге поспіль забрав головну футбольну нагороду Африки, обійшовши легенду \"Ліверпуля\"",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/football/zirka-pszh-vdruge-pospil-zabrav-golovnu-futbolnu-1796284111.html",
-   "photo": "data/news/6c6670744821.jpg",
-   "date": "2026-12-03"
   }
  ]
 }
