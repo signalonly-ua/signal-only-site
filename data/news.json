@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04T12:37:28+00:00",
+ "updated": "2026-12-04T13:37:31+00:00",
  "news": [
+  {
+   "title": "Троє черкаських ветеранів отримали державні нагороди",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/cherkasy/1461208-troe-cerkaskih-veteraniv-otrimali-derzavni-nagorodi/",
+   "photo": "data/news/70522385fbf8.jpg",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Британська акторка Тільда Свінтон отримала нагороду Stand With Ukraine Awards",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-culture/4191743-britanska-aktorka-tilda-svinton-otrimala-nagorodu-stand-with-ukraine-awards.html",
+   "photo": "data/news/81f2fbbfe251.jpg",
+   "date": "2026-12-04"
+  },
   {
    "title": "«Для нас це справжнє диво»: історія собаки на кличку Соня, яку врятували з-під криги на Хмельниччині",
    "source": "Суспільне",
@@ -14,20 +28,6 @@
    "link": "https://mezha.ua/articles/yak-spacex-vpershe-v-istoriji-spiymala-kosmichniy-korabel-shcho-take-mechazilla-ta-navishcho-ce-potribno-317930/",
    "photo": "data/news/fbf8398596c5.jpg",
    "date": "2026-12-04"
-  },
-  {
-   "title": "\"Просто випийте парацетамол\": британські лікарі не врятували вагітність українки — шокувальна історія",
-   "source": "ТСН",
-   "link": "https://tsn.ua/svit/prosto-vypyyte-paratsetamol-brytanski-likari-ne-vriatuvaly-vahitnist-ukrayinky-shokuvalna-istoriia-3234151.html",
-   "photo": "data/news/ff56465a0923.jpg",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Зірка ПСЖ вдруге поспіль забрав головну футбольну нагороду Африки, обійшовши легенду \"Ліверпуля\"",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/football/zirka-pszh-vdruge-pospil-zabrav-golovnu-futbolnu-1796284111.html",
-   "photo": "data/news/6c6670744821.jpg",
-   "date": "2026-12-03"
   }
  ]
 }
