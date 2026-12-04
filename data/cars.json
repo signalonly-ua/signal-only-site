@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:00:46+00:00",
+ "updated": "2026-12-04T23:00:46+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -189,23 +189,6 @@
     "data/cars/10681_2.jpg",
     "data/cars/10681_3.jpg",
     "data/cars/10681_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2016,
-   "price_usd": 14700,
-   "city": "",
-   "pct": 40,
-   "market_usd": 24500,
-   "why": "на 40% дешевше за схожі (≈ $24 500)",
-   "link": "https://t.me/autobazar_poltava_ua/44888",
-   "photo": "data/cars/10307.jpg",
-   "photos": [
-    "data/cars/10307.jpg",
-    "data/cars/10307_2.jpg",
-    "data/cars/10307_3.jpg",
-    "data/cars/10307_4.jpg"
    ]
   },
   {
