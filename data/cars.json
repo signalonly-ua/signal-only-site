@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:00:47+00:00",
+ "updated": "2026-12-05T15:00:48+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -54,6 +54,23 @@
    ]
   },
   {
+   "title": "Alfa Romeo Giulia",
+   "year": 2019,
+   "price_usd": 13900,
+   "city": "Київ",
+   "pct": 35,
+   "market_usd": 21400,
+   "why": "на 35% дешевше за схожі (≈ $21 400)",
+   "link": "https://t.me/kievavto2/150196",
+   "photo": "data/cars/10995.jpg",
+   "photos": [
+    "data/cars/10995.jpg",
+    "data/cars/10995_2.jpg",
+    "data/cars/10995_3.jpg",
+    "data/cars/10995_4.jpg"
+   ]
+  },
+  {
    "title": "Mitsubishi Lancer",
    "year": 2008,
    "price_usd": 3790,
@@ -71,23 +88,6 @@
    ]
   },
   {
-   "title": "Volkswagen Tiguan",
-   "year": 2018,
-   "price_usd": 12500,
-   "city": "Київ",
-   "pct": 28,
-   "market_usd": 17350,
-   "why": "на 28% дешевше за схожі (≈ $17 350)",
-   "link": "https://t.me/avtobazar_group/223095",
-   "photo": "data/cars/10435.jpg",
-   "photos": [
-    "data/cars/10435.jpg",
-    "data/cars/10435_2.jpg",
-    "data/cars/10435_3.jpg",
-    "data/cars/10435_4.jpg"
-   ]
-  },
-  {
    "title": "BMW X6",
    "year": 2023,
    "price_usd": 69900,
@@ -99,20 +99,6 @@
    "photo": "data/cars/10745.jpg",
    "photos": [
     "data/cars/10745.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2017,
-   "price_usd": 16990,
-   "city": "Київ",
-   "pct": 24,
-   "market_usd": 22350,
-   "why": "на 24% дешевше за схожі (≈ $22 350)",
-   "link": "https://t.me/autofocus_ua_tg/72675",
-   "photo": "data/cars/10398.jpg",
-   "photos": [
-    "data/cars/10398.jpg"
    ]
   },
   {
@@ -226,6 +212,23 @@
    ]
   },
   {
+   "title": "Toyota Camry",
+   "year": 2023,
+   "price_usd": 19950,
+   "city": "Вінниця",
+   "pct": 44,
+   "market_usd": 35600,
+   "why": "на 44% дешевше за схожі (≈ $35 600)",
+   "link": "https://t.me/sgaevskiy/28585",
+   "photo": "data/cars/10988.jpg",
+   "photos": [
+    "data/cars/10988.jpg",
+    "data/cars/10988_2.jpg",
+    "data/cars/10988_3.jpg",
+    "data/cars/10988_4.jpg"
+   ]
+  },
+  {
    "title": "Hyundai Sonata",
    "year": 2012,
    "price_usd": 4600,
@@ -243,21 +246,16 @@
    ]
   },
   {
-   "title": "Ford Edge",
-   "year": 2016,
-   "price_usd": 9999,
-   "city": "Одеса",
-   "pct": 36,
-   "market_usd": 15600,
-   "why": "на 36% дешевше за схожі (≈ $15 600)",
-   "link": "https://t.me/avtobazar_group/223018",
-   "photo": "data/cars/10402.jpg",
-   "photos": [
-    "data/cars/10402.jpg",
-    "data/cars/10402_2.jpg",
-    "data/cars/10402_3.jpg",
-    "data/cars/10402_4.jpg"
-   ]
+   "title": "Audi A6",
+   "year": 2011,
+   "price_usd": 7500,
+   "city": "Львів",
+   "pct": 32,
+   "market_usd": 11050,
+   "why": "на 32% дешевше за схожі (≈ $11 050)",
+   "link": "https://t.me/autoparkua4/85370",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "Audi A6",
@@ -297,6 +295,34 @@
    "photo": "data/cars/10857.jpg",
    "photos": [
     "data/cars/10857.jpg"
+   ]
+  },
+  {
+   "title": "Audi A5",
+   "year": 2016,
+   "price_usd": 15000,
+   "city": "Львів",
+   "pct": 25,
+   "market_usd": 20000,
+   "why": "на 25% дешевше за схожі (≈ $20 000)",
+   "link": "https://t.me/avtobazar_group/224497",
+   "photo": "data/cars/11011.jpg",
+   "photos": [
+    "data/cars/11011.jpg"
+   ]
+  },
+  {
+   "title": "Mitsubishi Outlander",
+   "year": 2019,
+   "price_usd": 12500,
+   "city": "",
+   "pct": 25,
+   "market_usd": 16650,
+   "why": "на 25% дешевше за схожі (≈ $16 650)",
+   "link": "https://t.me/KievavtoSale/18649",
+   "photo": "data/cars/11024.jpg",
+   "photos": [
+    "data/cars/11024.jpg"
    ]
   },
   {
@@ -382,20 +408,6 @@
    ]
   },
   {
-   "title": "Ford Fusion",
-   "year": 2020,
-   "price_usd": 10600,
-   "city": "",
-   "pct": 18,
-   "market_usd": 12950,
-   "why": "на 18% дешевше за схожі (≈ $12 950)",
-   "link": "https://t.me/Avto_Odesa/31810",
-   "photo": "data/cars/10444.jpg",
-   "photos": [
-    "data/cars/10444.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Golf",
    "year": 2011,
    "price_usd": 6500,
@@ -463,20 +475,6 @@
    "photo": "data/cars/10802.jpg",
    "photos": [
     "data/cars/10802.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz GLC-Class",
-   "year": 2019,
-   "price_usd": 25500,
-   "city": "",
-   "pct": 15,
-   "market_usd": 30000,
-   "why": "на 15% дешевше за схожі (≈ $30 000)",
-   "link": "https://t.me/OGAN_AUTO/11735",
-   "photo": "data/cars/10445.jpg",
-   "photos": [
-    "data/cars/10445.jpg"
    ]
   },
   {

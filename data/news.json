@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-05T14:37:22+00:00",
+ "updated": "2026-12-05T15:37:23+00:00",
  "news": [
+  {
+   "title": "Нові образи й емоційні зустрічі: що покажуть у 10 випуску \"Зважених та щасливих\"",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/people/novi-obrazi-y-emotsiyni-zustrichi-shcho-pokazhut-1796479354.html",
+   "photo": "data/news/84e05ecab2b6.jpg",
+   "date": "2026-12-05"
+  },
   {
    "title": "Копав яму для басейну й натрапив на 300-річний скарб: яку винагороду отримав чоловік",
    "source": "ТСН",
@@ -20,13 +27,6 @@
    "source": "NV",
    "link": "https://techno.nv.ua/ukr/popscience/viluchennya-vuglekislogo-gazu-z-povitrya-inzheneri-stvorili-deshevshiy-metod-50665174.html",
    "photo": "data/news/2eee13ba8392.jpg",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "До Дня волонтера у Коростені дітей нагородять відзнакою пам'яті полеглого воїна Андрія Дем'янчука",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/zhytomyr/1461504-do-dna-volontera-u-korosteni-ditej-nagorodat-vidznakou-pamati-poleglogo-voina-andria-demancuka/",
-   "photo": "data/news/7a2f176e4e81.jpg",
    "date": "2026-12-05"
   }
  ]
