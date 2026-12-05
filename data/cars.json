@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-05T07:00:46+00:00",
+ "updated": "2026-12-05T11:00:47+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
+  {
+   "title": "BMW 3 Series",
+   "year": 2012,
+   "price_usd": 5100,
+   "city": "Київ",
+   "pct": 58,
+   "market_usd": 12150,
+   "why": "на 58% дешевше за схожі (≈ $12 150)",
+   "link": "https://t.me/autobazarternopil/43458",
+   "photo": "data/cars/10946.jpg",
+   "photos": [
+    "data/cars/10946.jpg",
+    "data/cars/10946_2.jpg",
+    "data/cars/10946_3.jpg",
+    "data/cars/10946_4.jpg"
+   ]
+  },
   {
    "title": "Toyota Camry",
    "year": 2022,
@@ -81,10 +98,7 @@
    "link": "https://t.me/kievavto2/150019",
    "photo": "data/cars/10745.jpg",
    "photos": [
-    "data/cars/10745.jpg",
-    "data/cars/10745_2.jpg",
-    "data/cars/10745_3.jpg",
-    "data/cars/10745_4.jpg"
+    "data/cars/10745.jpg"
    ]
   },
   {
@@ -130,20 +144,6 @@
    ]
   },
   {
-   "title": "BMW 3 Series",
-   "year": 2013,
-   "price_usd": 9950,
-   "city": "Київ",
-   "pct": 18,
-   "market_usd": 12150,
-   "why": "на 18% дешевше за схожі (≈ $12 150)",
-   "link": "https://t.me/kievautotrade/11637",
-   "photo": "data/cars/10354.jpg",
-   "photos": [
-    "data/cars/10354.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Passat",
    "year": 2012,
    "price_usd": 8000,
@@ -172,6 +172,23 @@
     "data/cars/10937_2.jpg",
     "data/cars/10937_3.jpg",
     "data/cars/10937_4.jpg"
+   ]
+  },
+  {
+   "title": "Mazda 3",
+   "year": 2014,
+   "price_usd": 5200,
+   "city": "",
+   "pct": 56,
+   "market_usd": 11800,
+   "why": "на 56% дешевше за схожі (≈ $11 800)",
+   "link": "https://t.me/avtosnab_poltava/4424",
+   "photo": "data/cars/10980.jpg",
+   "photos": [
+    "data/cars/10980.jpg",
+    "data/cars/10980_2.jpg",
+    "data/cars/10980_3.jpg",
+    "data/cars/10980_4.jpg"
    ]
   },
   {
@@ -243,6 +260,18 @@
    ]
   },
   {
+   "title": "Audi A6",
+   "year": 2017,
+   "price_usd": 14190,
+   "city": "",
+   "pct": 31,
+   "market_usd": 20550,
+   "why": "на 31% дешевше за схожі (≈ $20 550)",
+   "link": "https://t.me/autofocus_ua_tg/73054",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Volkswagen Golf",
    "year": 1999,
    "price_usd": 2300,
@@ -267,10 +296,7 @@
    "link": "https://t.me/ua_autobazar/79424",
    "photo": "data/cars/10857.jpg",
    "photos": [
-    "data/cars/10857.jpg",
-    "data/cars/10857_2.jpg",
-    "data/cars/10857_3.jpg",
-    "data/cars/10857_4.jpg"
+    "data/cars/10857.jpg"
    ]
   },
   {
@@ -311,20 +337,6 @@
    "photo": "data/cars/10804.jpg",
    "photos": [
     "data/cars/10804.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2023,
-   "price_usd": 32500,
-   "city": "Одеса",
-   "pct": 20,
-   "market_usd": 40600,
-   "why": "на 20% дешевше за схожі (≈ $40 600)",
-   "link": "https://t.me/imperiya_auto/95093",
-   "photo": "data/cars/10362.jpg",
-   "photos": [
-    "data/cars/10362.jpg"
    ]
   },
   {
