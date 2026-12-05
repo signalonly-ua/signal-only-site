@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:00:48+00:00",
+ "updated": "2026-12-05T23:00:48+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -377,20 +377,6 @@
    "photo": "data/cars/10853.jpg",
    "photos": [
     "data/cars/10853.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2018,
-   "price_usd": 22900,
-   "city": "Одеса",
-   "pct": 18,
-   "market_usd": 27950,
-   "why": "на 18% дешевше за схожі (≈ $27 950)",
-   "link": "https://t.me/avtobazar_group/223256",
-   "photo": "data/cars/10520.jpg",
-   "photos": [
-    "data/cars/10520.jpg"
    ]
   },
   {
