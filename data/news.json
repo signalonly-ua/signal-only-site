@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-05T13:37:22+00:00",
+ "updated": "2026-12-05T14:37:22+00:00",
  "news": [
+  {
+   "title": "Копав яму для басейну й натрапив на 300-річний скарб: яку винагороду отримав чоловік",
+   "source": "ТСН",
+   "link": "https://tsn.ua/tsikavinki/kopav-iamu-dlia-baseynu-y-natrapyv-na-300-richnyy-skarb-skilky-znakhidka-prynesla-cholovikovi-3235803.html",
+   "photo": "data/news/9396a3b8eb45.jpg",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Люди, які народилися у 1970–1980-х, знаходять справжнє щастя у 7 буденних дрібницях",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/lyudi-yaki-narodilisya-u-1970-1980-h-znahodyat-spravzhnye-shchastya-u-7-budennih-dribnicyah-13581528.html",
+   "photo": "data/news/985992568fc7.jpg",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Врятувати планету. Інженери розробили дешевий метод вилучення вуглекислого газу з повітря за допомогою води",
+   "source": "NV",
+   "link": "https://techno.nv.ua/ukr/popscience/viluchennya-vuglekislogo-gazu-z-povitrya-inzheneri-stvorili-deshevshiy-metod-50665174.html",
+   "photo": "data/news/2eee13ba8392.jpg",
+   "date": "2026-12-05"
+  },
   {
    "title": "До Дня волонтера у Коростені дітей нагородять відзнакою пам'яті полеглого воїна Андрія Дем'янчука",
    "source": "Суспільне",
    "link": "https://suspilne.media/zhytomyr/1461504-do-dna-volontera-u-korosteni-ditej-nagorodat-vidznakou-pamati-poleglogo-voina-andria-demancuka/",
    "photo": "data/news/7a2f176e4e81.jpg",
    "date": "2026-12-05"
-  },
-  {
-   "title": "Хотіла врятувати телефон: у Кропивницькому дівчинка провалилася під кригу",
-   "source": "ТСН",
-   "link": "https://tsn.ua/ukrayina/khotila-vriatuvaty-telefon-u-kropyvnytskomu-divchynka-provalylasia-pid-kryhu-3235767.html",
-   "photo": "data/news/2462e4b11fe0.jpg",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Військовослужбовця з Тернопільщини нагородили «Золотим хрестом»",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/ternopil/1461553-vijskovosluzbovca-z-ternopilsini-nagorodili-zolotim-hrestom/",
-   "photo": "data/news/7492654e9279.jpg",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Венера у Скорпіоні змінить життя 3 знаків Зодіаку: астролог Рубі назвала щасливчиків",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/horoscopes/venera-skorpioni-zminit-zhittya-troh-znakiv-1796377133.html",
-   "photo": "data/news/397b1759d8de.jpg",
-   "date": "2026-12-04"
   }
  ]
 }
