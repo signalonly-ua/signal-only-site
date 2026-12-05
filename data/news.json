@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-05T12:37:22+00:00",
+ "updated": "2026-12-05T13:37:22+00:00",
  "news": [
+  {
+   "title": "До Дня волонтера у Коростені дітей нагородять відзнакою пам'яті полеглого воїна Андрія Дем'янчука",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/zhytomyr/1461504-do-dna-volontera-u-korosteni-ditej-nagorodat-vidznakou-pamati-poleglogo-voina-andria-demancuka/",
+   "photo": "data/news/7a2f176e4e81.jpg",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Хотіла врятувати телефон: у Кропивницькому дівчинка провалилася під кригу",
+   "source": "ТСН",
+   "link": "https://tsn.ua/ukrayina/khotila-vriatuvaty-telefon-u-kropyvnytskomu-divchynka-provalylasia-pid-kryhu-3235767.html",
+   "photo": "data/news/2462e4b11fe0.jpg",
+   "date": "2026-12-05"
+  },
   {
    "title": "Військовослужбовця з Тернопільщини нагородили «Золотим хрестом»",
    "source": "Суспільне",
@@ -9,24 +23,10 @@
    "date": "2026-12-05"
   },
   {
-   "title": "«Справді щасливий»: гірськолижник Одерматт вийшов на третє місце в історії за перемогами на етапах Кубка світу",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sport/1461534-spravdi-saslivij-odermatt-vijsov-na-trete-misce-v-istorii-za-peremogami-na-etapah-kubka-svitu/",
-   "photo": "data/news/7c2bb3b22099.jpg",
-   "date": "2026-12-05"
-  },
-  {
    "title": "Венера у Скорпіоні змінить життя 3 знаків Зодіаку: астролог Рубі назвала щасливчиків",
    "source": "РБК-Україна",
    "link": "https://styler.rbc.ua/rus/horoscopes/venera-skorpioni-zminit-zhittya-troh-znakiv-1796377133.html",
    "photo": "data/news/397b1759d8de.jpg",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Британська акторка Тільда Свінтон отримала нагороду Stand With Ukraine Awards",
-   "source": "Укрінформ: культура",
-   "link": "https://www.ukrinform.ua/rubric-culture/4191743-britanska-aktorka-tilda-svinton-otrimala-nagorodu-stand-with-ukraine-awards.html",
-   "photo": "data/news/81f2fbbfe251.jpg",
    "date": "2026-12-04"
   }
  ]
