@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-06T06:37:21+00:00",
+ "updated": "2026-12-06T07:37:21+00:00",
  "news": [
+  {
+   "title": "Протягом тижня у Полтавській ТГ народилось 57 малюків",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/poltava/1457416-protagom-tizna-u-poltavskij-tg-narodilos-57-malukiv/",
+   "photo": "data/news/65ed3380b969.jpg",
+   "date": "2026-12-06"
+  },
   {
    "title": "15-річний хлопець з Волині врятував 72-річну сусідку: підліток здивував сміливим вчинком — відео",
    "source": "ТСН",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/poltava/1461762-u-poltavi-nagorodili-laureata-literaturnoi-premii-grigir-hto-nim-stav/",
    "photo": "data/news/1460127e3e5d.jpg",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "П’ять українських проєктів здобули нагороди на Effie Awards Europe",
-   "source": "Укрінформ: суспільство",
-   "link": "https://www.ukrinform.ua/rubric-society/4192076-pat-ukrainskih-proektiv-zdobuli-nagorodi-na-effie-awards-europe.html",
-   "photo": "data/news/37f1df6b0b33.jpg",
    "date": "2026-12-05"
   }
  ]

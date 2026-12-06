@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:00:48+00:00",
+ "updated": "2026-12-06T07:00:48+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -377,20 +377,6 @@
    "photo": "data/cars/10853.jpg",
    "photos": [
     "data/cars/10853.jpg"
-   ]
-  },
-  {
-   "title": "Kia Sportage",
-   "year": 2012,
-   "price_usd": 10000,
-   "city": "",
-   "pct": 17,
-   "market_usd": 12050,
-   "why": "на 17% дешевше за схожі (≈ $12 050)",
-   "link": "https://t.me/avto_kyiv_adt/28768",
-   "photo": "data/cars/10535.jpg",
-   "photos": [
-    "data/cars/10535.jpg"
    ]
   },
   {
