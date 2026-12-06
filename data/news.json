@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-06T16:37:22+00:00",
+ "updated": "2026-12-06T17:37:24+00:00",
  "news": [
   {
    "title": "До дня волонтера Зеленський нагородив шістьох представників запорізьких благодійних та громадських організацій",
    "source": "Суспільне",
    "link": "https://suspilne.media/zaporizhzhia/1461911-do-dna-volontera-zelenskij-nagorodiv-sistoh-predstavnikiv-zaporizkih-blagodijnih-ta-gromadskih-organizacij/",
    "photo": "data/news/591091b4c527.jpg",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Воротар Ганновера забив неймовірний гол на останніх секундах матчу і врятував команду від поразки — відео",
-   "source": "NV",
-   "link": "https://sport.nv.ua/ukr/football/gannover-gerta-gol-golkipera-vaynkaufa-na-ostannih-hvilinah-video-50665603.html",
-   "photo": "data/news/48945809beb2.jpg",
    "date": "2026-12-06"
   },
   {
@@ -27,6 +20,13 @@
    "source": "УНІАН",
    "link": "https://www.unian.ua/curiosities/yak-pozbutisya-paperu-na-odyazi-pislya-prannya-hitrist-pro-yaku-varto-znati-13582302.html",
    "photo": "data/news/fc8567a77a9d.jpg",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Зеленський нагородив 27 іноземців за підтримку України",
+   "source": "Укрінформ: суспільство",
+   "link": "https://www.ukrinform.ua/rubric-society/4192211-zelenskij-nagorodiv-27-inozemciv-za-pidtrimku-ukraini.html",
+   "photo": "data/news/e488023930de.jpg",
    "date": "2026-12-06"
   }
  ]
