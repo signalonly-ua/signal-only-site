@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:00:50+00:00",
+ "updated": "2026-12-06T23:00:51+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -386,6 +386,20 @@
    "photo": "data/cars/10853.jpg",
    "photos": [
     "data/cars/10853.jpg"
+   ]
+  },
+  {
+   "title": "Skoda Octavia",
+   "year": 2006,
+   "price_usd": 4100,
+   "city": "Луцьк",
+   "pct": 18,
+   "market_usd": 5000,
+   "why": "на 18% дешевше за схожі (≈ $5 000)",
+   "link": "https://t.me/avtobazar_group/225217",
+   "photo": "data/cars/11241.jpg",
+   "photos": [
+    "data/cars/11241.jpg"
    ]
   },
   {
