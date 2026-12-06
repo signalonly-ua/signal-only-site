@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-06T08:37:22+00:00",
+ "updated": "2026-12-06T09:37:22+00:00",
  "news": [
+  {
+   "title": "Зеленський нагородив 27 іноземців за підтримку України",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4192211-zelenskij-nagorodiv-27-inozemciv-za-pidtrimku-ukraini.html",
+   "photo": "data/news/e488023930de.jpg",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "У Харкові врятували собаку, якого залишили прив'язаним на морозі біля магазину: що відомо",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/kharkiv/1461865-u-harkovi-vratuvali-sobaku-akogo-zalisili-privazanim-na-morozi-bila-magazinu-so-vidomo/",
+   "photo": "data/news/4fdbf2a65bcd.jpg",
+   "date": "2026-12-06"
+  },
   {
    "title": "Збоченцями виявилися власні батьки: на Закарпатті бабуся врятувала онука від сексуальних знущань матері і вітчима",
    "source": "ТСН",
@@ -14,20 +28,6 @@
    "link": "https://suspilne.media/poltava/1457416-protagom-tizna-u-poltavskij-tg-narodilos-57-malukiv/",
    "photo": "data/news/65ed3380b969.jpg",
    "date": "2026-12-06"
-  },
-  {
-   "title": "15-річний хлопець з Волині врятував 72-річну сусідку: підліток здивував сміливим вчинком — відео",
-   "source": "ТСН",
-   "link": "https://tsn.ua/exclusive/15-richnyy-khlopets-z-volyni-vriatuvav-72-richnu-susidku-pidlitok-zdyvuvav-smilyvym-vchynkom-video-3235063.html",
-   "photo": "data/news/8af0c89f3f43.jpg",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Американський F-16 розбився біля Ормузької протоки, пілот врятувався",
-   "source": "Радіо Свобода",
-   "link": "https://www.radiosvoboda.org/a/news-amerykanskyi-f-16-ormuzka-protoka/33914022.html",
-   "photo": "data/news/f0ef0ed66ef9.jpg",
-   "date": "2026-12-05"
   }
  ]
 }
