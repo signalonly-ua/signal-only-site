@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:00:49+00:00",
+ "updated": "2026-12-06T15:00:50+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -71,6 +71,20 @@
    ]
   },
   {
+   "title": "BMW X7",
+   "year": 2020,
+   "price_usd": 42500,
+   "city": "Київ",
+   "pct": 28,
+   "market_usd": 59050,
+   "why": "на 28% дешевше за схожі (≈ $59 050)",
+   "link": "https://t.me/kievavto2/150340",
+   "photo": "data/cars/11183.jpg",
+   "photos": [
+    "data/cars/11183.jpg"
+   ]
+  },
+  {
    "title": "BMW X6",
    "year": 2023,
    "price_usd": 69900,
@@ -85,31 +99,45 @@
    ]
   },
   {
-   "title": "Mitsubishi Outlander",
-   "year": 2008,
-   "price_usd": 6900,
+   "title": "Audi Q7",
+   "year": 2015,
+   "price_usd": 16990,
    "city": "Київ",
-   "pct": 23,
-   "market_usd": 8950,
-   "why": "на 23% дешевше за схожі (≈ $8 950)",
-   "link": "https://t.me/imperiya_auto/95134",
-   "photo": "data/cars/10594.jpg",
+   "pct": 26,
+   "market_usd": 22950,
+   "why": "на 26% дешевше за схожі (≈ $22 950)",
+   "link": "https://t.me/autofocus_ua_tg/73222",
+   "photo": "data/cars/11166.jpg",
    "photos": [
-    "data/cars/10594.jpg"
+    "data/cars/11166.jpg"
    ]
   },
   {
-   "title": "Ford Edge",
-   "year": 2017,
-   "price_usd": 12490,
+   "title": "Opel Astra",
+   "year": 2011,
+   "price_usd": 4790,
    "city": "Київ",
    "pct": 20,
-   "market_usd": 15600,
-   "why": "на 20% дешевше за схожі (≈ $15 600)",
-   "link": "https://t.me/autofocus_ua_tg/72822",
-   "photo": "data/cars/10638.jpg",
+   "market_usd": 6000,
+   "why": "на 20% дешевше за схожі (≈ $6 000)",
+   "link": "https://t.me/autofocus_ua_tg/73232",
+   "photo": "data/cars/11171.jpg",
    "photos": [
-    "data/cars/10638.jpg"
+    "data/cars/11171.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz GLE-Class",
+   "year": 2019,
+   "price_usd": 37990,
+   "city": "Київ",
+   "pct": 19,
+   "market_usd": 46900,
+   "why": "на 19% дешевше за схожі (≈ $46 900)",
+   "link": "https://t.me/autofocus_ua_tg/73211",
+   "photo": "data/cars/11144.jpg",
+   "photos": [
+    "data/cars/11144.jpg"
    ]
   },
   {
@@ -124,6 +152,20 @@
    "photo": "data/cars/10808.jpg",
    "photos": [
     "data/cars/10808.jpg"
+   ]
+  },
+  {
+   "title": "Porsche Cayenne",
+   "year": 2019,
+   "price_usd": 33900,
+   "city": "Київ",
+   "pct": 15,
+   "market_usd": 39900,
+   "why": "на 15% дешевше за схожі (≈ $39 900)",
+   "link": "https://t.me/kievautotrade/11689",
+   "photo": "data/cars/11191.jpg",
+   "photos": [
+    "data/cars/11191.jpg"
    ]
   },
   {
@@ -209,6 +251,23 @@
     "data/cars/10988_2.jpg",
     "data/cars/10988_3.jpg",
     "data/cars/10988_4.jpg"
+   ]
+  },
+  {
+   "title": "Audi Q7",
+   "year": 2013,
+   "price_usd": 9500,
+   "city": "",
+   "pct": 40,
+   "market_usd": 15850,
+   "why": "на 40% дешевше за схожі (≈ $15 850)",
+   "link": "https://t.me/autobazarternopil/43486",
+   "photo": "data/cars/11161.jpg",
+   "photos": [
+    "data/cars/11161.jpg",
+    "data/cars/11161_2.jpg",
+    "data/cars/11161_3.jpg",
+    "data/cars/11161_4.jpg"
    ]
   },
   {
@@ -347,20 +406,6 @@
    "photos": []
   },
   {
-   "title": "Mazda CX-5",
-   "year": 2015,
-   "price_usd": 11000,
-   "city": "Кременчук",
-   "pct": 19,
-   "market_usd": 13600,
-   "why": "на 19% дешевше за схожі (≈ $13 600)",
-   "link": "https://t.me/avtobazar_group/223587",
-   "photo": "data/cars/10637.jpg",
-   "photos": [
-    "data/cars/10637.jpg"
-   ]
-  },
-  {
    "title": "BMW 5 Series",
    "year": 2018,
    "price_usd": 22500,
@@ -400,20 +445,6 @@
    "photo": "data/cars/10802.jpg",
    "photos": [
     "data/cars/10802.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2024,
-   "price_usd": 30090,
-   "city": "",
-   "pct": 15,
-   "market_usd": 35400,
-   "why": "на 15% дешевше за схожі (≈ $35 400)",
-   "link": "https://t.me/avtobazar_group/223578",
-   "photo": "data/cars/10629.jpg",
-   "photos": [
-    "data/cars/10629.jpg"
    ]
   },
   {
