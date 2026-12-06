@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-06T09:37:22+00:00",
+ "updated": "2026-12-06T10:37:26+00:00",
  "news": [
+  {
+   "title": "Серветка розсипалася в пральній машині: як врятувати одяг від паперових шматочків",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/yak-pozbutisya-paperu-na-odyazi-pislya-prannya-hitrist-pro-yaku-varto-znati-13582302.html",
+   "photo": "data/news/fc8567a77a9d.jpg",
+   "date": "2026-12-06"
+  },
   {
    "title": "Зеленський нагородив 27 іноземців за підтримку України",
    "source": "Укрінформ",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/ukrayina/zbochentsiamy-vyiavylysia-vlasni-batky-na-zakarpatti-babusia-vriatuvala-onuka-vid-seksualnykh-znushchan-materi-i-vitchyma-3236155.html",
    "photo": "data/news/1bd3d022fa8a.jpg",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Протягом тижня у Полтавській ТГ народилось 57 малюків",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/poltava/1457416-protagom-tizna-u-poltavskij-tg-narodilos-57-malukiv/",
-   "photo": "data/news/65ed3380b969.jpg",
    "date": "2026-12-06"
   }
  ]
