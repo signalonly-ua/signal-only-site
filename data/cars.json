@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:00:50+00:00",
+ "updated": "2026-12-06T19:00:50+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -51,23 +51,6 @@
     "data/cars/10995_2.jpg",
     "data/cars/10995_3.jpg",
     "data/cars/10995_4.jpg"
-   ]
-  },
-  {
-   "title": "Mitsubishi Lancer",
-   "year": 2008,
-   "price_usd": 3790,
-   "city": "Київ",
-   "pct": 31,
-   "market_usd": 5500,
-   "why": "на 31% дешевше за схожі (≈ $5 500)",
-   "link": "https://t.me/autofocus_ua_tg/72842",
-   "photo": "data/cars/10680.jpg",
-   "photos": [
-    "data/cars/10680.jpg",
-    "data/cars/10680_2.jpg",
-    "data/cars/10680_3.jpg",
-    "data/cars/10680_4.jpg"
    ]
   },
   {
@@ -220,23 +203,6 @@
    ]
   },
   {
-   "title": "Skoda Octavia",
-   "year": 2008,
-   "price_usd": 3500,
-   "city": "",
-   "pct": 44,
-   "market_usd": 6250,
-   "why": "на 44% дешевше за схожі (≈ $6 250)",
-   "link": "https://t.me/autobazarkhmelnytskyiua/37277",
-   "photo": "data/cars/10681.jpg",
-   "photos": [
-    "data/cars/10681.jpg",
-    "data/cars/10681_2.jpg",
-    "data/cars/10681_3.jpg",
-    "data/cars/10681_4.jpg"
-   ]
-  },
-  {
    "title": "Toyota Camry",
    "year": 2023,
    "price_usd": 19950,
@@ -322,7 +288,10 @@
    "link": "https://t.me/prodazhavtoif/12935",
    "photo": "data/cars/11033.jpg",
    "photos": [
-    "data/cars/11033.jpg"
+    "data/cars/11033.jpg",
+    "data/cars/11033_2.jpg",
+    "data/cars/11033_3.jpg",
+    "data/cars/11033_4.jpg"
    ]
   },
   {
