@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-06T07:37:21+00:00",
+ "updated": "2026-12-06T08:37:22+00:00",
  "news": [
+  {
+   "title": "Збоченцями виявилися власні батьки: на Закарпатті бабуся врятувала онука від сексуальних знущань матері і вітчима",
+   "source": "ТСН",
+   "link": "https://tsn.ua/ukrayina/zbochentsiamy-vyiavylysia-vlasni-batky-na-zakarpatti-babusia-vriatuvala-onuka-vid-seksualnykh-znushchan-materi-i-vitchyma-3236155.html",
+   "photo": "data/news/1bd3d022fa8a.jpg",
+   "date": "2026-12-06"
+  },
   {
    "title": "Протягом тижня у Полтавській ТГ народилось 57 малюків",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "Радіо Свобода",
    "link": "https://www.radiosvoboda.org/a/news-amerykanskyi-f-16-ormuzka-protoka/33914022.html",
    "photo": "data/news/f0ef0ed66ef9.jpg",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "У Полтаві нагородили лауреата літературної премії «Григір»: хто ним став",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/poltava/1461762-u-poltavi-nagorodili-laureata-literaturnoi-premii-grigir-hto-nim-stav/",
-   "photo": "data/news/1460127e3e5d.jpg",
    "date": "2026-12-05"
   }
  ]
