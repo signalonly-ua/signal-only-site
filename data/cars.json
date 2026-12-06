@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:00:48+00:00",
+ "updated": "2026-12-06T11:00:49+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -34,23 +34,6 @@
     "data/cars/10872_2.jpg",
     "data/cars/10872_3.jpg",
     "data/cars/10872_4.jpg"
-   ]
-  },
-  {
-   "title": "Mazda 3",
-   "year": 2023,
-   "price_usd": 12500,
-   "city": "Київ",
-   "pct": 37,
-   "market_usd": 19850,
-   "why": "на 37% дешевше за схожі (≈ $19 850)",
-   "link": "https://t.me/avtobazar_group/223394",
-   "photo": "data/cars/10552.jpg",
-   "photos": [
-    "data/cars/10552.jpg",
-    "data/cars/10552_2.jpg",
-    "data/cars/10552_3.jpg",
-    "data/cars/10552_4.jpg"
    ]
   },
   {
@@ -352,6 +335,18 @@
    ]
   },
   {
+   "title": "Opel Astra",
+   "year": 2009,
+   "price_usd": 4490,
+   "city": "Львів",
+   "pct": 21,
+   "market_usd": 5700,
+   "why": "на 21% дешевше за схожі (≈ $5 700)",
+   "link": "https://t.me/autoparkua4/85378",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Mazda CX-5",
    "year": 2015,
    "price_usd": 11000,
@@ -380,17 +375,17 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2006,
-   "price_usd": 3900,
-   "city": "Харків",
-   "pct": 16,
-   "market_usd": 4650,
-   "why": "на 16% дешевше за схожі (≈ $4 650)",
-   "link": "https://t.me/avto_kh/105981",
-   "photo": "data/cars/10577.jpg",
+   "title": "Ford Mustang",
+   "year": 2015,
+   "price_usd": 10999,
+   "city": "",
+   "pct": 17,
+   "market_usd": 13250,
+   "why": "на 17% дешевше за схожі (≈ $13 250)",
+   "link": "https://t.me/robota_in_uzhgorod/26693",
+   "photo": "data/cars/11132.jpg",
    "photos": [
-    "data/cars/10577.jpg"
+    "data/cars/11132.jpg"
    ]
   },
   {

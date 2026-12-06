@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-06T10:37:26+00:00",
+ "updated": "2026-12-06T11:37:22+00:00",
  "news": [
+  {
+   "title": "Люди, які народилися в ці місяці, приречені на великий успіх",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/lite/astrology/astrologiya-ta-numerologiya-yak-misyac-narodzhennya-vplivaye-na-uspih-i-dolyu-lyudini-13582356.html",
+   "photo": "data/news/b58460483017.jpg",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Час щось змінювати. Чотири типи стосунків, що зайшли в глухий кут, і як їх врятувати",
+   "source": "NV",
+   "link": "https://nv.ua/ukr/blogs/poradi-psihologa-param-4-tipi-bezperspektivnih-stosunkiv-i-yak-jih-vipraviti-50663269.html",
+   "photo": "data/news/f459249614a3.jpg",
+   "date": "2026-12-06"
+  },
   {
    "title": "Серветка розсипалася в пральній машині: як врятувати одяг від паперових шматочків",
    "source": "УНІАН",
@@ -13,20 +27,6 @@
    "source": "Укрінформ",
    "link": "https://www.ukrinform.ua/rubric-society/4192211-zelenskij-nagorodiv-27-inozemciv-za-pidtrimku-ukraini.html",
    "photo": "data/news/e488023930de.jpg",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "У Харкові врятували собаку, якого залишили прив'язаним на морозі біля магазину: що відомо",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/kharkiv/1461865-u-harkovi-vratuvali-sobaku-akogo-zalisili-privazanim-na-morozi-bila-magazinu-so-vidomo/",
-   "photo": "data/news/4fdbf2a65bcd.jpg",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Збоченцями виявилися власні батьки: на Закарпатті бабуся врятувала онука від сексуальних знущань матері і вітчима",
-   "source": "ТСН",
-   "link": "https://tsn.ua/ukrayina/zbochentsiamy-vyiavylysia-vlasni-batky-na-zakarpatti-babusia-vriatuvala-onuka-vid-seksualnykh-znushchan-materi-i-vitchyma-3236155.html",
-   "photo": "data/news/1bd3d022fa8a.jpg",
    "date": "2026-12-06"
   }
  ]
