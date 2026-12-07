@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:15:27+00:00",
+ "updated": "2026-12-07T19:15:28+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -47,10 +47,7 @@
    "link": "https://t.me/autofocus_ua_tg/73358",
    "photo": "data/cars/11329.jpg",
    "photos": [
-    "data/cars/11329.jpg",
-    "data/cars/11329_2.jpg",
-    "data/cars/11329_3.jpg",
-    "data/cars/11329_4.jpg"
+    "data/cars/11329.jpg"
    ]
   },
   {
@@ -121,6 +118,34 @@
    "photo": "data/cars/11144.jpg",
    "photos": [
     "data/cars/11144.jpg"
+   ]
+  },
+  {
+   "title": "Audi A4",
+   "year": 2019,
+   "price_usd": 17555,
+   "city": "Бровари",
+   "pct": 18,
+   "market_usd": 21400,
+   "why": "на 18% дешевше за схожі (≈ $21 400)",
+   "link": "https://t.me/avtobazar_group/225679",
+   "photo": "data/cars/11384.jpg",
+   "photos": [
+    "data/cars/11384.jpg"
+   ]
+  },
+  {
+   "title": "Porsche Panamera",
+   "year": 2018,
+   "price_usd": 36900,
+   "city": "Київ",
+   "pct": 18,
+   "market_usd": 45000,
+   "why": "на 18% дешевше за схожі (≈ $45 000)",
+   "link": "https://t.me/kievautotrade/11716",
+   "photo": "data/cars/11412.jpg",
+   "photos": [
+    "data/cars/11412.jpg"
    ]
   },
   {
@@ -282,6 +307,23 @@
    ]
   },
   {
+   "title": "Skoda Octavia",
+   "year": 2006,
+   "price_usd": 2800,
+   "city": "",
+   "pct": 41,
+   "market_usd": 4750,
+   "why": "на 41% дешевше за схожі (≈ $4 750)",
+   "link": "https://t.me/ua_autobazar/79571",
+   "photo": "data/cars/11425.jpg",
+   "photos": [
+    "data/cars/11425.jpg",
+    "data/cars/11425_2.jpg",
+    "data/cars/11425_3.jpg",
+    "data/cars/11425_4.jpg"
+   ]
+  },
+  {
    "title": "Audi Q7",
    "year": 2013,
    "price_usd": 9500,
@@ -377,6 +419,20 @@
    "photos": []
   },
   {
+   "title": "BMW 5 Series",
+   "year": 2009,
+   "price_usd": 8499,
+   "city": "",
+   "pct": 19,
+   "market_usd": 10500,
+   "why": "на 19% дешевше за схожі (≈ $10 500)",
+   "link": "https://t.me/topavtozp/36397",
+   "photo": "data/cars/11419.jpg",
+   "photos": [
+    "data/cars/11419.jpg"
+   ]
+  },
+  {
    "title": "Skoda Octavia",
    "year": 2006,
    "price_usd": 4100,
@@ -405,6 +461,20 @@
    ]
   },
   {
+   "title": "Volkswagen Golf",
+   "year": 2012,
+   "price_usd": 6500,
+   "city": "",
+   "pct": 17,
+   "market_usd": 7850,
+   "why": "на 17% дешевше за схожі (≈ $7 850)",
+   "link": "https://t.me/avtobazar_group/225744",
+   "photo": "data/cars/11410.jpg",
+   "photos": [
+    "data/cars/11410.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Passat",
    "year": 2012,
    "price_usd": 8000,
@@ -416,6 +486,20 @@
    "photo": "data/cars/11130.jpg",
    "photos": [
     "data/cars/11130.jpg"
+   ]
+  },
+  {
+   "title": "Skoda Superb",
+   "year": 2010,
+   "price_usd": 7900,
+   "city": "Запоріжжя",
+   "pct": 15,
+   "market_usd": 9300,
+   "why": "на 15% дешевше за схожі (≈ $9 300)",
+   "link": "https://t.me/avto1_zp/18762",
+   "photo": "data/cars/11389.jpg",
+   "photos": [
+    "data/cars/11389.jpg"
    ]
   }
  ]
