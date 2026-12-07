@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:37:22+00:00",
+ "updated": "2026-12-07T07:37:23+00:00",
  "news": [
   {
    "title": "Десантників 95 бригади з Житомирщини відзначили державними і відомчими нагородами та присвоїли нові звання",
@@ -16,17 +16,17 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Люди, які народилися в ці місяці, приречені на великий успіх",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/astrology/astrologiya-ta-numerologiya-yak-misyac-narodzhennya-vplivaye-na-uspih-i-dolyu-lyudini-13582356.html",
-   "photo": "data/news/b58460483017.jpg",
-   "date": "2026-12-06"
-  },
-  {
    "title": "Зеленський нагородив 27 іноземців за підтримку України",
    "source": "Укрінформ: суспільство",
    "link": "https://www.ukrinform.ua/rubric-society/4192211-zelenskij-nagorodiv-27-inozemciv-za-pidtrimku-ukraini.html",
    "photo": "data/news/e488023930de.jpg",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Збоченцями виявилися власні батьки: на Закарпатті бабуся врятувала онука від сексуальних знущань матері і вітчима",
+   "source": "ТСН",
+   "link": "https://tsn.ua/ukrayina/zbochentsiamy-vyiavylysia-vlasni-batky-na-zakarpatti-babusia-vriatuvala-onuka-vid-seksualnykh-znushchan-materi-i-vitchyma-3236155.html",
+   "photo": "data/news/1bd3d022fa8a.jpg",
    "date": "2026-12-06"
   }
  ]
