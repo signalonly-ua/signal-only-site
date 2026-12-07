@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07T17:37:25+00:00",
+ "updated": "2026-12-07T18:37:24+00:00",
  "news": [
+  {
+   "title": "Китайський гороскоп на 8 грудня: астролог Гміттер назвала чотирьох щасливчиків",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/horoscopes/kitayskiy-goroskop-8-grudnya-astrolog-gmitter-1796639275.html",
+   "photo": "data/news/0cd3487752e5.jpg",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "12 нагород на World Cheese Awards ‒ в українських сирів",
+   "source": "AgroTimes",
+   "link": "https://agrotimes.ua/tvarinnitstvo/12-nagorod-na-world-cheese-awards-%e2%80%92-v-ukrayinskyh-syriv/",
+   "photo": "data/news/f0f6decd1503.jpg",
+   "date": "2026-12-07"
+  },
   {
    "title": "Люди, які народилися в ці місяці, мають \"нічну душу\": що це означає",
    "source": "УНІАН",
@@ -14,20 +28,6 @@
    "link": "https://suspilne.media/culture/1462241-semero-ukrainskih-fotografiv-zdobuli-nagorodi-na-premii-tokyo-international-foto-awards-2026/",
    "photo": "data/news/916b1fc9e9a5.jpg",
    "date": "2026-12-07"
-  },
-  {
-   "title": "Не гроші й не успіх: п’ять простих речей, які роблять міленіалів по-справжньому щасливими",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/ne-hroshi-y-ne-uspikh-piat-prostykh-rechey-iaki-robliat-milenialiv-po-spravznyomu-shchaslyvymy-3236831.html",
-   "photo": "data/news/58922f29c384.jpg",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Зеленський нагородив 27 іноземців за підтримку України",
-   "source": "Укрінформ: суспільство",
-   "link": "https://www.ukrinform.ua/rubric-society/4192211-zelenskij-nagorodiv-27-inozemciv-za-pidtrimku-ukraini.html",
-   "photo": "data/news/e488023930de.jpg",
-   "date": "2026-12-06"
   }
  ]
 }
