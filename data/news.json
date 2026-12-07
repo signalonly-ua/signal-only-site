@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-07T07:37:23+00:00",
+ "updated": "2026-12-07T08:37:22+00:00",
  "news": [
+  {
+   "title": "Не гроші й не успіх: п’ять простих речей, які роблять міленіалів по-справжньому щасливими",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/ne-hroshi-y-ne-uspikh-piat-prostykh-rechey-iaki-robliat-milenialiv-po-spravznyomu-shchaslyvymy-3236831.html",
+   "photo": "data/news/58922f29c384.jpg",
+   "date": "2026-12-07"
+  },
   {
    "title": "Десантників 95 бригади з Житомирщини відзначили державними і відомчими нагородами та присвоїли нові звання",
    "source": "Суспільне",
@@ -9,24 +16,10 @@
    "date": "2026-12-07"
   },
   {
-   "title": "До дня волонтера Зеленський нагородив шістьох представників запорізьких благодійних та громадських організацій",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/zaporizhzhia/1461911-do-dna-volontera-zelenskij-nagorodiv-sistoh-predstavnikiv-zaporizkih-blagodijnih-ta-gromadskih-organizacij/",
-   "photo": "data/news/591091b4c527.jpg",
-   "date": "2026-12-06"
-  },
-  {
    "title": "Зеленський нагородив 27 іноземців за підтримку України",
    "source": "Укрінформ: суспільство",
    "link": "https://www.ukrinform.ua/rubric-society/4192211-zelenskij-nagorodiv-27-inozemciv-za-pidtrimku-ukraini.html",
    "photo": "data/news/e488023930de.jpg",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Збоченцями виявилися власні батьки: на Закарпатті бабуся врятувала онука від сексуальних знущань матері і вітчима",
-   "source": "ТСН",
-   "link": "https://tsn.ua/ukrayina/zbochentsiamy-vyiavylysia-vlasni-batky-na-zakarpatti-babusia-vriatuvala-onuka-vid-seksualnykh-znushchan-materi-i-vitchyma-3236155.html",
-   "photo": "data/news/1bd3d022fa8a.jpg",
    "date": "2026-12-06"
   }
  ]
