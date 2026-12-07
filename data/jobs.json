@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-07T21:10:25+00:00",
+ "updated": "2026-12-07T23:10:25+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Бармен, Офіціант, Адміністратор",
+   "city": "",
+   "district": "",
+   "salary": "від 35 000 грн",
+   "employment": "Стажування",
+   "date": "2026-12-07T22:29:42+00:00",
+   "link": "https://t.me/kharkov_robota_vakansiiq/43164"
+  },
+  {
+   "position": "Фармацевт",
+   "city": "Черкаси",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2026-12-07T22:21:57+00:00",
+   "link": "https://t.me/cherkasy_rabota_vakansii/11541"
+  },
   {
    "position": "Пекар, Перукар",
    "city": "",
@@ -163,24 +181,6 @@
    "employment": "Повна зайнятість · Неповна / підробіток",
    "date": "2026-12-07T17:37:28+00:00",
    "link": "https://t.me/workua_kyiv/93530"
-  },
-  {
-   "position": "Комплектувальник",
-   "city": "Хмельницький",
-   "district": "",
-   "salary": "від 28 000 грн",
-   "employment": "Повна зайнятість (5/2)",
-   "date": "2026-12-07T17:34:30+00:00",
-   "link": "https://t.me/khmelnitskiyq_rabota_podrabotka/7125"
-  },
-  {
-   "position": "Водій",
-   "city": "Запоріжжя",
-   "district": "",
-   "salary": "від 35 000 грн",
-   "employment": "",
-   "date": "2026-12-07T17:28:43+00:00",
-   "link": "https://t.me/zaporozheq_rabota_vakansii/7440"
   }
  ]
 }
