@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:15:25+00:00",
+ "updated": "2026-12-07T11:15:26+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -82,6 +82,20 @@
    ]
   },
   {
+   "title": "Audi A6",
+   "year": 2012,
+   "price_usd": 9500,
+   "city": "Київ",
+   "pct": 24,
+   "market_usd": 12500,
+   "why": "на 24% дешевше за схожі (≈ $12 500)",
+   "link": "https://t.me/imperiya_auto/95329",
+   "photo": "data/cars/11287.jpg",
+   "photos": [
+    "data/cars/11287.jpg"
+   ]
+  },
+  {
    "title": "Opel Astra",
    "year": 2011,
    "price_usd": 4790,
@@ -121,6 +135,20 @@
    "photo": "data/cars/10808.jpg",
    "photos": [
     "data/cars/10808.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2008,
+   "price_usd": 6800,
+   "city": "Київ",
+   "pct": 16,
+   "market_usd": 8100,
+   "why": "на 16% дешевше за схожі (≈ $8 100)",
+   "link": "https://t.me/avtobazar_group/225390",
+   "photo": "data/cars/11289.jpg",
+   "photos": [
+    "data/cars/11289.jpg"
    ]
   },
   {
@@ -169,6 +197,40 @@
     "data/cars/10980_2.jpg",
     "data/cars/10980_3.jpg",
     "data/cars/10980_4.jpg"
+   ]
+  },
+  {
+   "title": "Daewoo Lanos",
+   "year": 2006,
+   "price_usd": 1200,
+   "city": "",
+   "pct": 56,
+   "market_usd": 2750,
+   "why": "на 56% дешевше за схожі (≈ $2 750)",
+   "link": "https://t.me/autobazardnepr/46109",
+   "photo": "data/cars/11255.jpg",
+   "photos": [
+    "data/cars/11255.jpg",
+    "data/cars/11255_2.jpg",
+    "data/cars/11255_3.jpg",
+    "data/cars/11255_4.jpg"
+   ]
+  },
+  {
+   "title": "Opel Zafira",
+   "year": 2007,
+   "price_usd": 2300,
+   "city": "",
+   "pct": 56,
+   "market_usd": 5250,
+   "why": "на 56% дешевше за схожі (≈ $5 250)",
+   "link": "https://t.me/autobazar_kharkiv/45377",
+   "photo": "data/cars/11311.jpg",
+   "photos": [
+    "data/cars/11311.jpg",
+    "data/cars/11311_2.jpg",
+    "data/cars/11311_3.jpg",
+    "data/cars/11311_4.jpg"
    ]
   },
   {
