@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:15:31+00:00",
+ "updated": "2026-12-08T19:15:31+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -352,6 +352,23 @@
    ]
   },
   {
+   "title": "Opel Zafira",
+   "year": 2008,
+   "price_usd": 3800,
+   "city": "Луцьк",
+   "pct": 31,
+   "market_usd": 5500,
+   "why": "на 31% дешевше за схожі (≈ $5 500)",
+   "link": "https://t.me/lutsk_autobazar/33221",
+   "photo": "data/cars/11612.jpg",
+   "photos": [
+    "data/cars/11612.jpg",
+    "data/cars/11612_2.jpg",
+    "data/cars/11612_3.jpg",
+    "data/cars/11612_4.jpg"
+   ]
+  },
+  {
    "title": "Renault Megane",
    "year": 2012,
    "price_usd": 5200,
@@ -362,10 +379,21 @@
    "link": "https://t.me/avtobazar_group/225972",
    "photo": "data/cars/11465.jpg",
    "photos": [
-    "data/cars/11465.jpg",
-    "data/cars/11465_2.jpg",
-    "data/cars/11465_3.jpg",
-    "data/cars/11465_4.jpg"
+    "data/cars/11465.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz S-Class",
+   "year": 2017,
+   "price_usd": 32500,
+   "city": "Львів",
+   "pct": 28,
+   "market_usd": 45150,
+   "why": "на 28% дешевше за схожі (≈ $45 150)",
+   "link": "https://t.me/GoldCarsLviv/38876",
+   "photo": "data/cars/11567.jpg",
+   "photos": [
+    "data/cars/11567.jpg"
    ]
   },
   {

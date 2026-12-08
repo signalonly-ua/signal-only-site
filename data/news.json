@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T18:37:24+00:00",
+ "updated": "2026-12-08T19:37:23+00:00",
  "news": [
+  {
+   "title": "Анна Трінчер похизувалася незвичайним подарунком на Миколая: \"Я надзвичайно щаслива\"",
+   "source": "ТСН",
+   "link": "https://tsn.ua/glamur/anna-trincher-pokhyzuvalasia-nezvychaynym-podarunkom-na-mykolaia-ia-nadzvychayno-shchaslyva-3238723.html",
+   "photo": "data/news/5142232c72ac.jpg",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Зірки обіцяють щедру винагороду: життя трьох знаків зодіаку зміниться на краще 9 грудня",
+   "source": "ТСН",
+   "link": "https://tsn.ua/astrologiya/zirky-obitsiaiut-shchedru-vynahorodu-zyttia-tryokh-znakiv-zodiaku-zminytsia-na-krashche-9-hrudnia-3238587.html",
+   "photo": "data/news/0349c4acf444.jpg",
+   "date": "2026-12-08"
+  },
   {
    "title": "Останній молодик 2026 року: три знаки Зодіаку опиняться серед щасливчиків",
    "source": "УНІАН",
@@ -9,25 +23,11 @@
    "date": "2026-12-08"
   },
   {
-   "title": "\"Дуже вдячна\": відома українська співачка зробила несподіване зізнання про скандального Потапа",
-   "source": "ТСН",
-   "link": "https://tsn.ua/glamur/duze-vdiachna-vidoma-ukrayinska-spivachka-zrobyla-nespodivane-ziznannia-pro-skandalnoho-potapa-3238371.html",
-   "photo": "data/news/05b21595cc65.jpg",
-   "date": "2026-12-08"
-  },
-  {
    "title": "Відома співачка емоційно висловилася про скандального Потапа: \"Дуже вдячна\"",
    "source": "УНІАН",
    "link": "https://www.unian.ua/lite/stars/potap-spivachka-mishel-andrade-emociyno-vislovilasya-pro-skandalnogo-repera-13584537.html",
    "photo": "data/news/0fee9f446566.jpg",
    "date": "2026-12-08"
-  },
-  {
-   "title": "Китайський гороскоп на 8 грудня: астролог Гміттер назвала чотирьох щасливчиків",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/horoscopes/kitayskiy-goroskop-8-grudnya-astrolog-gmitter-1796639275.html",
-   "photo": "data/news/0cd3487752e5.jpg",
-   "date": "2026-12-07"
   }
  ]
 }
