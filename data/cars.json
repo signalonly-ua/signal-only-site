@@ -1,24 +1,7 @@
 {
- "updated": "2026-12-08T07:15:28+00:00",
+ "updated": "2026-12-08T11:15:30+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "BMW 3 Series",
-   "year": 2012,
-   "price_usd": 5100,
-   "city": "Київ",
-   "pct": 58,
-   "market_usd": 12150,
-   "why": "на 58% дешевше за схожі (≈ $12 150)",
-   "link": "https://t.me/autobazarternopil/43458",
-   "photo": "data/cars/10946.jpg",
-   "photos": [
-    "data/cars/10946.jpg",
-    "data/cars/10946_2.jpg",
-    "data/cars/10946_3.jpg",
-    "data/cars/10946_4.jpg"
-   ]
-  },
   {
    "title": "Alfa Romeo Giulia",
    "year": 2019,
@@ -93,6 +76,20 @@
    "photo": "data/cars/11287.jpg",
    "photos": [
     "data/cars/11287.jpg"
+   ]
+  },
+  {
+   "title": "Ford Focus",
+   "year": 2008,
+   "price_usd": 3990,
+   "city": "Київ",
+   "pct": 23,
+   "market_usd": 5200,
+   "why": "на 23% дешевше за схожі (≈ $5 200)",
+   "link": "https://t.me/autofocus_ua_tg/73463",
+   "photo": "data/cars/11470.jpg",
+   "photos": [
+    "data/cars/11470.jpg"
    ]
   },
   {
@@ -208,23 +205,6 @@
    ]
   },
   {
-   "title": "Mazda 3",
-   "year": 2014,
-   "price_usd": 5200,
-   "city": "",
-   "pct": 56,
-   "market_usd": 11800,
-   "why": "на 56% дешевше за схожі (≈ $11 800)",
-   "link": "https://t.me/avtosnab_poltava/4424",
-   "photo": "data/cars/10980.jpg",
-   "photos": [
-    "data/cars/10980.jpg",
-    "data/cars/10980_2.jpg",
-    "data/cars/10980_3.jpg",
-    "data/cars/10980_4.jpg"
-   ]
-  },
-  {
    "title": "Daewoo Lanos",
    "year": 2006,
    "price_usd": 1200,
@@ -327,6 +307,40 @@
    ]
   },
   {
+   "title": "Toyota Camry",
+   "year": 2017,
+   "price_usd": 14100,
+   "city": "",
+   "pct": 37,
+   "market_usd": 22400,
+   "why": "на 37% дешевше за схожі (≈ $22 400)",
+   "link": "https://t.me/imperiya_auto/95378",
+   "photo": "data/cars/11480.jpg",
+   "photos": [
+    "data/cars/11480.jpg",
+    "data/cars/11480_2.jpg",
+    "data/cars/11480_3.jpg",
+    "data/cars/11480_4.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2017,
+   "price_usd": 14500,
+   "city": "Хмельницький",
+   "pct": 36,
+   "market_usd": 22650,
+   "why": "на 36% дешевше за схожі (≈ $22 650)",
+   "link": "https://t.me/avtobazar_ukraina/93818",
+   "photo": "data/cars/11489.jpg",
+   "photos": [
+    "data/cars/11489.jpg",
+    "data/cars/11489_2.jpg",
+    "data/cars/11489_3.jpg",
+    "data/cars/11489_4.jpg"
+   ]
+  },
+  {
    "title": "Audi A6",
    "year": 2011,
    "price_usd": 7500,
@@ -335,18 +349,6 @@
    "market_usd": 11050,
    "why": "на 32% дешевше за схожі (≈ $11 050)",
    "link": "https://t.me/autoparkua4/85370",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Audi A6",
-   "year": 2017,
-   "price_usd": 14190,
-   "city": "",
-   "pct": 31,
-   "market_usd": 20550,
-   "why": "на 31% дешевше за схожі (≈ $20 550)",
-   "link": "https://t.me/autofocus_ua_tg/73054",
    "photo": "",
    "photos": []
   },
@@ -362,6 +364,20 @@
    "photo": "data/cars/11033.jpg",
    "photos": [
     "data/cars/11033.jpg"
+   ]
+  },
+  {
+   "title": "Renault Megane",
+   "year": 2012,
+   "price_usd": 5200,
+   "city": "Черкаси",
+   "pct": 28,
+   "market_usd": 7200,
+   "why": "на 28% дешевше за схожі (≈ $7 200)",
+   "link": "https://t.me/avtobazar_group/225972",
+   "photo": "data/cars/11465.jpg",
+   "photos": [
+    "data/cars/11465.jpg"
    ]
   },
   {
@@ -390,6 +406,20 @@
    "photo": "data/cars/11024.jpg",
    "photos": [
     "data/cars/11024.jpg"
+   ]
+  },
+  {
+   "title": "BMW X1",
+   "year": 2016,
+   "price_usd": 12500,
+   "city": "Львів",
+   "pct": 24,
+   "market_usd": 16450,
+   "why": "на 24% дешевше за схожі (≈ $16 450)",
+   "link": "https://t.me/avtobazar_group/225921",
+   "photo": "data/cars/11454.jpg",
+   "photos": [
+    "data/cars/11454.jpg"
    ]
   },
   {
