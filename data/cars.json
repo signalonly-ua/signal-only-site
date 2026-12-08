@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:15:28+00:00",
+ "updated": "2026-12-08T07:15:28+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -47,7 +47,10 @@
    "link": "https://t.me/autofocus_ua_tg/73358",
    "photo": "data/cars/11329.jpg",
    "photos": [
-    "data/cars/11329.jpg"
+    "data/cars/11329.jpg",
+    "data/cars/11329_2.jpg",
+    "data/cars/11329_3.jpg",
+    "data/cars/11329_4.jpg"
    ]
   },
   {
@@ -202,23 +205,6 @@
    "photo": "data/cars/11191.jpg",
    "photos": [
     "data/cars/11191.jpg"
-   ]
-  },
-  {
-   "title": "Renault Megane",
-   "year": 2012,
-   "price_usd": 2900,
-   "city": "",
-   "pct": 60,
-   "market_usd": 7250,
-   "why": "на 60% дешевше за схожі (≈ $7 250)",
-   "link": "https://t.me/ua_autobazar/79434",
-   "photo": "data/cars/10937.jpg",
-   "photos": [
-    "data/cars/10937.jpg",
-    "data/cars/10937_2.jpg",
-    "data/cars/10937_3.jpg",
-    "data/cars/10937_4.jpg"
    ]
   },
   {
@@ -487,6 +473,18 @@
    "photos": [
     "data/cars/11130.jpg"
    ]
+  },
+  {
+   "title": "BMW 3 Series",
+   "year": 2014,
+   "price_usd": 10490,
+   "city": "Львів",
+   "pct": 16,
+   "market_usd": 12500,
+   "why": "на 16% дешевше за схожі (≈ $12 500)",
+   "link": "https://t.me/autoparkua4/85400",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "Skoda Superb",

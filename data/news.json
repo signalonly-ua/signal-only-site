@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-08T06:37:22+00:00",
+ "updated": "2026-12-08T07:37:23+00:00",
  "news": [
-  {
-   "title": "Дістали кишківник й врятували пацієнта. У Європі вперше видалили гігантську пухлину поза тілом",
-   "source": "NV",
-   "link": "https://techno.nv.ua/ukr/medicine/u-yevropi-vpershe-viluchili-y-oholodili-kishkivnik-paciyenta-shchob-vidaliti-10-kilogramovu-puhlinu-50665831.html",
-   "photo": "data/news/758570476d51.jpg",
-   "date": "2026-12-07"
-  },
   {
    "title": "Килим вагою пів тонни врятували із затопленого острова на Дунаї: яка його доля",
    "source": "УНІАН",
@@ -27,6 +20,13 @@
    "source": "AgroTimes",
    "link": "https://agrotimes.ua/tvarinnitstvo/12-nagorod-na-world-cheese-awards-%e2%80%92-v-ukrayinskyh-syriv/",
    "photo": "data/news/f0f6decd1503.jpg",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Люди, які народилися в ці місяці, мають \"нічну душу\": що це означає",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/lite/astrology/numerologiya-lyudi-yaki-narodilisya-v-ci-misyaci-mayut-nichnu-dushu-13583691.html",
+   "photo": "data/news/8582ca368b11.jpg",
    "date": "2026-12-07"
   }
  ]
