@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-08T21:10:24+00:00",
+ "updated": "2026-12-08T23:10:25+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Сантехнік",
+   "city": "",
+   "district": "",
+   "salary": "20 €/год",
+   "employment": "",
+   "date": "2026-12-08T22:59:51+00:00",
+   "link": "https://t.me/robota_odesa4/50518"
+  },
+  {
+   "position": "Менеджер з продажу",
+   "city": "Віддалено",
+   "district": "",
+   "salary": "від 38 000 грн",
+   "employment": "Повна зайнятість · Віддалено",
+   "date": "2026-12-08T22:34:14+00:00",
+   "link": "https://t.me/robotaua_now_remote/142945"
+  },
   {
    "position": "Пекар, Перукар",
    "city": "",
@@ -163,24 +181,6 @@
    "employment": "",
    "date": "2026-12-08T18:41:01+00:00",
    "link": "https://t.me/rabotag_vakansiid_podrabotkaqw2/42913"
-  },
-  {
-   "position": "Вихователь",
-   "city": "Ужгород",
-   "district": "",
-   "salary": "від 30 000 грн",
-   "employment": "",
-   "date": "2026-12-08T18:41:01+00:00",
-   "link": "https://t.me/rabotag_vakansiid_podrabotkaqw2/42912"
-  },
-  {
-   "position": "Офіціант",
-   "city": "",
-   "district": "",
-   "salary": "800 грн",
-   "employment": "Позмінно",
-   "date": "2026-12-08T18:41:01+00:00",
-   "link": "https://t.me/erobota_kyiv/202149"
   }
  ]
 }

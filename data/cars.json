@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:15:31+00:00",
+ "updated": "2026-12-08T23:15:32+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -349,6 +349,23 @@
     "data/cars/11489_2.jpg",
     "data/cars/11489_3.jpg",
     "data/cars/11489_4.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Tiguan",
+   "year": 2015,
+   "price_usd": 8700,
+   "city": "Львів",
+   "pct": 33,
+   "market_usd": 13000,
+   "why": "на 33% дешевше за схожі (≈ $13 000)",
+   "link": "https://t.me/avtobazar_group/226275",
+   "photo": "data/cars/11624.jpg",
+   "photos": [
+    "data/cars/11624.jpg",
+    "data/cars/11624_2.jpg",
+    "data/cars/11624_3.jpg",
+    "data/cars/11624_4.jpg"
    ]
   },
   {
