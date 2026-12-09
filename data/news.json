@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-09T15:37:24+00:00",
+ "updated": "2026-12-09T16:37:23+00:00",
  "news": [
+  {
+   "title": "На Чернігівщині врятували лелеку, який не відлетів у вирій: історія порятунку (фото)",
+   "source": "ТСН",
+   "link": "https://tsn.ua/ukrayina/na-chernihivshchyni-vriatuvaly-leleku-iakyy-ne-vidletiv-u-vyriy-istoriia-poriatunku-ptakha-3239567.html",
+   "photo": "data/news/84b2266120a8.jpg",
+   "date": "2026-12-09"
+  },
   {
    "title": "Мінцифра готує гранти на відкриття нових лабораторій робототехніки в межах проєкту RoboLab, який здобув міжнародну нагороду",
    "source": "DevUA",
@@ -20,13 +27,6 @@
    "source": "Укрінформ",
    "link": "https://www.ukrinform.ua/rubric-society/4193357-poblizu-stancii-akademik-vernadskij-narodilosa-perse-u-comu-sezoni-pingvinatko.html",
    "photo": "data/news/ced780bf23a4.jpg",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Українські парабіатлоністи здобули чотири нагороди в перший день нового сезону Кубка світу: усі результати",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sport/1463229-ukrainski-parabiatlonisti-zdobuli-cotiri-nagorodi-v-persij-den-novogo-sezonu-kubka-svitu-usi-rezultati/",
-   "photo": "data/news/964a8ed795f5.jpg",
    "date": "2026-12-09"
   }
  ]
