@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:15:35+00:00",
+ "updated": "2026-12-09T19:15:35+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -321,6 +321,23 @@
    ]
   },
   {
+   "title": "Volkswagen Passat",
+   "year": 2002,
+   "price_usd": 2350,
+   "city": "Івано-Франківськ",
+   "pct": 43,
+   "market_usd": 4100,
+   "why": "на 43% дешевше за схожі (≈ $4 100)",
+   "link": "https://t.me/prodazhavtoif/13094",
+   "photo": "data/cars/11823.jpg",
+   "photos": [
+    "data/cars/11823.jpg",
+    "data/cars/11823_2.jpg",
+    "data/cars/11823_3.jpg",
+    "data/cars/11823_4.jpg"
+   ]
+  },
+  {
    "title": "Skoda Octavia",
    "year": 2006,
    "price_usd": 2800,
@@ -365,10 +382,7 @@
    "link": "https://t.me/avtobazar_ukraina/93818",
    "photo": "data/cars/11489.jpg",
    "photos": [
-    "data/cars/11489.jpg",
-    "data/cars/11489_2.jpg",
-    "data/cars/11489_3.jpg",
-    "data/cars/11489_4.jpg"
+    "data/cars/11489.jpg"
    ]
   },
   {
@@ -411,6 +425,20 @@
    "photo": "data/cars/11612.jpg",
    "photos": [
     "data/cars/11612.jpg"
+   ]
+  },
+  {
+   "title": "BMW 3 Series",
+   "year": 2006,
+   "price_usd": 5000,
+   "city": "Одеса",
+   "pct": 29,
+   "market_usd": 7050,
+   "why": "на 29% дешевше за схожі (≈ $7 050)",
+   "link": "https://t.me/auto_price_odesa/17250",
+   "photo": "data/cars/11803.jpg",
+   "photos": [
+    "data/cars/11803.jpg"
    ]
   },
   {
@@ -563,34 +591,6 @@
    "photo": "data/cars/11529.jpg",
    "photos": [
     "data/cars/11529.jpg"
-   ]
-  },
-  {
-   "title": "BMW 3 Series",
-   "year": 2003,
-   "price_usd": 3900,
-   "city": "",
-   "pct": 19,
-   "market_usd": 4800,
-   "why": "на 19% дешевше за схожі (≈ $4 800)",
-   "link": "https://t.me/autobazarlvivua/48673",
-   "photo": "data/cars/11713.jpg",
-   "photos": [
-    "data/cars/11713.jpg"
-   ]
-  },
-  {
-   "title": "Skoda Octavia",
-   "year": 2006,
-   "price_usd": 4100,
-   "city": "Луцьк",
-   "pct": 18,
-   "market_usd": 5000,
-   "why": "на 18% дешевше за схожі (≈ $5 000)",
-   "link": "https://t.me/avtobazar_group/225217",
-   "photo": "data/cars/11241.jpg",
-   "photos": [
-    "data/cars/11241.jpg"
    ]
   }
  ]
