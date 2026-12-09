@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:15:34+00:00",
+ "updated": "2026-12-09T15:15:35+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -48,34 +48,6 @@
    ]
   },
   {
-   "title": "BMW X7",
-   "year": 2020,
-   "price_usd": 42500,
-   "city": "Київ",
-   "pct": 28,
-   "market_usd": 59050,
-   "why": "на 28% дешевше за схожі (≈ $59 050)",
-   "link": "https://t.me/kievavto2/150340",
-   "photo": "data/cars/11183.jpg",
-   "photos": [
-    "data/cars/11183.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q7",
-   "year": 2015,
-   "price_usd": 16990,
-   "city": "Київ",
-   "pct": 26,
-   "market_usd": 22950,
-   "why": "на 26% дешевше за схожі (≈ $22 950)",
-   "link": "https://t.me/autofocus_ua_tg/73222",
-   "photo": "data/cars/11166.jpg",
-   "photos": [
-    "data/cars/11166.jpg"
-   ]
-  },
-  {
    "title": "Audi A6",
    "year": 2012,
    "price_usd": 9500,
@@ -104,17 +76,17 @@
    ]
   },
   {
-   "title": "Opel Astra",
-   "year": 2011,
-   "price_usd": 4790,
+   "title": "BMW 3 Series",
+   "year": 2017,
+   "price_usd": 13490,
    "city": "Київ",
-   "pct": 20,
-   "market_usd": 6000,
-   "why": "на 20% дешевше за схожі (≈ $6 000)",
-   "link": "https://t.me/autofocus_ua_tg/73232",
-   "photo": "data/cars/11171.jpg",
+   "pct": 23,
+   "market_usd": 17500,
+   "why": "на 23% дешевше за схожі (≈ $17 500)",
+   "link": "https://t.me/autocapitalkiev/8900",
+   "photo": "data/cars/11763.jpg",
    "photos": [
-    "data/cars/11171.jpg"
+    "data/cars/11763.jpg"
    ]
   },
   {
@@ -202,20 +174,6 @@
    ]
   },
   {
-   "title": "Porsche Cayenne",
-   "year": 2019,
-   "price_usd": 33900,
-   "city": "Київ",
-   "pct": 15,
-   "market_usd": 39900,
-   "why": "на 15% дешевше за схожі (≈ $39 900)",
-   "link": "https://t.me/kievautotrade/11689",
-   "photo": "data/cars/11191.jpg",
-   "photos": [
-    "data/cars/11191.jpg"
-   ]
-  },
-  {
    "title": "BMW X3",
    "year": 2017,
    "price_usd": 18800,
@@ -264,6 +222,57 @@
    ]
   },
   {
+   "title": "BMW 5 Series",
+   "year": 2012,
+   "price_usd": 6500,
+   "city": "",
+   "pct": 49,
+   "market_usd": 12750,
+   "why": "на 49% дешевше за схожі (≈ $12 750)",
+   "link": "https://t.me/ua_autobazar/79644",
+   "photo": "data/cars/11727.jpg",
+   "photos": [
+    "data/cars/11727.jpg",
+    "data/cars/11727_2.jpg",
+    "data/cars/11727_3.jpg",
+    "data/cars/11727_4.jpg"
+   ]
+  },
+  {
+   "title": "BMW X5",
+   "year": 2003,
+   "price_usd": 4500,
+   "city": "",
+   "pct": 49,
+   "market_usd": 8800,
+   "why": "на 49% дешевше за схожі (≈ $8 800)",
+   "link": "https://t.me/robota_in_lutsk/27865",
+   "photo": "data/cars/11732.jpg",
+   "photos": [
+    "data/cars/11732.jpg",
+    "data/cars/11732_2.jpg",
+    "data/cars/11732_3.jpg",
+    "data/cars/11732_4.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Golf",
+   "year": 2003,
+   "price_usd": 1999,
+   "city": "Запоріжжя",
+   "pct": 49,
+   "market_usd": 3900,
+   "why": "на 49% дешевше за схожі (≈ $3 900)",
+   "link": "https://t.me/avtobazar_group/226616",
+   "photo": "data/cars/11754.jpg",
+   "photos": [
+    "data/cars/11754.jpg",
+    "data/cars/11754_2.jpg",
+    "data/cars/11754_3.jpg",
+    "data/cars/11754_4.jpg"
+   ]
+  },
+  {
    "title": "Ford Escape",
    "year": 2018,
    "price_usd": 6900,
@@ -295,6 +304,23 @@
    ]
   },
   {
+   "title": "Ford Focus",
+   "year": 2003,
+   "price_usd": 2000,
+   "city": "",
+   "pct": 44,
+   "market_usd": 3550,
+   "why": "на 44% дешевше за схожі (≈ $3 550)",
+   "link": "https://t.me/autobazarkhersonua/32985",
+   "photo": "data/cars/11729.jpg",
+   "photos": [
+    "data/cars/11729.jpg",
+    "data/cars/11729_2.jpg",
+    "data/cars/11729_3.jpg",
+    "data/cars/11729_4.jpg"
+   ]
+  },
+  {
    "title": "Skoda Octavia",
    "year": 2006,
    "price_usd": 2800,
@@ -309,23 +335,6 @@
     "data/cars/11425_2.jpg",
     "data/cars/11425_3.jpg",
     "data/cars/11425_4.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q7",
-   "year": 2013,
-   "price_usd": 9500,
-   "city": "",
-   "pct": 40,
-   "market_usd": 15850,
-   "why": "на 40% дешевше за схожі (≈ $15 850)",
-   "link": "https://t.me/autobazarternopil/43486",
-   "photo": "data/cars/11161.jpg",
-   "photos": [
-    "data/cars/11161.jpg",
-    "data/cars/11161_2.jpg",
-    "data/cars/11161_3.jpg",
-    "data/cars/11161_4.jpg"
    ]
   },
   {
@@ -373,10 +382,7 @@
    "link": "https://t.me/autobazarchernihivua/36048",
    "photo": "data/cars/11661.jpg",
    "photos": [
-    "data/cars/11661.jpg",
-    "data/cars/11661_2.jpg",
-    "data/cars/11661_3.jpg",
-    "data/cars/11661_4.jpg"
+    "data/cars/11661.jpg"
    ]
   },
   {
@@ -390,10 +396,7 @@
    "link": "https://t.me/avtobazar_group/226275",
    "photo": "data/cars/11624.jpg",
    "photos": [
-    "data/cars/11624.jpg",
-    "data/cars/11624_2.jpg",
-    "data/cars/11624_3.jpg",
-    "data/cars/11624_4.jpg"
+    "data/cars/11624.jpg"
    ]
   },
   {
@@ -407,10 +410,7 @@
    "link": "https://t.me/lutsk_autobazar/33221",
    "photo": "data/cars/11612.jpg",
    "photos": [
-    "data/cars/11612.jpg",
-    "data/cars/11612_2.jpg",
-    "data/cars/11612_3.jpg",
-    "data/cars/11612_4.jpg"
+    "data/cars/11612.jpg"
    ]
   },
   {
@@ -566,6 +566,20 @@
    ]
   },
   {
+   "title": "BMW 3 Series",
+   "year": 2003,
+   "price_usd": 3900,
+   "city": "",
+   "pct": 19,
+   "market_usd": 4800,
+   "why": "на 19% дешевше за схожі (≈ $4 800)",
+   "link": "https://t.me/autobazarlvivua/48673",
+   "photo": "data/cars/11713.jpg",
+   "photos": [
+    "data/cars/11713.jpg"
+   ]
+  },
+  {
    "title": "Skoda Octavia",
    "year": 2006,
    "price_usd": 4100,
@@ -577,20 +591,6 @@
    "photo": "data/cars/11241.jpg",
    "photos": [
     "data/cars/11241.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Tiguan",
-   "year": 2014,
-   "price_usd": 11000,
-   "city": "Запоріжжя",
-   "pct": 18,
-   "market_usd": 13400,
-   "why": "на 18% дешевше за схожі (≈ $13 400)",
-   "link": "https://t.me/avto1_zp/18812",
-   "photo": "data/cars/11535.jpg",
-   "photos": [
-    "data/cars/11535.jpg"
    ]
   }
  ]
