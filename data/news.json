@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-09T17:37:37+00:00",
+ "updated": "2026-12-09T18:37:25+00:00",
  "news": [
   {
-   "title": "До Дня місцевого самоврядування державні нагороди отримали троє жителів Херсонщини",
+   "title": "Зеленський нагородив ще 82 військових",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-ato/4193531-zelenskij-nagorodiv-se-82-vijskovih.html",
+   "photo": "data/news/2141fa746260.jpg",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Рубіо заявив, що Зеленський має висловлювати США лише вдячність за підтримку України",
    "source": "Суспільне",
-   "link": "https://suspilne.media/kherson/1463433-do-dna-miscevogo-samovraduvanna-derzavni-nagorodi-otrimali-troe-ziteliv-hersonsini/",
-   "photo": "data/news/34a7530b56db.jpg",
+   "link": "https://suspilne.media/1463452-rubio-zaaviv-so-zelenskij-mae-vislovluvati-ssa-lise-vdacnist-za-pidtrimku-ukraini/",
+   "photo": "data/news/d01f60516ec7.jpg",
    "date": "2026-12-09"
   },
   {
@@ -16,17 +23,10 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Мінцифра готує гранти на відкриття нових лабораторій робототехніки в межах проєкту RoboLab, який здобув міжнародну нагороду",
-   "source": "DevUA",
-   "link": "https://dev.ua/news/robolab-1796826489",
-   "photo": "data/news/b43197a18070.jpg",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Перше пінгвінятко сезону народилося біля української станції \"Вернадський\": який вигляд має малюк (фото)",
-   "source": "ТСН",
-   "link": "https://tsn.ua/ukrayina/pershe-pinhviniatko-sezonu-narodylosia-bilia-ukrayinskoyi-stantsiyi-vernadskyy-iakyy-vyhliad-maye-maliuk-foto-3239411.html",
-   "photo": "data/news/947170892edc.jpg",
+   "title": "До Дня місцевого самоврядування державні нагороди отримали троє жителів Херсонщини",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/kherson/1463433-do-dna-miscevogo-samovraduvanna-derzavni-nagorodi-otrimali-troe-ziteliv-hersonsini/",
+   "photo": "data/news/34a7530b56db.jpg",
    "date": "2026-12-09"
   }
  ]
