@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T08:37:38+00:00",
+ "updated": "2026-12-09T09:37:24+00:00",
  "news": [
+  {
+   "title": "Міцні обійми на ніч не роблять пари щасливішими: психологи розповіли, що потрібно робити",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/prosta-vechirnya-zvichka-shchaslivih-par-ce-ne-obiymi-v-lizhku-13585443.html",
+   "photo": "data/news/bbbbd7f487a0.jpg",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Одна з найбільш рідкісних нагород. Король Чарльз вручив особливу відзнаку акторці Гелен Міррен",
+   "source": "NV",
+   "link": "https://life.nv.ua/ukr/znamenitosti/korol-charlz-nagorodiv-gelen-mirren-ordenom-kavaleriv-poshani-shcho-vidomo-pro-cyu-ridkisnu-vidznaku-50666453.html",
+   "photo": "data/news/178e7f11bfb8.jpg",
+   "date": "2026-12-09"
+  },
   {
    "title": "Тернопільські борці здобули нагороди на турнірі в Польщі",
    "source": "Суспільне",
@@ -14,13 +28,6 @@
    "link": "https://tsn.ua/exclusive/vypysaly-z-likarni-u-pidzemnyy-perekhid-iak-u-kyyevi-vriatuvaly-vid-morozu-60-richnoho-cholovika-pislia-insultu-3238675.html",
    "photo": "data/news/7bbec3b5d77e.jpg",
    "date": "2026-12-09"
-  },
-  {
-   "title": "Анна Трінчер похизувалася незвичайним подарунком на Миколая: \"Я надзвичайно щаслива\"",
-   "source": "ТСН",
-   "link": "https://tsn.ua/glamur/anna-trincher-pokhyzuvalasia-nezvychaynym-podarunkom-na-mykolaia-ia-nadzvychayno-shchaslyva-3238723.html",
-   "photo": "data/news/5142232c72ac.jpg",
-   "date": "2026-12-08"
   }
  ]
 }
