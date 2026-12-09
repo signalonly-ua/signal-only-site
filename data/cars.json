@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:15:35+00:00",
+ "updated": "2026-12-09T23:15:36+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -566,6 +566,20 @@
    ]
   },
   {
+   "title": "Kia Sportage",
+   "year": 2011,
+   "price_usd": 9400,
+   "city": "Рівне",
+   "pct": 22,
+   "market_usd": 12050,
+   "why": "на 22% дешевше за схожі (≈ $12 050)",
+   "link": "https://t.me/avtobazar_group/226761",
+   "photo": "data/cars/11834.jpg",
+   "photos": [
+    "data/cars/11834.jpg"
+   ]
+  },
+  {
    "title": "BMW 5 Series",
    "year": 2009,
    "price_usd": 8499,
@@ -577,20 +591,6 @@
    "photo": "data/cars/11419.jpg",
    "photos": [
     "data/cars/11419.jpg"
-   ]
-  },
-  {
-   "title": "Audi A5 Sportback",
-   "year": 2021,
-   "price_usd": 23500,
-   "city": "Львів",
-   "pct": 19,
-   "market_usd": 29000,
-   "why": "на 19% дешевше за схожі (≈ $29 000)",
-   "link": "https://t.me/kievavto2/150511",
-   "photo": "data/cars/11529.jpg",
-   "photos": [
-    "data/cars/11529.jpg"
    ]
   }
  ]
