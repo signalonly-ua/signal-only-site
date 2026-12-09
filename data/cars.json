@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-09T07:15:32+00:00",
+ "updated": "2026-12-09T11:15:34+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
+  {
+   "title": "Porsche Panamera",
+   "year": 2016,
+   "price_usd": 19900,
+   "city": "Київ",
+   "pct": 43,
+   "market_usd": 34900,
+   "why": "на 43% дешевше за схожі (≈ $34 900)",
+   "link": "https://t.me/imperiya_auto/95424",
+   "photo": "data/cars/11665.jpg",
+   "photos": [
+    "data/cars/11665.jpg",
+    "data/cars/11665_2.jpg",
+    "data/cars/11665_3.jpg",
+    "data/cars/11665_4.jpg"
+   ]
+  },
   {
    "title": "Renault Megane",
    "year": 2017,
@@ -13,10 +30,7 @@
    "link": "https://t.me/autofocus_ua_tg/73358",
    "photo": "data/cars/11329.jpg",
    "photos": [
-    "data/cars/11329.jpg",
-    "data/cars/11329_2.jpg",
-    "data/cars/11329_3.jpg",
-    "data/cars/11329_4.jpg"
+    "data/cars/11329.jpg"
    ]
   },
   {
@@ -30,10 +44,7 @@
    "link": "https://t.me/imperiya_auto/95397",
    "photo": "data/cars/11542.jpg",
    "photos": [
-    "data/cars/11542.jpg",
-    "data/cars/11542_2.jpg",
-    "data/cars/11542_3.jpg",
-    "data/cars/11542_4.jpg"
+    "data/cars/11542.jpg"
    ]
   },
   {
@@ -107,20 +118,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz GLE-Class",
-   "year": 2019,
-   "price_usd": 37990,
-   "city": "Київ",
-   "pct": 19,
-   "market_usd": 46900,
-   "why": "на 19% дешевше за схожі (≈ $46 900)",
-   "link": "https://t.me/autofocus_ua_tg/73211",
-   "photo": "data/cars/11144.jpg",
-   "photos": [
-    "data/cars/11144.jpg"
-   ]
-  },
-  {
    "title": "Audi A4",
    "year": 2019,
    "price_usd": 17555,
@@ -188,6 +185,20 @@
    "photo": "data/cars/11358.jpg",
    "photos": [
     "data/cars/11358.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2012,
+   "price_usd": 8000,
+   "city": "Київ",
+   "pct": 16,
+   "market_usd": 9500,
+   "why": "на 16% дешевше за схожі (≈ $9 500)",
+   "link": "https://t.me/avtobazar_group/226120",
+   "photo": "data/cars/11538.jpg",
+   "photos": [
+    "data/cars/11538.jpg"
    ]
   },
   {
@@ -352,6 +363,23 @@
    ]
   },
   {
+   "title": "Audi A7 Sportback",
+   "year": 2014,
+   "price_usd": 13600,
+   "city": "",
+   "pct": 35,
+   "market_usd": 20900,
+   "why": "на 35% дешевше за схожі (≈ $20 900)",
+   "link": "https://t.me/autobazarchernihivua/36048",
+   "photo": "data/cars/11661.jpg",
+   "photos": [
+    "data/cars/11661.jpg",
+    "data/cars/11661_2.jpg",
+    "data/cars/11661_3.jpg",
+    "data/cars/11661_4.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Tiguan",
    "year": 2015,
    "price_usd": 8700,
@@ -414,6 +442,34 @@
    ]
   },
   {
+   "title": "BMW X7",
+   "year": 2023,
+   "price_usd": 65000,
+   "city": "Харків",
+   "pct": 28,
+   "market_usd": 90300,
+   "why": "на 28% дешевше за схожі (≈ $90 300)",
+   "link": "https://t.me/kievavto2/150600",
+   "photo": "data/cars/11666.jpg",
+   "photos": [
+    "data/cars/11666.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz GLS-Class",
+   "year": 2022,
+   "price_usd": 57900,
+   "city": "Одеса",
+   "pct": 28,
+   "market_usd": 80400,
+   "why": "на 28% дешевше за схожі (≈ $80 400)",
+   "link": "https://t.me/odesaplatinumauto/9018",
+   "photo": "data/cars/11667.jpg",
+   "photos": [
+    "data/cars/11667.jpg"
+   ]
+  },
+  {
    "title": "Chevrolet Lacetti",
    "year": 2005,
    "price_usd": 2800,
@@ -426,6 +482,18 @@
    "photos": [
     "data/cars/11522.jpg"
    ]
+  },
+  {
+   "title": "Mercedes-Benz C-Class",
+   "year": 2016,
+   "price_usd": 12980,
+   "city": "Харків",
+   "pct": 26,
+   "market_usd": 17550,
+   "why": "на 26% дешевше за схожі (≈ $17 550)",
+   "link": "https://t.me/autoparkua4/85426",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "BMW X1",
@@ -442,6 +510,20 @@
    ]
   },
   {
+   "title": "Renault Megane",
+   "year": 2006,
+   "price_usd": 3000,
+   "city": "Запоріжжя",
+   "pct": 23,
+   "market_usd": 3900,
+   "why": "на 23% дешевше за схожі (≈ $3 900)",
+   "link": "https://t.me/avto1_zp/18850",
+   "photo": "data/cars/11648.jpg",
+   "photos": [
+    "data/cars/11648.jpg"
+   ]
+  },
+  {
    "title": "Mitsubishi Lancer",
    "year": 2006,
    "price_usd": 3599,
@@ -454,18 +536,6 @@
    "photos": [
     "data/cars/11566.jpg"
    ]
-  },
-  {
-   "title": "Opel Astra",
-   "year": 2009,
-   "price_usd": 4490,
-   "city": "Львів",
-   "pct": 21,
-   "market_usd": 5700,
-   "why": "на 21% дешевше за схожі (≈ $5 700)",
-   "link": "https://t.me/autoparkua4/85378",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "BMW 5 Series",
@@ -521,74 +591,6 @@
    "photo": "data/cars/11535.jpg",
    "photos": [
     "data/cars/11535.jpg"
-   ]
-  },
-  {
-   "title": "Ford Mustang",
-   "year": 2015,
-   "price_usd": 10999,
-   "city": "",
-   "pct": 17,
-   "market_usd": 13250,
-   "why": "на 17% дешевше за схожі (≈ $13 250)",
-   "link": "https://t.me/robota_in_uzhgorod/26693",
-   "photo": "data/cars/11132.jpg",
-   "photos": [
-    "data/cars/11132.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Golf",
-   "year": 2012,
-   "price_usd": 6500,
-   "city": "",
-   "pct": 17,
-   "market_usd": 7850,
-   "why": "на 17% дешевше за схожі (≈ $7 850)",
-   "link": "https://t.me/avtobazar_group/225744",
-   "photo": "data/cars/11410.jpg",
-   "photos": [
-    "data/cars/11410.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2012,
-   "price_usd": 8000,
-   "city": "",
-   "pct": 16,
-   "market_usd": 9500,
-   "why": "на 16% дешевше за схожі (≈ $9 500)",
-   "link": "https://t.me/ua_autobazar/79496",
-   "photo": "data/cars/11130.jpg",
-   "photos": [
-    "data/cars/11130.jpg"
-   ]
-  },
-  {
-   "title": "BMW 3 Series",
-   "year": 2014,
-   "price_usd": 10490,
-   "city": "Львів",
-   "pct": 16,
-   "market_usd": 12500,
-   "why": "на 16% дешевше за схожі (≈ $12 500)",
-   "link": "https://t.me/autoparkua4/85400",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Skoda Superb",
-   "year": 2010,
-   "price_usd": 7900,
-   "city": "Запоріжжя",
-   "pct": 15,
-   "market_usd": 9300,
-   "why": "на 15% дешевше за схожі (≈ $9 300)",
-   "link": "https://t.me/avto1_zp/18762",
-   "photo": "data/cars/11389.jpg",
-   "photos": [
-    "data/cars/11389.jpg"
    ]
   }
  ]
