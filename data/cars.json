@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:15:36+00:00",
+ "updated": "2026-12-10T07:15:36+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -273,23 +273,6 @@
    ]
   },
   {
-   "title": "Ford Escape",
-   "year": 2018,
-   "price_usd": 6900,
-   "city": "",
-   "pct": 46,
-   "market_usd": 12800,
-   "why": "на 46% дешевше за схожі (≈ $12 800)",
-   "link": "https://t.me/ua_autobazar/79531",
-   "photo": "data/cars/11248.jpg",
-   "photos": [
-    "data/cars/11248.jpg",
-    "data/cars/11248_2.jpg",
-    "data/cars/11248_3.jpg",
-    "data/cars/11248_4.jpg"
-   ]
-  },
-  {
    "title": "Daewoo Lanos",
    "year": 2006,
    "price_usd": 1500,
@@ -382,7 +365,10 @@
    "link": "https://t.me/avtobazar_ukraina/93818",
    "photo": "data/cars/11489.jpg",
    "photos": [
-    "data/cars/11489.jpg"
+    "data/cars/11489.jpg",
+    "data/cars/11489_2.jpg",
+    "data/cars/11489_3.jpg",
+    "data/cars/11489_4.jpg"
    ]
   },
   {
@@ -591,6 +577,20 @@
    "photo": "data/cars/11419.jpg",
    "photos": [
     "data/cars/11419.jpg"
+   ]
+  },
+  {
+   "title": "Audi A5 Sportback",
+   "year": 2021,
+   "price_usd": 23500,
+   "city": "Львів",
+   "pct": 19,
+   "market_usd": 29000,
+   "why": "на 19% дешевше за схожі (≈ $29 000)",
+   "link": "https://t.me/kievavto2/150511",
+   "photo": "data/cars/11529.jpg",
+   "photos": [
+    "data/cars/11529.jpg"
    ]
   }
  ]
