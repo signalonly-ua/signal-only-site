@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:16:12+00:00",
+ "updated": "2026-12-10T19:16:13+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -17,6 +17,23 @@
     "data/cars/11665_2.jpg",
     "data/cars/11665_3.jpg",
     "data/cars/11665_4.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Highlander",
+   "year": 2017,
+   "price_usd": 18382,
+   "city": "Київ",
+   "pct": 41,
+   "market_usd": 31150,
+   "why": "на 41% дешевше за схожі (≈ $31 150)",
+   "link": "https://t.me/vidiautomarket/3091",
+   "photo": "data/cars/11961.jpg",
+   "photos": [
+    "data/cars/11961.jpg",
+    "data/cars/11961_2.jpg",
+    "data/cars/11961_3.jpg",
+    "data/cars/11961_4.jpg"
    ]
   },
   {
@@ -90,31 +107,17 @@
    ]
   },
   {
-   "title": "Audi A4",
-   "year": 2019,
-   "price_usd": 17555,
-   "city": "Бровари",
+   "title": "Volkswagen Golf",
+   "year": 2017,
+   "price_usd": 10999,
+   "city": "Біла Церква",
    "pct": 18,
-   "market_usd": 21400,
-   "why": "на 18% дешевше за схожі (≈ $21 400)",
-   "link": "https://t.me/avtobazar_group/225679",
-   "photo": "data/cars/11384.jpg",
+   "market_usd": 13400,
+   "why": "на 18% дешевше за схожі (≈ $13 400)",
+   "link": "https://t.me/avtobazar_group/227180",
+   "photo": "data/cars/11976.jpg",
    "photos": [
-    "data/cars/11384.jpg"
-   ]
-  },
-  {
-   "title": "Porsche Panamera",
-   "year": 2018,
-   "price_usd": 36900,
-   "city": "Київ",
-   "pct": 18,
-   "market_usd": 45000,
-   "why": "на 18% дешевше за схожі (≈ $45 000)",
-   "link": "https://t.me/kievautotrade/11716",
-   "photo": "data/cars/11412.jpg",
-   "photos": [
-    "data/cars/11412.jpg"
+    "data/cars/11976.jpg"
    ]
   },
   {
@@ -245,23 +248,6 @@
    ]
   },
   {
-   "title": "Skoda Octavia",
-   "year": 2006,
-   "price_usd": 2800,
-   "city": "",
-   "pct": 41,
-   "market_usd": 4750,
-   "why": "на 41% дешевше за схожі (≈ $4 750)",
-   "link": "https://t.me/ua_autobazar/79571",
-   "photo": "data/cars/11425.jpg",
-   "photos": [
-    "data/cars/11425.jpg",
-    "data/cars/11425_2.jpg",
-    "data/cars/11425_3.jpg",
-    "data/cars/11425_4.jpg"
-   ]
-  },
-  {
    "title": "Mercedes-Benz GL-Class",
    "year": 2014,
    "price_usd": 14000,
@@ -276,6 +262,23 @@
     "data/cars/11850_2.jpg",
     "data/cars/11850_3.jpg",
     "data/cars/11850_4.jpg"
+   ]
+  },
+  {
+   "title": "BMW 3 Series",
+   "year": 2000,
+   "price_usd": 2600,
+   "city": "",
+   "pct": 38,
+   "market_usd": 4200,
+   "why": "на 38% дешевше за схожі (≈ $4 200)",
+   "link": "https://t.me/autobazarlvivua/48692",
+   "photo": "data/cars/12007.jpg",
+   "photos": [
+    "data/cars/12007.jpg",
+    "data/cars/12007_2.jpg",
+    "data/cars/12007_3.jpg",
+    "data/cars/12007_4.jpg"
    ]
   },
   {
@@ -323,10 +326,7 @@
    "link": "https://t.me/autobazarchernihivua/36048",
    "photo": "data/cars/11661.jpg",
    "photos": [
-    "data/cars/11661.jpg",
-    "data/cars/11661_2.jpg",
-    "data/cars/11661_3.jpg",
-    "data/cars/11661_4.jpg"
+    "data/cars/11661.jpg"
    ]
   },
   {
@@ -538,20 +538,6 @@
    ]
   },
   {
-   "title": "BMW 5 Series",
-   "year": 2009,
-   "price_usd": 8499,
-   "city": "",
-   "pct": 19,
-   "market_usd": 10500,
-   "why": "на 19% дешевше за схожі (≈ $10 500)",
-   "link": "https://t.me/topavtozp/36397",
-   "photo": "data/cars/11419.jpg",
-   "photos": [
-    "data/cars/11419.jpg"
-   ]
-  },
-  {
    "title": "Audi A5 Sportback",
    "year": 2021,
    "price_usd": 23500,
@@ -592,6 +578,18 @@
    "photos": [
     "data/cars/11535.jpg"
    ]
+  },
+  {
+   "title": "Ford Edge",
+   "year": 2022,
+   "price_usd": 16000,
+   "city": "",
+   "pct": 18,
+   "market_usd": 19500,
+   "why": "на 18% дешевше за схожі (≈ $19 500)",
+   "link": "https://t.me/autocars_uman/37697",
+   "photo": "",
+   "photos": []
   }
  ]
 }

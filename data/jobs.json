@@ -1,186 +1,186 @@
 {
- "updated": "2026-12-10T17:10:25+00:00",
+ "updated": "2026-12-10T19:10:25+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
   {
+   "position": "Кухар",
+   "city": "Київ",
+   "district": "Святошинський р-н",
+   "salary": "",
+   "employment": "Позмінно",
+   "date": "2026-12-10T19:01:35+00:00",
+   "link": "https://t.me/rabota_kieve01/824112"
+  },
+  {
+   "position": "Продавець",
+   "city": "",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2026-12-10T18:42:24+00:00",
+   "link": "https://t.me/robota_odesa4/50954"
+  },
+  {
+   "position": "Прибиральник",
+   "city": "Одеса",
+   "district": "",
+   "salary": "",
+   "employment": "Позмінно (2/2)",
+   "date": "2026-12-10T18:23:15+00:00",
+   "link": "https://t.me/v_odesse7/735753"
+  },
+  {
    "position": "Бухгалтер",
    "city": "Київ",
+   "district": "Голосіївський р-н",
+   "salary": "від 37 000 грн",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-10T18:06:39+00:00",
+   "link": "https://t.me/robota_rabota_kiev_kyiv/8996"
+  },
+  {
+   "position": "Бухгалтер",
+   "city": "Київ",
+   "district": "Святошинський р-н",
+   "salary": "від 35 000 грн",
+   "employment": "",
+   "date": "2026-12-10T18:06:39+00:00",
+   "link": "https://t.me/kiev_rabota_podrabotka/42516"
+  },
+  {
+   "position": "Менеджер з продажу",
+   "city": "Дніпро",
    "district": "",
    "salary": "",
    "employment": "Повна зайнятість",
-   "date": "2026-12-10T17:07:39+00:00",
-   "link": "https://t.me/robota_rabota_kiev_kyiv/8995"
+   "date": "2026-12-10T18:01:07+00:00",
+   "link": "https://t.me/workua_dnipro/84621"
+  },
+  {
+   "position": "Електрик",
+   "city": "Дніпро",
+   "district": "",
+   "salary": "",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-10T17:50:03+00:00",
+   "link": "https://t.me/workua_dnipro/84620"
+  },
+  {
+   "position": "Адміністратор",
+   "city": "Одеса",
+   "district": "",
+   "salary": "",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-10T17:39:01+00:00",
+   "link": "https://t.me/workua_odesa/82520"
+  },
+  {
+   "position": "Комплектувальник",
+   "city": "Миколаїв",
+   "district": "",
+   "salary": "",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-10T17:39:01+00:00",
+   "link": "https://t.me/workua_mykolaiv/53571"
   },
   {
    "position": "Вантажник",
-   "city": "Київ",
-   "district": "Голосіївський р-н",
-   "salary": "від 35 000 грн",
-   "employment": "",
-   "date": "2026-12-10T17:04:46+00:00",
-   "link": "https://t.me/kiev_rabota_podrabotka/42515"
+   "city": "Івано-Франківськ",
+   "district": "",
+   "salary": "180 грн/год",
+   "employment": "Повна зайнятість · Неповна / підробіток",
+   "date": "2026-12-10T17:39:01+00:00",
+   "link": "https://t.me/workua_ivanofrankivsk/71074"
   },
   {
-   "position": "Касир",
-   "city": "Київ",
-   "district": "Подільський р-н",
-   "salary": "від 31 700 грн",
+   "position": "Пекар",
+   "city": "Дніпро",
+   "district": "",
+   "salary": "від 35 000 грн",
    "employment": "Повна зайнятість",
-   "date": "2026-12-10T17:02:07+00:00",
-   "link": "https://t.me/workua_kyiv/93698"
+   "date": "2026-12-10T17:39:01+00:00",
+   "link": "https://t.me/workua_dnipro/84619"
+  },
+  {
+   "position": "Посудомийник",
+   "city": "Вінниця",
+   "district": "",
+   "salary": "від 15 000 грн",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-10T17:36:12+00:00",
+   "link": "https://t.me/workua_vinnytsya/72116"
+  },
+  {
+   "position": "Пакувальник",
+   "city": "Запоріжжя",
+   "district": "",
+   "salary": "від 13 750 грн",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-10T17:24:41+00:00",
+   "link": "https://t.me/workua_zaporizhzhya/66079"
   },
   {
    "position": "Менеджер з продажу",
    "city": "Вінниця",
    "district": "",
-   "salary": "від 50 000 грн",
+   "salary": "від 25 000 грн",
    "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:51:03+00:00",
-   "link": "https://t.me/workua_vinnytsya/72112"
+   "date": "2026-12-10T17:24:41+00:00",
+   "link": "https://t.me/workua_vinnytsya/72115"
   },
   {
-   "position": "Комплектувальник",
+   "position": "Продавець",
    "city": "Одеса",
    "district": "",
    "salary": "",
    "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:51:03+00:00",
-   "link": "https://t.me/workua_odesa/82517"
+   "date": "2026-12-10T17:24:40+00:00",
+   "link": "https://t.me/workua_odesa/82519"
   },
   {
-   "position": "Пакувальник",
-   "city": "Рівне",
-   "district": "",
-   "salary": "від 36 000 грн",
-   "employment": "Повна зайнятість · Нічні зміни",
-   "date": "2026-12-10T16:42:34+00:00",
-   "link": "https://t.me/rivnecity_robota/8394"
-  },
-  {
-   "position": "Адміністратор",
-   "city": "Ужгород",
-   "district": "",
-   "salary": "від 30 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:37:05+00:00",
-   "link": "https://t.me/workua_uzhhorod/58673"
-  },
-  {
-   "position": "Бухгалтер, Диспетчер",
-   "city": "Віддалено",
-   "district": "",
-   "salary": "від 10 000 грн",
-   "employment": "Неповна / підробіток · Віддалено",
-   "date": "2026-12-10T16:37:05+00:00",
-   "link": "https://t.me/workua_rivne/65008"
-  },
-  {
-   "position": "Вантажник",
-   "city": "Одеса",
-   "district": "",
-   "salary": "від 19 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:37:05+00:00",
-   "link": "https://t.me/workua_odesa/82516"
-  },
-  {
-   "position": "Працівник складу",
+   "position": "Прибиральник",
    "city": "Львів",
    "district": "",
-   "salary": "від 22 000 грн",
+   "salary": "від 20 000 грн",
    "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:37:05+00:00",
-   "link": "https://t.me/workua_lviv/86411"
-  },
-  {
-   "position": "Водій",
-   "city": "Луцьк",
-   "district": "",
-   "salary": "від 30 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:37:05+00:00",
-   "link": "https://t.me/workua_lutsk/63918"
-  },
-  {
-   "position": "Бухгалтер, Касир",
-   "city": "Івано-Франківськ",
-   "district": "",
-   "salary": "від 28 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:37:05+00:00",
-   "link": "https://t.me/workua_ivanofrankivsk/71071"
-  },
-  {
-   "position": "Кухар",
-   "city": "Київ",
-   "district": "Дарницький р-н",
-   "salary": "від 100 000 грн",
-   "employment": "Повна зайнятість (5/2)",
-   "date": "2026-12-10T16:34:25+00:00",
-   "link": "https://t.me/rabota_kieve_chate/118897"
-  },
-  {
-   "position": "Охоронник",
-   "city": "Харків",
-   "district": "",
-   "salary": "від 7 000 грн",
-   "employment": "Повна зайнятість · Позмінно (2/2)",
-   "date": "2026-12-10T16:26:04+00:00",
-   "link": "https://t.me/workua_kharkiv/74108"
-  },
-  {
-   "position": "Вантажник",
-   "city": "Житомир",
-   "district": "",
-   "salary": "від 18 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:15:01+00:00",
-   "link": "https://t.me/workua_zhytomyr/60975"
+   "date": "2026-12-10T17:24:40+00:00",
+   "link": "https://t.me/workua_lviv/86414"
   },
   {
    "position": "Бухгалтер",
-   "city": "Ужгород",
-   "district": "",
-   "salary": "",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:15:00+00:00",
-   "link": "https://t.me/workua_uzhhorod/58672"
-  },
-  {
-   "position": "Пакувальник",
-   "city": "Рівне",
-   "district": "",
-   "salary": "від 36 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:15:00+00:00",
-   "link": "https://t.me/workua_rivne/65007"
-  },
-  {
-   "position": "Перукар",
-   "city": "Київ",
-   "district": "Солом'янський р-н",
-   "salary": "від 20 000 грн",
-   "employment": "Повна зайнятість · Позмінно",
-   "date": "2026-12-10T16:15:00+00:00",
-   "link": "https://t.me/workua_kyiv/93694"
-  },
-  {
-   "position": "Фармацевт",
-   "city": "Хмельницький",
-   "district": "",
-   "salary": "",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-10T16:15:00+00:00",
-   "link": "https://t.me/workua_khmelnytskyi/66086"
-  },
-  {
-   "position": "Мерчендайзер",
    "city": "Івано-Франківськ",
    "district": "",
-   "salary": "від 30 000 грн",
-   "employment": "Неповна / підробіток",
-   "date": "2026-12-10T16:15:00+00:00",
-   "link": "https://t.me/workua_ivanofrankivsk/71069"
+   "salary": "",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-10T17:24:39+00:00",
+   "link": "https://t.me/workua_ivanofrankivsk/71073"
+  },
+  {
+   "position": "Кухар",
+   "city": "",
+   "district": "",
+   "salary": "від 22 000 грн",
+   "employment": "Неповна / підробіток · Позмінно (3/3)",
+   "date": "2026-12-10T17:21:31+00:00",
+   "link": "https://t.me/v_odesse7/735745"
+  },
+  {
+   "position": "HR-менеджер",
+   "city": "Львів",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2026-12-10T17:18:47+00:00",
+   "link": "https://t.me/happymonday/12559"
+  },
+  {
+   "position": "Водій, Вантажник",
+   "city": "",
+   "district": "",
+   "salary": "2 250 грн/день",
+   "employment": "Нічні зміни",
+   "date": "2026-12-10T17:18:47+00:00",
+   "link": "https://t.me/erobota_kyiv/202825"
   }
  ]
 }
