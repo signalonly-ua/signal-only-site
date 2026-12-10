@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:15:36+00:00",
+ "updated": "2026-12-10T11:16:10+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -48,20 +48,6 @@
    ]
   },
   {
-   "title": "Audi A6",
-   "year": 2012,
-   "price_usd": 9500,
-   "city": "Київ",
-   "pct": 24,
-   "market_usd": 12500,
-   "why": "на 24% дешевше за схожі (≈ $12 500)",
-   "link": "https://t.me/imperiya_auto/95329",
-   "photo": "data/cars/11287.jpg",
-   "photos": [
-    "data/cars/11287.jpg"
-   ]
-  },
-  {
    "title": "Ford Focus",
    "year": 2008,
    "price_usd": 3990,
@@ -90,6 +76,20 @@
    ]
   },
   {
+   "title": "Land Rover Range Rover",
+   "year": 2018,
+   "price_usd": 34990,
+   "city": "Київ",
+   "pct": 23,
+   "market_usd": 45450,
+   "why": "на 23% дешевше за схожі (≈ $45 450)",
+   "link": "https://t.me/autofocus_ua_tg/73757",
+   "photo": "data/cars/11895.jpg",
+   "photos": [
+    "data/cars/11895.jpg"
+   ]
+  },
+  {
    "title": "Audi A4",
    "year": 2019,
    "price_usd": 17555,
@@ -115,20 +115,6 @@
    "photo": "data/cars/11412.jpg",
    "photos": [
     "data/cars/11412.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2008,
-   "price_usd": 6800,
-   "city": "Київ",
-   "pct": 16,
-   "market_usd": 8100,
-   "why": "на 16% дешевше за схожі (≈ $8 100)",
-   "link": "https://t.me/avtobazar_group/225390",
-   "photo": "data/cars/11289.jpg",
-   "photos": [
-    "data/cars/11289.jpg"
    ]
   },
   {
@@ -185,40 +171,6 @@
    "photo": "data/cars/11544.jpg",
    "photos": [
     "data/cars/11544.jpg"
-   ]
-  },
-  {
-   "title": "Daewoo Lanos",
-   "year": 2006,
-   "price_usd": 1200,
-   "city": "",
-   "pct": 56,
-   "market_usd": 2750,
-   "why": "на 56% дешевше за схожі (≈ $2 750)",
-   "link": "https://t.me/autobazardnepr/46109",
-   "photo": "data/cars/11255.jpg",
-   "photos": [
-    "data/cars/11255.jpg",
-    "data/cars/11255_2.jpg",
-    "data/cars/11255_3.jpg",
-    "data/cars/11255_4.jpg"
-   ]
-  },
-  {
-   "title": "Opel Zafira",
-   "year": 2007,
-   "price_usd": 2300,
-   "city": "",
-   "pct": 56,
-   "market_usd": 5250,
-   "why": "на 56% дешевше за схожі (≈ $5 250)",
-   "link": "https://t.me/autobazar_kharkiv/45377",
-   "photo": "data/cars/11311.jpg",
-   "photos": [
-    "data/cars/11311.jpg",
-    "data/cars/11311_2.jpg",
-    "data/cars/11311_3.jpg",
-    "data/cars/11311_4.jpg"
    ]
   },
   {
@@ -338,6 +290,23 @@
    ]
   },
   {
+   "title": "Mercedes-Benz GL-Class",
+   "year": 2014,
+   "price_usd": 14000,
+   "city": "",
+   "pct": 38,
+   "market_usd": 22600,
+   "why": "на 38% дешевше за схожі (≈ $22 600)",
+   "link": "https://t.me/robota_in_uzhgorod/26760",
+   "photo": "data/cars/11850.jpg",
+   "photos": [
+    "data/cars/11850.jpg",
+    "data/cars/11850_2.jpg",
+    "data/cars/11850_3.jpg",
+    "data/cars/11850_4.jpg"
+   ]
+  },
+  {
    "title": "Toyota Camry",
    "year": 2017,
    "price_usd": 14100,
@@ -382,7 +351,10 @@
    "link": "https://t.me/autobazarchernihivua/36048",
    "photo": "data/cars/11661.jpg",
    "photos": [
-    "data/cars/11661.jpg"
+    "data/cars/11661.jpg",
+    "data/cars/11661_2.jpg",
+    "data/cars/11661_3.jpg",
+    "data/cars/11661_4.jpg"
    ]
   },
   {
@@ -591,6 +563,34 @@
    "photo": "data/cars/11529.jpg",
    "photos": [
     "data/cars/11529.jpg"
+   ]
+  },
+  {
+   "title": "BMW 3 Series",
+   "year": 2003,
+   "price_usd": 3900,
+   "city": "",
+   "pct": 19,
+   "market_usd": 4800,
+   "why": "на 19% дешевше за схожі (≈ $4 800)",
+   "link": "https://t.me/autobazarlvivua/48673",
+   "photo": "data/cars/11713.jpg",
+   "photos": [
+    "data/cars/11713.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Tiguan",
+   "year": 2014,
+   "price_usd": 11000,
+   "city": "Запоріжжя",
+   "pct": 18,
+   "market_usd": 13400,
+   "why": "на 18% дешевше за схожі (≈ $13 400)",
+   "link": "https://t.me/avto1_zp/18812",
+   "photo": "data/cars/11535.jpg",
+   "photos": [
+    "data/cars/11535.jpg"
    ]
   }
  ]
