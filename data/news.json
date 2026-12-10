@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-10T04:37:22+00:00",
+ "updated": "2026-12-10T05:37:25+00:00",
  "news": [
+  {
+   "title": "Щасливці 2027 року: люди з якими датами народження досягнуть найбільшого успіху",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/shchaslyvtsi-2027-roku-liudy-z-iakymy-datamy-narodzennia-dosiahnut-naybilshoho-uspikhu-3239659.html",
+   "photo": "data/news/7d813aba1d8b.jpg",
+   "date": "2026-12-10"
+  },
   {
    "title": "Очільника Словʼянська та заступницю очільника Лисичанська нагородили орденами",
    "source": "Суспільне",
@@ -16,17 +23,10 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Рубіо заявив, що Зеленський має висловлювати США лише вдячність за підтримку України",
+   "title": "До Дня місцевого самоврядування державні нагороди отримали троє жителів Херсонщини",
    "source": "Суспільне",
-   "link": "https://suspilne.media/1463452-rubio-zaaviv-so-zelenskij-mae-vislovluvati-ssa-lise-vdacnist-za-pidtrimku-ukraini/",
-   "photo": "data/news/d01f60516ec7.jpg",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "На Чернігівщині врятували лелеку, який не відлетів у вирій: історія порятунку (фото)",
-   "source": "ТСН",
-   "link": "https://tsn.ua/ukrayina/na-chernihivshchyni-vriatuvaly-leleku-iakyy-ne-vidletiv-u-vyriy-istoriia-poriatunku-ptakha-3239567.html",
-   "photo": "data/news/84b2266120a8.jpg",
+   "link": "https://suspilne.media/kherson/1463433-do-dna-miscevogo-samovraduvanna-derzavni-nagorodi-otrimali-troe-ziteliv-hersonsini/",
+   "photo": "data/news/34a7530b56db.jpg",
    "date": "2026-12-09"
   }
  ]
