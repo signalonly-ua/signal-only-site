@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-10T08:37:23+00:00",
+ "updated": "2026-12-10T09:37:22+00:00",
  "news": [
   {
-   "title": "Ці звички після 70 зроблять життя щасливішим, здоров’я — міцнішим, а розум — гострішим",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/tsi-zvychky-pislia-70-zrobliat-zyttia-shchaslyvishym-zdorovia-mitsnishym-a-rozum-hostrishym-3239979.html",
-   "photo": "data/news/5961c112b54a.jpg",
+   "title": "На Тернопільщині чоловіка врятували від переохолодження",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/ternopil/1463612-na-ternopilsini-policejski-oficeri-gromadi-vratuvali-colovika-vid-pereoholodzenna/",
+   "photo": "data/news/2bd2bba864e8.jpg",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Серце, яке можна врятувати: чому рання діагностика вроджених вад змінює майбутнє дитини",
+   "source": "РБК-Україна",
+   "link": "https://www.rbc.ua/rus/news/sertse-ke-mozhna-vryatuvati-chomu-rannya-1796892188.html",
+   "photo": "data/news/11db5926f868.jpg",
    "date": "2026-12-10"
   },
   {
@@ -16,18 +23,11 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Щасливці 2027 року: люди з якими датами народження досягнуть найбільшого успіху",
+   "title": "Ці звички після 70 зроблять життя щасливішим, здоров’я — міцнішим, а розум — гострішим",
    "source": "ТСН",
-   "link": "https://tsn.ua/other/shchaslyvtsi-2027-roku-liudy-z-iakymy-datamy-narodzennia-dosiahnut-naybilshoho-uspikhu-3239659.html",
-   "photo": "data/news/7d813aba1d8b.jpg",
+   "link": "https://tsn.ua/other/tsi-zvychky-pislia-70-zrobliat-zyttia-shchaslyvishym-zdorovia-mitsnishym-a-rozum-hostrishym-3239979.html",
+   "photo": "data/news/5961c112b54a.jpg",
    "date": "2026-12-10"
-  },
-  {
-   "title": "Очільника Словʼянська та заступницю очільника Лисичанська нагородили орденами",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/donbas/1463472-ocilnika-slovanska-ta-zastupnicu-ocilnika-lisicanska-nagorodili-ordenami/",
-   "photo": "data/news/b0de5df1b912.jpg",
-   "date": "2026-12-09"
   }
  ]
 }
