@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-10T07:37:23+00:00",
+ "updated": "2026-12-10T08:37:23+00:00",
  "news": [
+  {
+   "title": "Ці звички після 70 зроблять життя щасливішим, здоров’я — міцнішим, а розум — гострішим",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/tsi-zvychky-pislia-70-zrobliat-zyttia-shchaslyvishym-zdorovia-mitsnishym-a-rozum-hostrishym-3239979.html",
+   "photo": "data/news/5961c112b54a.jpg",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Четверо закарпатців отримали державні нагороди від президента України",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/uzhhorod/1463580-cetvero-zakarpatciv-otrimali-derzavni-nagorodi-vid-prezidenta-ukraini/",
+   "photo": "data/news/7212e6392109.jpg",
+   "date": "2026-12-10"
+  },
   {
    "title": "Щасливці 2027 року: люди з якими датами народження досягнуть найбільшого успіху",
    "source": "ТСН",
@@ -13,20 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/donbas/1463472-ocilnika-slovanska-ta-zastupnicu-ocilnika-lisicanska-nagorodili-ordenami/",
    "photo": "data/news/b0de5df1b912.jpg",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Зеленський нагородив ще 82 військових",
-   "source": "Укрінформ: фронт",
-   "link": "https://www.ukrinform.ua/rubric-ato/4193531-zelenskij-nagorodiv-se-82-vijskovih.html",
-   "photo": "data/news/2141fa746260.jpg",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Рубіо заявив, що Зеленський має висловлювати США лише вдячність за підтримку України",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/1463452-rubio-zaaviv-so-zelenskij-mae-vislovluvati-ssa-lise-vdacnist-za-pidtrimku-ukraini/",
-   "photo": "data/news/d01f60516ec7.jpg",
    "date": "2026-12-09"
   }
  ]
