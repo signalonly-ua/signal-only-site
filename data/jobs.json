@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-09T23:10:25+00:00",
+ "updated": "2026-12-10T01:10:25+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Менеджер з підтримки клієнтів",
+   "city": "Київ",
+   "district": "Солом'янський р-н",
+   "salary": "",
+   "employment": "Повна зайнятість · Позмінно · Віддалено",
+   "date": "2026-12-10T00:55:40+00:00",
+   "link": "https://t.me/robotaua_now_remote/143002"
+  },
   {
    "position": "Менеджер з продажу",
    "city": "Віддалено",
@@ -172,15 +181,6 @@
    "employment": "Повна зайнятість",
    "date": "2026-12-09T17:49:25+00:00",
    "link": "https://t.me/workua_cherkasy/63969"
-  },
-  {
-   "position": "QA Engineer",
-   "city": "Віддалено",
-   "district": "",
-   "salary": "1 500 грн/день",
-   "employment": "Віддалено",
-   "date": "2026-12-09T17:46:40+00:00",
-   "link": "https://t.me/vakancii_chernihiv/9650"
   }
  ]
 }
