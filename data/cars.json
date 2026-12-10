@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:16:13+00:00",
+ "updated": "2026-12-10T23:16:13+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -200,6 +200,23 @@
    ]
   },
   {
+   "title": "BMW 5 Series",
+   "year": 1997,
+   "price_usd": 2100,
+   "city": "",
+   "pct": 45,
+   "market_usd": 3800,
+   "why": "на 45% дешевше за схожі (≈ $3 800)",
+   "link": "https://t.me/robota_in_lutsk/27892",
+   "photo": "data/cars/12009.jpg",
+   "photos": [
+    "data/cars/12009.jpg",
+    "data/cars/12009_2.jpg",
+    "data/cars/12009_3.jpg",
+    "data/cars/12009_4.jpg"
+   ]
+  },
+  {
    "title": "Daewoo Lanos",
    "year": 2006,
    "price_usd": 1500,
@@ -309,10 +326,7 @@
    "link": "https://t.me/avtobazar_ukraina/93818",
    "photo": "data/cars/11489.jpg",
    "photos": [
-    "data/cars/11489.jpg",
-    "data/cars/11489_2.jpg",
-    "data/cars/11489_3.jpg",
-    "data/cars/11489_4.jpg"
+    "data/cars/11489.jpg"
    ]
   },
   {
@@ -578,18 +592,6 @@
    "photos": [
     "data/cars/11535.jpg"
    ]
-  },
-  {
-   "title": "Ford Edge",
-   "year": 2022,
-   "price_usd": 16000,
-   "city": "",
-   "pct": 18,
-   "market_usd": 19500,
-   "why": "на 18% дешевше за схожі (≈ $19 500)",
-   "link": "https://t.me/autocars_uman/37697",
-   "photo": "",
-   "photos": []
   }
  ]
 }
