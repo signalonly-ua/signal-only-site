@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:16:10+00:00",
+ "updated": "2026-12-10T15:16:12+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -20,17 +20,17 @@
    ]
   },
   {
-   "title": "Renault Megane",
-   "year": 2017,
-   "price_usd": 9500,
+   "title": "Mitsubishi Lancer",
+   "year": 2008,
+   "price_usd": 3800,
    "city": "Київ",
    "pct": 30,
-   "market_usd": 13550,
-   "why": "на 30% дешевше за схожі (≈ $13 550)",
-   "link": "https://t.me/autofocus_ua_tg/73358",
-   "photo": "data/cars/11329.jpg",
+   "market_usd": 5450,
+   "why": "на 30% дешевше за схожі (≈ $5 450)",
+   "link": "https://t.me/avtobazar_group/227125",
+   "photo": "data/cars/11955.jpg",
    "photos": [
-    "data/cars/11329.jpg"
+    "data/cars/11955.jpg"
    ]
   },
   {
@@ -115,34 +115,6 @@
    "photo": "data/cars/11412.jpg",
    "photos": [
     "data/cars/11412.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2018,
-   "price_usd": 22990,
-   "city": "Київ",
-   "pct": 16,
-   "market_usd": 27350,
-   "why": "на 16% дешевше за схожі (≈ $27 350)",
-   "link": "https://t.me/autofocus_ua_tg/73378",
-   "photo": "data/cars/11352.jpg",
-   "photos": [
-    "data/cars/11352.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Highlander",
-   "year": 2017,
-   "price_usd": 26000,
-   "city": "Київ",
-   "pct": 16,
-   "market_usd": 30950,
-   "why": "на 16% дешевше за схожі (≈ $30 950)",
-   "link": "https://t.me/avtobazar_group/225617",
-   "photo": "data/cars/11358.jpg",
-   "photos": [
-    "data/cars/11358.jpg"
    ]
   },
   {
@@ -456,6 +428,20 @@
    ]
   },
   {
+   "title": "Audi Q8",
+   "year": 2022,
+   "price_usd": 42500,
+   "city": "Вінниця",
+   "pct": 28,
+   "market_usd": 59050,
+   "why": "на 28% дешевше за схожі (≈ $59 050)",
+   "link": "https://t.me/autoodesa/65206",
+   "photo": "data/cars/11923.jpg",
+   "photos": [
+    "data/cars/11923.jpg"
+   ]
+  },
+  {
    "title": "Chevrolet Lacetti",
    "year": 2005,
    "price_usd": 2800,
@@ -480,6 +466,20 @@
    "link": "https://t.me/autoparkua4/85426",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "BMW 3 Series",
+   "year": 2000,
+   "price_usd": 3100,
+   "city": "Луцьк",
+   "pct": 26,
+   "market_usd": 4200,
+   "why": "на 26% дешевше за схожі (≈ $4 200)",
+   "link": "https://t.me/lutsk_autobazar/33261",
+   "photo": "data/cars/11914.jpg",
+   "photos": [
+    "data/cars/11914.jpg"
+   ]
   },
   {
    "title": "BMW X1",
