@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:16:15+00:00",
+ "updated": "2026-12-11T23:16:15+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -342,20 +342,6 @@
    ]
   },
   {
-   "title": "Volkswagen Tiguan",
-   "year": 2015,
-   "price_usd": 8700,
-   "city": "Львів",
-   "pct": 33,
-   "market_usd": 13000,
-   "why": "на 33% дешевше за схожі (≈ $13 000)",
-   "link": "https://t.me/avtobazar_group/226275",
-   "photo": "data/cars/11624.jpg",
-   "photos": [
-    "data/cars/11624.jpg"
-   ]
-  },
-  {
    "title": "BMW 3 Series",
    "year": 2006,
    "price_usd": 5000,
@@ -586,6 +572,18 @@
    "photos": [
     "data/cars/12021.jpg"
    ]
+  },
+  {
+   "title": "Nissan Qashqai",
+   "year": 2016,
+   "price_usd": 11990,
+   "city": "Харків",
+   "pct": 17,
+   "market_usd": 14450,
+   "why": "на 17% дешевше за схожі (≈ $14 450)",
+   "link": "https://t.me/autoparkua4/85452",
+   "photo": "",
+   "photos": []
   }
  ]
 }
