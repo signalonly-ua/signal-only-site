@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T16:37:22+00:00",
+ "updated": "2026-12-11T17:37:24+00:00",
  "news": [
+  {
+   "title": "Вивезла і врятованих з вулиці тварин: як мати із сином евакуювалася зі Слов'янська (відео)",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/donbas/1463459-vivezla-i-vratovanih-z-vulici-tvarin-ak-mati-iz-sinom-evakuuvalasa-zi-slovanska-video/",
+   "photo": "data/news/e14246e0e739.jpg",
+   "date": "2026-12-11"
+  },
   {
    "title": "ДТЕК здобув нагороду Effie Awards Ukraine 2026, а команда комунікацій визнана Best Marketing Team",
    "source": "УНІАН",
@@ -16,17 +23,10 @@
    "date": "2026-12-11"
   },
   {
-   "title": "GTA VI стала грою року на The Game Awards 2026 і встановила рекорд за кількістю нагород",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/culture/1464137-gta-vi-stala-grou-roku-na-the-game-awards-2026-i-vstanovila-rekord-za-kilkistu-nagorod/",
-   "photo": "data/news/5dbb34a35394.jpg",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Гралися на пляжі: у Черкасах з криги врятували дитину",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/cherkasy/1464151-gralisa-na-plazi-u-cerkasah-z-krigi-vratuvali-ditej/",
-   "photo": "data/news/c619279e8308.jpg",
+   "title": "GTA VI стала грою року й забрала майже всі нагороди: хто перервав її тріумф",
+   "source": "РБК-Україна",
+   "link": "https://www.rbc.ua/rus/news/gta-vi-stala-groyu-roku-y-zabrala-mayzhe-1796977678.html",
+   "photo": "data/news/c8c472772a9c.jpg",
    "date": "2026-12-11"
   }
  ]
