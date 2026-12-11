@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:16:14+00:00",
+ "updated": "2026-12-11T15:16:15+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -37,6 +37,18 @@
    ]
   },
   {
+   "title": "Volkswagen Polo",
+   "year": 2009,
+   "price_usd": 3990,
+   "city": "Київ",
+   "pct": 40,
+   "market_usd": 6650,
+   "why": "на 40% дешевше за схожі (≈ $6 650)",
+   "link": "https://t.me/autoparkua4/85453",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Mitsubishi Lancer",
    "year": 2008,
    "price_usd": 3800,
@@ -51,17 +63,17 @@
    ]
   },
   {
-   "title": "Volkswagen Touareg",
-   "year": 2019,
-   "price_usd": 29900,
+   "title": "Mercedes-Benz E-Class",
+   "year": 2017,
+   "price_usd": 19900,
    "city": "Київ",
-   "pct": 29,
-   "market_usd": 42100,
-   "why": "на 29% дешевше за схожі (≈ $42 100)",
-   "link": "https://t.me/imperiya_auto/95397",
-   "photo": "data/cars/11542.jpg",
+   "pct": 27,
+   "market_usd": 27250,
+   "why": "на 27% дешевше за схожі (≈ $27 250)",
+   "link": "https://t.me/imperiya_auto/95552",
+   "photo": "data/cars/12121.jpg",
    "photos": [
-    "data/cars/11542.jpg"
+    "data/cars/12121.jpg"
    ]
   },
   {
@@ -93,6 +105,20 @@
    ]
   },
   {
+   "title": "Opel Astra",
+   "year": 2012,
+   "price_usd": 4950,
+   "city": "Київ",
+   "pct": 23,
+   "market_usd": 6450,
+   "why": "на 23% дешевше за схожі (≈ $6 450)",
+   "link": "https://t.me/kievautotrade/11757",
+   "photo": "data/cars/12094.jpg",
+   "photos": [
+    "data/cars/12094.jpg"
+   ]
+  },
+  {
    "title": "Land Rover Range Rover Velar",
    "year": 2017,
    "price_usd": 25633,
@@ -118,34 +144,6 @@
    "photo": "data/cars/11976.jpg",
    "photos": [
     "data/cars/11976.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2012,
-   "price_usd": 8000,
-   "city": "Київ",
-   "pct": 16,
-   "market_usd": 9500,
-   "why": "на 16% дешевше за схожі (≈ $9 500)",
-   "link": "https://t.me/avtobazar_group/226120",
-   "photo": "data/cars/11538.jpg",
-   "photos": [
-    "data/cars/11538.jpg"
-   ]
-  },
-  {
-   "title": "BMW X3",
-   "year": 2017,
-   "price_usd": 18800,
-   "city": "Київ",
-   "pct": 15,
-   "market_usd": 22100,
-   "why": "на 15% дешевше за схожі (≈ $22 100)",
-   "link": "https://t.me/kievavto2/150525",
-   "photo": "data/cars/11544.jpg",
-   "photos": [
-    "data/cars/11544.jpg"
    ]
   },
   {
@@ -214,20 +212,6 @@
     "data/cars/12009_2.jpg",
     "data/cars/12009_3.jpg",
     "data/cars/12009_4.jpg"
-   ]
-  },
-  {
-   "title": "Daewoo Lanos",
-   "year": 2006,
-   "price_usd": 1500,
-   "city": "Кропивницький",
-   "pct": 44,
-   "market_usd": 2700,
-   "why": "на 44% дешевше за схожі (≈ $2 700)",
-   "link": "https://t.me/autoexpert_kropyvnytskyi/5394",
-   "photo": "data/cars/11530.jpg",
-   "photos": [
-    "data/cars/11530.jpg"
    ]
   },
   {
@@ -400,6 +384,20 @@
    ]
   },
   {
+   "title": "Toyota Camry",
+   "year": 2013,
+   "price_usd": 8500,
+   "city": "Полтава",
+   "pct": 29,
+   "market_usd": 11950,
+   "why": "на 29% дешевше за схожі (≈ $11 950)",
+   "link": "https://t.me/borodaautoo/16230",
+   "photo": "data/cars/12099.jpg",
+   "photos": [
+    "data/cars/12099.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz S-Class",
    "year": 2017,
    "price_usd": 32500,
@@ -453,20 +451,6 @@
    "photo": "data/cars/11923.jpg",
    "photos": [
     "data/cars/11923.jpg"
-   ]
-  },
-  {
-   "title": "Chevrolet Lacetti",
-   "year": 2005,
-   "price_usd": 2800,
-   "city": "Одеса",
-   "pct": 26,
-   "market_usd": 3800,
-   "why": "на 26% дешевше за схожі (≈ $3 800)",
-   "link": "https://t.me/KievavtoSale/18677",
-   "photo": "data/cars/11522.jpg",
-   "photos": [
-    "data/cars/11522.jpg"
    ]
   },
   {
@@ -524,20 +508,6 @@
    ]
   },
   {
-   "title": "Mitsubishi Lancer",
-   "year": 2006,
-   "price_usd": 3599,
-   "city": "Запоріжжя",
-   "pct": 22,
-   "market_usd": 4600,
-   "why": "на 22% дешевше за схожі (≈ $4 600)",
-   "link": "https://t.me/avto1_zp/18822",
-   "photo": "data/cars/11566.jpg",
-   "photos": [
-    "data/cars/11566.jpg"
-   ]
-  },
-  {
    "title": "Kia Sportage",
    "year": 2011,
    "price_usd": 9400,
@@ -549,20 +519,6 @@
    "photo": "data/cars/11834.jpg",
    "photos": [
     "data/cars/11834.jpg"
-   ]
-  },
-  {
-   "title": "Audi A5 Sportback",
-   "year": 2021,
-   "price_usd": 23500,
-   "city": "Львів",
-   "pct": 19,
-   "market_usd": 29000,
-   "why": "на 19% дешевше за схожі (≈ $29 000)",
-   "link": "https://t.me/kievavto2/150511",
-   "photo": "data/cars/11529.jpg",
-   "photos": [
-    "data/cars/11529.jpg"
    ]
   },
   {
@@ -590,6 +546,46 @@
    "link": "https://t.me/autoparkua4/85450",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "Ford Edge",
+   "year": 2022,
+   "price_usd": 16000,
+   "city": "",
+   "pct": 18,
+   "market_usd": 19500,
+   "why": "на 18% дешевше за схожі (≈ $19 500)",
+   "link": "https://t.me/autocars_uman/37697",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Audi A5 Sportback",
+   "year": 2021,
+   "price_usd": 22900,
+   "city": "Вінниця",
+   "pct": 18,
+   "market_usd": 27950,
+   "why": "на 18% дешевше за схожі (≈ $27 950)",
+   "link": "https://t.me/sgaevskiy/28783",
+   "photo": "data/cars/11889.jpg",
+   "photos": [
+    "data/cars/11889.jpg"
+   ]
+  },
+  {
+   "title": "Jeep Grand Cherokee",
+   "year": 2023,
+   "price_usd": 30000,
+   "city": "Львів",
+   "pct": 18,
+   "market_usd": 36600,
+   "why": "на 18% дешевше за схожі (≈ $36 600)",
+   "link": "https://t.me/kievavto2/150782",
+   "photo": "data/cars/12001.jpg",
+   "photos": [
+    "data/cars/12001.jpg"
+   ]
   }
  ]
 }
