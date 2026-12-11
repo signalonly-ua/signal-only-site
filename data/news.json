@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T12:37:24+00:00",
+ "updated": "2026-12-11T13:37:22+00:00",
  "news": [
+  {
+   "title": "ДТЕК здобув нагороду Effie Awards Ukraine 2026, а команда комунікацій визнана Best Marketing Team",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/economics/energetics/dtek-zdobuv-nagorodu-effie-awards-ukraine-2026-a-komanda-komunikaciy-viznana-best-marketing-team-13588488.html",
+   "photo": "data/news/dcdb2b7b9ed6.jpg",
+   "date": "2026-12-11"
+  },
   {
    "title": "GTA 6 встановила історичний рекорд премії Game Awards: скільки нагород здобула гра",
    "source": "УНІАН",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/cherkasy/1464151-gralisa-na-plazi-u-cerkasah-z-krigi-vratuvali-ditej/",
    "photo": "data/news/c619279e8308.jpg",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "GTA VI стала грою року й забрала майже всі нагороди: хто перервав її тріумф",
-   "source": "РБК-Україна",
-   "link": "https://www.rbc.ua/rus/news/gta-vi-stala-groyu-roku-y-zabrala-mayzhe-1796977678.html",
-   "photo": "data/news/c8c472772a9c.jpg",
    "date": "2026-12-11"
   }
  ]
