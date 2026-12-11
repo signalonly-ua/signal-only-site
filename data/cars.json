@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:16:15+00:00",
+ "updated": "2026-12-11T19:16:15+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -74,6 +74,20 @@
    "photo": "data/cars/12121.jpg",
    "photos": [
     "data/cars/12121.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Jetta",
+   "year": 2016,
+   "price_usd": 7990,
+   "city": "Київ",
+   "pct": 24,
+   "market_usd": 10500,
+   "why": "на 24% дешевше за схожі (≈ $10 500)",
+   "link": "https://t.me/autofocus_ua_tg/73945",
+   "photo": "data/cars/12155.jpg",
+   "photos": [
+    "data/cars/12155.jpg"
    ]
   },
   {
@@ -342,20 +356,6 @@
    ]
   },
   {
-   "title": "Opel Zafira",
-   "year": 2008,
-   "price_usd": 3800,
-   "city": "Луцьк",
-   "pct": 31,
-   "market_usd": 5500,
-   "why": "на 31% дешевше за схожі (≈ $5 500)",
-   "link": "https://t.me/lutsk_autobazar/33221",
-   "photo": "data/cars/11612.jpg",
-   "photos": [
-    "data/cars/11612.jpg"
-   ]
-  },
-  {
    "title": "BMW 3 Series",
    "year": 2006,
    "price_usd": 5000,
@@ -395,20 +395,6 @@
    "photo": "data/cars/12099.jpg",
    "photos": [
     "data/cars/12099.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2017,
-   "price_usd": 32500,
-   "city": "Львів",
-   "pct": 28,
-   "market_usd": 45150,
-   "why": "на 28% дешевше за схожі (≈ $45 150)",
-   "link": "https://t.me/GoldCarsLviv/38876",
-   "photo": "data/cars/11567.jpg",
-   "photos": [
-    "data/cars/11567.jpg"
    ]
   },
   {
@@ -585,6 +571,20 @@
    "photo": "data/cars/12001.jpg",
    "photos": [
     "data/cars/12001.jpg"
+   ]
+  },
+  {
+   "title": "BMW X3",
+   "year": 2019,
+   "price_usd": 20990,
+   "city": "",
+   "pct": 17,
+   "market_usd": 25300,
+   "why": "на 17% дешевше за схожі (≈ $25 300)",
+   "link": "https://t.me/autobazarkhmelnytskyiua/37401",
+   "photo": "data/cars/12021.jpg",
+   "photos": [
+    "data/cars/12021.jpg"
    ]
   }
  ]
