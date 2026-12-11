@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T05:37:29+00:00",
+ "updated": "2026-12-11T06:37:22+00:00",
  "news": [
+  {
+   "title": "Grand Theft Auto VI стала грою року на The Game Awards і здобула сім нагород",
+   "source": "DevUA",
+   "link": "https://dev.ua/news/grand-theft-auto-vi-stala-hroiu-roku-na-the-game-awards-2026-i-zdobula-sim-nahorod-1796970269",
+   "photo": "data/news/fc24b977cc33.jpg",
+   "date": "2026-12-11"
+  },
   {
    "title": "Гурт Sportcafé отримав спеціальну нагороду від проєкту «Artилерія» на Megogo Music Awards 2026",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/odesa/1463840-dopomagae-vijskovim-ta-budue-fortifikacii-prezident-nagorodiv-silskogo-golovu-z-odesini/",
    "photo": "data/news/30622800ac63.jpg",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Українські військові за допомогою Vampire врятували двох кошенят із передової",
-   "source": "РБК-Україна",
-   "link": "https://www.rbc.ua/rus/news/ukrayinski-viyskovi-dopomogoyu-vampire-vryatuvali-1796921330.html",
-   "photo": "data/news/08856d65db05.jpg",
    "date": "2026-12-10"
   }
  ]
