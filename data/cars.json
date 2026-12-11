@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:16:13+00:00",
+ "updated": "2026-12-11T11:16:14+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -65,20 +65,6 @@
    ]
   },
   {
-   "title": "Ford Focus",
-   "year": 2008,
-   "price_usd": 3990,
-   "city": "Київ",
-   "pct": 23,
-   "market_usd": 5200,
-   "why": "на 23% дешевше за схожі (≈ $5 200)",
-   "link": "https://t.me/autofocus_ua_tg/73463",
-   "photo": "data/cars/11470.jpg",
-   "photos": [
-    "data/cars/11470.jpg"
-   ]
-  },
-  {
    "title": "BMW 3 Series",
    "year": 2017,
    "price_usd": 13490,
@@ -104,6 +90,20 @@
    "photo": "data/cars/11895.jpg",
    "photos": [
     "data/cars/11895.jpg"
+   ]
+  },
+  {
+   "title": "Land Rover Range Rover Velar",
+   "year": 2017,
+   "price_usd": 25633,
+   "city": "Київ",
+   "pct": 20,
+   "market_usd": 32050,
+   "why": "на 20% дешевше за схожі (≈ $32 050)",
+   "link": "https://t.me/vidiautomarket/3105",
+   "photo": "data/cars/12076.jpg",
+   "photos": [
+    "data/cars/12076.jpg"
    ]
   },
   {
@@ -265,6 +265,23 @@
    ]
   },
   {
+   "title": "Skoda Octavia",
+   "year": 2004,
+   "price_usd": 3000,
+   "city": "Запоріжжя",
+   "pct": 39,
+   "market_usd": 4900,
+   "why": "на 39% дешевше за схожі (≈ $4 900)",
+   "link": "https://t.me/avto1_zp/18973",
+   "photo": "data/cars/12065.jpg",
+   "photos": [
+    "data/cars/12065.jpg",
+    "data/cars/12065_2.jpg",
+    "data/cars/12065_3.jpg",
+    "data/cars/12065_4.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz GL-Class",
    "year": 2014,
    "price_usd": 14000,
@@ -299,37 +316,6 @@
    ]
   },
   {
-   "title": "Toyota Camry",
-   "year": 2017,
-   "price_usd": 14100,
-   "city": "",
-   "pct": 37,
-   "market_usd": 22400,
-   "why": "на 37% дешевше за схожі (≈ $22 400)",
-   "link": "https://t.me/imperiya_auto/95378",
-   "photo": "data/cars/11480.jpg",
-   "photos": [
-    "data/cars/11480.jpg",
-    "data/cars/11480_2.jpg",
-    "data/cars/11480_3.jpg",
-    "data/cars/11480_4.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2017,
-   "price_usd": 14500,
-   "city": "Хмельницький",
-   "pct": 36,
-   "market_usd": 22650,
-   "why": "на 36% дешевше за схожі (≈ $22 650)",
-   "link": "https://t.me/avtobazar_ukraina/93818",
-   "photo": "data/cars/11489.jpg",
-   "photos": [
-    "data/cars/11489.jpg"
-   ]
-  },
-  {
    "title": "Audi A7 Sportback",
    "year": 2014,
    "price_usd": 13600,
@@ -341,6 +327,20 @@
    "photo": "data/cars/11661.jpg",
    "photos": [
     "data/cars/11661.jpg"
+   ]
+  },
+  {
+   "title": "Audi A7 Sportback",
+   "year": 2017,
+   "price_usd": 20750,
+   "city": "Кривий Ріг",
+   "pct": 34,
+   "market_usd": 31450,
+   "why": "на 34% дешевше за схожі (≈ $31 450)",
+   "link": "https://t.me/vechirnii20/22908",
+   "photo": "data/cars/12069.jpg",
+   "photos": [
+    "data/cars/12069.jpg"
    ]
   },
   {
@@ -397,20 +397,6 @@
    "photo": "data/cars/12022.jpg",
    "photos": [
     "data/cars/12022.jpg"
-   ]
-  },
-  {
-   "title": "Renault Megane",
-   "year": 2012,
-   "price_usd": 5200,
-   "city": "Черкаси",
-   "pct": 28,
-   "market_usd": 7200,
-   "why": "на 28% дешевше за схожі (≈ $7 200)",
-   "link": "https://t.me/avtobazar_group/225972",
-   "photo": "data/cars/11465.jpg",
-   "photos": [
-    "data/cars/11465.jpg"
    ]
   },
   {
@@ -510,17 +496,17 @@
    ]
   },
   {
-   "title": "BMW X1",
-   "year": 2016,
-   "price_usd": 12500,
-   "city": "Львів",
-   "pct": 24,
-   "market_usd": 16450,
-   "why": "на 24% дешевше за схожі (≈ $16 450)",
-   "link": "https://t.me/avtobazar_group/225921",
-   "photo": "data/cars/11454.jpg",
+   "title": "BMW 5 Series",
+   "year": 2008,
+   "price_usd": 6800,
+   "city": "",
+   "pct": 26,
+   "market_usd": 9200,
+   "why": "на 26% дешевше за схожі (≈ $9 200)",
+   "link": "https://t.me/robota_in_uzhgorod/26799",
+   "photo": "data/cars/12070.jpg",
    "photos": [
-    "data/cars/11454.jpg"
+    "data/cars/12070.jpg"
    ]
   },
   {
@@ -592,6 +578,18 @@
    "photos": [
     "data/cars/11713.jpg"
    ]
+  },
+  {
+   "title": "Nissan Qashqai",
+   "year": 2017,
+   "price_usd": 11980,
+   "city": "Харків",
+   "pct": 19,
+   "market_usd": 14800,
+   "why": "на 19% дешевше за схожі (≈ $14 800)",
+   "link": "https://t.me/autoparkua4/85450",
+   "photo": "",
+   "photos": []
   }
  ]
 }
