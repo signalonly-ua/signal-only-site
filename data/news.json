@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T06:37:22+00:00",
+ "updated": "2026-12-11T07:37:23+00:00",
  "news": [
+  {
+   "title": "Переможці The Game Awards 2026: GTA 6 стала грою року й отримала вісім нагород",
+   "source": "Mezha",
+   "link": "https://mezha.ua/news/game-awards-2026-318152/",
+   "photo": "data/news/db246bd64631.jpg",
+   "date": "2026-12-11"
+  },
   {
    "title": "Grand Theft Auto VI стала грою року на The Game Awards і здобула сім нагород",
    "source": "DevUA",
@@ -20,13 +27,6 @@
    "source": "УНІАН",
    "link": "https://www.unian.ua/world/v-mzs-vidreaguvali-na-zayavu-rubio-pro-nevdyachnist-zelenskogo-13587558.html",
    "photo": "data/news/e3b530df0159.jpg",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Допомагає військовим та будує фортифікації: президент нагородив сільського голову з Одещини",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/odesa/1463840-dopomagae-vijskovim-ta-budue-fortifikacii-prezident-nagorodiv-silskogo-golovu-z-odesini/",
-   "photo": "data/news/30622800ac63.jpg",
    "date": "2026-12-10"
   }
  ]

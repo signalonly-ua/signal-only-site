@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:16:13+00:00",
+ "updated": "2026-12-11T07:16:13+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -386,6 +386,20 @@
    ]
   },
   {
+   "title": "Audi A6",
+   "year": 2016,
+   "price_usd": 11900,
+   "city": "",
+   "pct": 29,
+   "market_usd": 16750,
+   "why": "на 29% дешевше за схожі (≈ $16 750)",
+   "link": "https://t.me/autobazarivanofrankivsk/43688",
+   "photo": "data/cars/12022.jpg",
+   "photos": [
+    "data/cars/12022.jpg"
+   ]
+  },
+  {
    "title": "Renault Megane",
    "year": 2012,
    "price_usd": 5200,
@@ -577,20 +591,6 @@
    "photo": "data/cars/11713.jpg",
    "photos": [
     "data/cars/11713.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Tiguan",
-   "year": 2014,
-   "price_usd": 11000,
-   "city": "Запоріжжя",
-   "pct": 18,
-   "market_usd": 13400,
-   "why": "на 18% дешевше за схожі (≈ $13 400)",
-   "link": "https://t.me/avto1_zp/18812",
-   "photo": "data/cars/11535.jpg",
-   "photos": [
-    "data/cars/11535.jpg"
    ]
   }
  ]
