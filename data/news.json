@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T22:37:23+00:00",
+ "updated": "2026-12-12T23:37:22+00:00",
  "news": [
+  {
+   "title": "Зеленський відповів на заяви Рубіо про недостатню вдячність України за допомогу",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/1464765-zelenskij-vidpoviv-na-zaavi-rubio-pro-nedostatnu-vdacnist-ukraini-za-dopomogu/",
+   "photo": "data/news/dfca31fbf236.jpg",
+   "date": "2026-12-12"
+  },
   {
    "title": "«Безмежно за тебе щаслива». Дорофєєва звернулася до Дантеса під час спільного благодійного стріму",
    "source": "NV",
@@ -20,13 +27,6 @@
    "source": "Укрінформ",
    "link": "https://www.ukrinform.ua/rubric-society/4194622-u-kievi-nagorodili-sluzbovih-sobakgeroiv.html",
    "photo": "data/news/f625fa19e4c8.jpg",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Зеленський прокоментував звинувачення в невдячності: Ми платимо найвищу ціну",
-   "source": "Українська правда",
-   "link": "https://www.pravda.com.ua/news/2026/12/12/8067462/",
-   "photo": "data/news/a67bc3aa0902.jpg",
    "date": "2026-12-12"
   }
  ]

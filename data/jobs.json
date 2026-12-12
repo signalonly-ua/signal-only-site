@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-12T21:10:27+00:00",
+ "updated": "2026-12-12T23:10:27+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Кухар",
+   "city": "Київ",
+   "district": "Шевченківський р-н",
+   "salary": "2 500 грн/зміна",
+   "employment": "",
+   "date": "2026-12-12T21:24:13+00:00",
+   "link": "https://t.me/robota_kiev_the1/646260"
+  },
   {
    "position": "Різноробочий",
    "city": "",
@@ -172,15 +181,6 @@
    "employment": "",
    "date": "2026-12-12T16:06:29+00:00",
    "link": "https://t.me/robota_rabota_kiev_kyiv/9021"
-  },
-  {
-   "position": "Комірник",
-   "city": "Київ",
-   "district": "Солом'янський р-н",
-   "salary": "від 40 000 грн",
-   "employment": "",
-   "date": "2026-12-12T16:03:40+00:00",
-   "link": "https://t.me/kiev_rabota_podrabotka/42542"
   }
  ]
 }

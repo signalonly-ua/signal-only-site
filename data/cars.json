@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:16:19+00:00",
+ "updated": "2026-12-12T23:16:19+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -384,6 +384,20 @@
    ]
   },
   {
+   "title": "Hyundai Sonata",
+   "year": 2013,
+   "price_usd": 5500,
+   "city": "Одеса",
+   "pct": 26,
+   "market_usd": 7450,
+   "why": "на 26% дешевше за схожі (≈ $7 450)",
+   "link": "https://t.me/auto_price_odesa/17354",
+   "photo": "data/cars/12352.jpg",
+   "photos": [
+    "data/cars/12352.jpg"
+   ]
+  },
+  {
    "title": "Ford Focus",
    "year": 2009,
    "price_usd": 3900,
@@ -423,20 +437,6 @@
    "photo": "data/cars/12282.jpg",
    "photos": [
     "data/cars/12282.jpg"
-   ]
-  },
-  {
-   "title": "Kia Sportage",
-   "year": 2011,
-   "price_usd": 9400,
-   "city": "Рівне",
-   "pct": 22,
-   "market_usd": 12050,
-   "why": "на 22% дешевше за схожі (≈ $12 050)",
-   "link": "https://t.me/avtobazar_group/226761",
-   "photo": "data/cars/11834.jpg",
-   "photos": [
-    "data/cars/11834.jpg"
    ]
   },
   {
