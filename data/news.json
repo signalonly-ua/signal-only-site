@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T16:37:23+00:00",
+ "updated": "2026-12-12T17:37:30+00:00",
  "news": [
+  {
+   "title": "У Києві нагородили службових собак-героїв",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4194622-u-kievi-nagorodili-sluzbovih-sobakgeroiv.html",
+   "photo": "data/news/f625fa19e4c8.jpg",
+   "date": "2026-12-12"
+  },
   {
    "title": "Зеленський прокоментував звинувачення в невдячності: Ми платимо найвищу ціну",
    "source": "Українська правда",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/ukrayina/u-kyyevi-cholovik-vriatuvav-sobaku-shcho-provalyvsia-pid-kryhu-ziavylosia-zvorushlyve-video-3242243.html",
    "photo": "data/news/66b384ca630c.jpg",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "5 правил бабусь і дідусів, які допомагають дітям рости щасливими",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/curiosities/yaki-babusi-ta-didusi-stayut-nayblizhchimi-dlya-onukiv-5-pravil-13589214.html",
-   "photo": "data/news/e90a5de4a801.jpg",
    "date": "2026-12-12"
   }
  ]
