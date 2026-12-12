@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:37:30+00:00",
+ "updated": "2026-12-12T18:37:22+00:00",
  "news": [
   {
    "title": "У Києві нагородили службових собак-героїв",
@@ -16,17 +16,17 @@
    "date": "2026-12-12"
   },
   {
-   "title": "«Ми ж не за вечерею сидимо». Зеленський відповів на звинувачення українців у невдячності",
-   "source": "NV",
-   "link": "https://nv.ua/ukr/ukraine/politics/zelenskiy-pro-nevdyachnist-ukrajini-chomu-ukrajinci-ne-musyat-shchomiti-dyakuvati-50667535.html",
-   "photo": "data/news/9fcb39528446.jpg",
-   "date": "2026-12-12"
-  },
-  {
    "title": "У Києві чоловік врятував собаку, який провалився під кригу: з’явилося зворушливе відео",
    "source": "ТСН",
    "link": "https://tsn.ua/ukrayina/u-kyyevi-cholovik-vriatuvav-sobaku-shcho-provalyvsia-pid-kryhu-ziavylosia-zvorushlyve-video-3242243.html",
    "photo": "data/news/66b384ca630c.jpg",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "5 правил бабусь і дідусів, які допомагають дітям рости щасливими",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/yaki-babusi-ta-didusi-stayut-nayblizhchimi-dlya-onukiv-5-pravil-13589214.html",
+   "photo": "data/news/e90a5de4a801.jpg",
    "date": "2026-12-12"
   }
  ]
