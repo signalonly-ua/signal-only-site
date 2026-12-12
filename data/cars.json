@@ -1,24 +1,7 @@
 {
- "updated": "2026-12-12T07:16:15+00:00",
+ "updated": "2026-12-12T11:16:17+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "Porsche Panamera",
-   "year": 2016,
-   "price_usd": 19900,
-   "city": "Київ",
-   "pct": 43,
-   "market_usd": 34900,
-   "why": "на 43% дешевше за схожі (≈ $34 900)",
-   "link": "https://t.me/imperiya_auto/95424",
-   "photo": "data/cars/11665.jpg",
-   "photos": [
-    "data/cars/11665.jpg",
-    "data/cars/11665_2.jpg",
-    "data/cars/11665_3.jpg",
-    "data/cars/11665_4.jpg"
-   ]
-  },
   {
    "title": "Toyota Highlander",
    "year": 2017,
@@ -47,6 +30,23 @@
    "link": "https://t.me/autoparkua4/85453",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "Peugeot 207",
+   "year": 2008,
+   "price_usd": 3200,
+   "city": "Київ",
+   "pct": 36,
+   "market_usd": 5000,
+   "why": "на 36% дешевше за схожі (≈ $5 000)",
+   "link": "https://t.me/avtobazar_group/227822",
+   "photo": "data/cars/12235.jpg",
+   "photos": [
+    "data/cars/12235.jpg",
+    "data/cars/12235_2.jpg",
+    "data/cars/12235_3.jpg",
+    "data/cars/12235_4.jpg"
+   ]
   },
   {
    "title": "Mitsubishi Lancer",
@@ -315,20 +315,6 @@
   },
   {
    "title": "Audi A7 Sportback",
-   "year": 2014,
-   "price_usd": 13600,
-   "city": "",
-   "pct": 35,
-   "market_usd": 20900,
-   "why": "на 35% дешевше за схожі (≈ $20 900)",
-   "link": "https://t.me/autobazarchernihivua/36048",
-   "photo": "data/cars/11661.jpg",
-   "photos": [
-    "data/cars/11661.jpg"
-   ]
-  },
-  {
-   "title": "Audi A7 Sportback",
    "year": 2017,
    "price_usd": 20750,
    "city": "Кривий Ріг",
@@ -384,34 +370,6 @@
    ]
   },
   {
-   "title": "BMW X7",
-   "year": 2023,
-   "price_usd": 65000,
-   "city": "Харків",
-   "pct": 28,
-   "market_usd": 90300,
-   "why": "на 28% дешевше за схожі (≈ $90 300)",
-   "link": "https://t.me/kievavto2/150600",
-   "photo": "data/cars/11666.jpg",
-   "photos": [
-    "data/cars/11666.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz GLS-Class",
-   "year": 2022,
-   "price_usd": 57900,
-   "city": "Одеса",
-   "pct": 28,
-   "market_usd": 80400,
-   "why": "на 28% дешевше за схожі (≈ $80 400)",
-   "link": "https://t.me/odesaplatinumauto/9018",
-   "photo": "data/cars/11667.jpg",
-   "photos": [
-    "data/cars/11667.jpg"
-   ]
-  },
-  {
    "title": "Audi Q8",
    "year": 2022,
    "price_usd": 42500,
@@ -424,18 +382,6 @@
    "photos": [
     "data/cars/11923.jpg"
    ]
-  },
-  {
-   "title": "Mercedes-Benz C-Class",
-   "year": 2016,
-   "price_usd": 12980,
-   "city": "Харків",
-   "pct": 26,
-   "market_usd": 17550,
-   "why": "на 26% дешевше за схожі (≈ $17 550)",
-   "link": "https://t.me/autoparkua4/85426",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "BMW 3 Series",
@@ -463,20 +409,6 @@
    "photo": "data/cars/12070.jpg",
    "photos": [
     "data/cars/12070.jpg"
-   ]
-  },
-  {
-   "title": "Renault Megane",
-   "year": 2006,
-   "price_usd": 3000,
-   "city": "Запоріжжя",
-   "pct": 23,
-   "market_usd": 3900,
-   "why": "на 23% дешевше за схожі (≈ $3 900)",
-   "link": "https://t.me/avto1_zp/18850",
-   "photo": "data/cars/11648.jpg",
-   "photos": [
-    "data/cars/11648.jpg"
    ]
   },
   {
@@ -584,6 +516,74 @@
    "link": "https://t.me/autoparkua4/85452",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "BMW 3 Series",
+   "year": 2015,
+   "price_usd": 11000,
+   "city": "",
+   "pct": 17,
+   "market_usd": 13250,
+   "why": "на 17% дешевше за схожі (≈ $13 250)",
+   "link": "https://t.me/kievavto2/150872",
+   "photo": "data/cars/12166.jpg",
+   "photos": [
+    "data/cars/12166.jpg"
+   ]
+  },
+  {
+   "title": "Nissan Note",
+   "year": 2011,
+   "price_usd": 5630,
+   "city": "Вінниця",
+   "pct": 16,
+   "market_usd": 6700,
+   "why": "на 16% дешевше за схожі (≈ $6 700)",
+   "link": "https://t.me/autoparkua4/85441",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Ford Focus",
+   "year": 2015,
+   "price_usd": 6500,
+   "city": "Запоріжжя",
+   "pct": 16,
+   "market_usd": 7750,
+   "why": "на 16% дешевше за схожі (≈ $7 750)",
+   "link": "https://t.me/avto1_zp/18934",
+   "photo": "data/cars/11956.jpg",
+   "photos": [
+    "data/cars/11956.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Touareg",
+   "year": 2011,
+   "price_usd": 13990,
+   "city": "Одеса",
+   "pct": 16,
+   "market_usd": 16650,
+   "why": "на 16% дешевше за схожі (≈ $16 650)",
+   "link": "https://t.me/tvoeauto50/8344",
+   "photo": "data/cars/12127.jpg",
+   "photos": [
+    "data/cars/12127.jpg"
+   ]
+  },
+  {
+   "title": "Renault Megane",
+   "year": 2007,
+   "price_usd": 3450,
+   "city": "Дніпро",
+   "pct": 16,
+   "market_usd": 4100,
+   "why": "на 16% дешевше за схожі (≈ $4 100)",
+   "link": "https://t.me/kupim_avto_dp/6871",
+   "photo": "data/cars/12222.jpg",
+   "photos": [
+    "data/cars/12222.jpg"
+   ]
   }
  ]
 }

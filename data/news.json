@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T10:37:24+00:00",
+ "updated": "2026-12-12T11:37:22+00:00",
  "news": [
+  {
+   "title": "5 правил бабусь і дідусів, які допомагають дітям рости щасливими",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/yaki-babusi-ta-didusi-stayut-nayblizhchimi-dlya-onukiv-5-pravil-13589214.html",
+   "photo": "data/news/e90a5de4a801.jpg",
+   "date": "2026-12-12"
+  },
   {
    "title": "Стало відомо скільки дітей народилося у листопаді та за рік на Рівненщині",
    "source": "Суспільне",
@@ -21,13 +28,6 @@
    "link": "https://www.rbc.ua/rus/news/k-oformiti-viplati-ditinu-kshcho-vona-narodilasya-1796653836.html",
    "photo": "data/news/a00e18dc56d0.jpg",
    "date": "2026-12-12"
-  },
-  {
-   "title": "Не врятувало навіть знайомство з Лесею Нікітюк: Валерія Полянська покинула \"Холостяк\"",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/holostyak/vryatuvalo-navit-znayomstvo-leseyu-nikityuk-1797024758.html",
-   "photo": "data/news/13dc39609c7d.jpg",
-   "date": "2026-12-11"
   }
  ]
 }
