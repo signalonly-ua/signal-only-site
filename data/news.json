@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T12:37:21+00:00",
+ "updated": "2026-12-12T13:37:22+00:00",
  "news": [
+  {
+   "title": "У Києві чоловік врятував собаку, який провалився під кригу: з’явилося зворушливе відео",
+   "source": "ТСН",
+   "link": "https://tsn.ua/ukrayina/u-kyyevi-cholovik-vriatuvav-sobaku-shcho-provalyvsia-pid-kryhu-ziavylosia-zvorushlyve-video-3242243.html",
+   "photo": "data/news/66b384ca630c.jpg",
+   "date": "2026-12-12"
+  },
   {
    "title": "5 правил бабусь і дідусів, які допомагають дітям рости щасливими",
    "source": "УНІАН",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/ternopil/1464112-vijskovogo-z-ternopilsini-nagorodili-vidznakou-minoboroni/",
    "photo": "data/news/c1f6e4c84619.jpg",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Як оформити виплати на дитину, якщо вона народилася за кордоном: пояснення ПФУ",
-   "source": "РБК-Україна",
-   "link": "https://www.rbc.ua/rus/news/k-oformiti-viplati-ditinu-kshcho-vona-narodilasya-1796653836.html",
-   "photo": "data/news/a00e18dc56d0.jpg",
    "date": "2026-12-12"
   }
  ]
