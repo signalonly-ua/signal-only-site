@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:16:17+00:00",
+ "updated": "2026-12-12T15:16:18+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -91,20 +91,6 @@
    ]
   },
   {
-   "title": "BMW 3 Series",
-   "year": 2017,
-   "price_usd": 13490,
-   "city": "Київ",
-   "pct": 23,
-   "market_usd": 17500,
-   "why": "на 23% дешевше за схожі (≈ $17 500)",
-   "link": "https://t.me/autocapitalkiev/8900",
-   "photo": "data/cars/11763.jpg",
-   "photos": [
-    "data/cars/11763.jpg"
-   ]
-  },
-  {
    "title": "Land Rover Range Rover",
    "year": 2018,
    "price_usd": 34990,
@@ -161,54 +147,54 @@
    ]
   },
   {
+   "title": "Audi A6",
+   "year": 2007,
+   "price_usd": 3600,
+   "city": "",
+   "pct": 53,
+   "market_usd": 7650,
+   "why": "на 53% дешевше за схожі (≈ $7 650)",
+   "link": "https://t.me/ua_autobazar/79804",
+   "photo": "data/cars/12274.jpg",
+   "photos": [
+    "data/cars/12274.jpg",
+    "data/cars/12274_2.jpg",
+    "data/cars/12274_3.jpg",
+    "data/cars/12274_4.jpg"
+   ]
+  },
+  {
    "title": "BMW 5 Series",
-   "year": 2012,
-   "price_usd": 6500,
-   "city": "",
-   "pct": 49,
-   "market_usd": 12750,
-   "why": "на 49% дешевше за схожі (≈ $12 750)",
-   "link": "https://t.me/ua_autobazar/79644",
-   "photo": "data/cars/11727.jpg",
+   "year": 2005,
+   "price_usd": 4000,
+   "city": "Івано-Франківськ",
+   "pct": 51,
+   "market_usd": 8150,
+   "why": "на 51% дешевше за схожі (≈ $8 150)",
+   "link": "https://t.me/prodazhavtoif/13199",
+   "photo": "data/cars/12297.jpg",
    "photos": [
-    "data/cars/11727.jpg",
-    "data/cars/11727_2.jpg",
-    "data/cars/11727_3.jpg",
-    "data/cars/11727_4.jpg"
+    "data/cars/12297.jpg",
+    "data/cars/12297_2.jpg",
+    "data/cars/12297_3.jpg",
+    "data/cars/12297_4.jpg"
    ]
   },
   {
-   "title": "BMW X5",
-   "year": 2003,
-   "price_usd": 4500,
+   "title": "Daewoo Sens",
+   "year": 2005,
+   "price_usd": 900,
    "city": "",
    "pct": 49,
-   "market_usd": 8800,
-   "why": "на 49% дешевше за схожі (≈ $8 800)",
-   "link": "https://t.me/robota_in_lutsk/27865",
-   "photo": "data/cars/11732.jpg",
+   "market_usd": 1750,
+   "why": "на 49% дешевше за схожі (≈ $1 750)",
+   "link": "https://t.me/autobazar_kharkiv/45517",
+   "photo": "data/cars/12290.jpg",
    "photos": [
-    "data/cars/11732.jpg",
-    "data/cars/11732_2.jpg",
-    "data/cars/11732_3.jpg",
-    "data/cars/11732_4.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Golf",
-   "year": 2003,
-   "price_usd": 1999,
-   "city": "Запоріжжя",
-   "pct": 49,
-   "market_usd": 3900,
-   "why": "на 49% дешевше за схожі (≈ $3 900)",
-   "link": "https://t.me/avtobazar_group/226616",
-   "photo": "data/cars/11754.jpg",
-   "photos": [
-    "data/cars/11754.jpg",
-    "data/cars/11754_2.jpg",
-    "data/cars/11754_3.jpg",
-    "data/cars/11754_4.jpg"
+    "data/cars/12290.jpg",
+    "data/cars/12290_2.jpg",
+    "data/cars/12290_3.jpg",
+    "data/cars/12290_4.jpg"
    ]
   },
   {
@@ -229,23 +215,6 @@
    ]
   },
   {
-   "title": "Ford Focus",
-   "year": 2003,
-   "price_usd": 2000,
-   "city": "",
-   "pct": 44,
-   "market_usd": 3550,
-   "why": "на 44% дешевше за схожі (≈ $3 550)",
-   "link": "https://t.me/autobazarkhersonua/32985",
-   "photo": "data/cars/11729.jpg",
-   "photos": [
-    "data/cars/11729.jpg",
-    "data/cars/11729_2.jpg",
-    "data/cars/11729_3.jpg",
-    "data/cars/11729_4.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Passat",
    "year": 2002,
    "price_usd": 2350,
@@ -260,6 +229,23 @@
     "data/cars/11823_2.jpg",
     "data/cars/11823_3.jpg",
     "data/cars/11823_4.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2011,
+   "price_usd": 5200,
+   "city": "",
+   "pct": 41,
+   "market_usd": 8800,
+   "why": "на 41% дешевше за схожі (≈ $8 800)",
+   "link": "https://t.me/autobazarcherkasyua/35528",
+   "photo": "data/cars/12292.jpg",
+   "photos": [
+    "data/cars/12292.jpg",
+    "data/cars/12292_2.jpg",
+    "data/cars/12292_3.jpg",
+    "data/cars/12292_4.jpg"
    ]
   },
   {
@@ -412,6 +398,34 @@
    ]
   },
   {
+   "title": "Ford Focus",
+   "year": 2009,
+   "price_usd": 3900,
+   "city": "Луцьк",
+   "pct": 24,
+   "market_usd": 5150,
+   "why": "на 24% дешевше за схожі (≈ $5 150)",
+   "link": "https://t.me/lutsk_autobazar/33311",
+   "photo": "data/cars/12288.jpg",
+   "photos": [
+    "data/cars/12288.jpg"
+   ]
+  },
+  {
+   "title": "BMW X5",
+   "year": 2020,
+   "price_usd": 36999,
+   "city": "",
+   "pct": 23,
+   "market_usd": 48050,
+   "why": "на 23% дешевше за схожі (≈ $48 050)",
+   "link": "https://t.me/autobazarrivneua/38025",
+   "photo": "data/cars/12282.jpg",
+   "photos": [
+    "data/cars/12282.jpg"
+   ]
+  },
+  {
    "title": "Kia Sportage",
    "year": 2011,
    "price_usd": 9400,
@@ -426,17 +440,31 @@
    ]
   },
   {
-   "title": "BMW 3 Series",
-   "year": 2003,
-   "price_usd": 3900,
-   "city": "",
-   "pct": 19,
-   "market_usd": 4800,
-   "why": "на 19% дешевше за схожі (≈ $4 800)",
-   "link": "https://t.me/autobazarlvivua/48673",
-   "photo": "data/cars/11713.jpg",
+   "title": "Ford Focus",
+   "year": 2008,
+   "price_usd": 4000,
+   "city": "Івано-Франківськ",
+   "pct": 22,
+   "market_usd": 5150,
+   "why": "на 22% дешевше за схожі (≈ $5 150)",
+   "link": "https://t.me/prodazhavtoif/13191",
+   "photo": "data/cars/12259.jpg",
    "photos": [
-    "data/cars/11713.jpg"
+    "data/cars/12259.jpg"
+   ]
+  },
+  {
+   "title": "Audi A6",
+   "year": 2021,
+   "price_usd": 28000,
+   "city": "",
+   "pct": 21,
+   "market_usd": 35450,
+   "why": "на 21% дешевше за схожі (≈ $35 450)",
+   "link": "https://t.me/autobazarternopil/43634",
+   "photo": "data/cars/12280.jpg",
+   "photos": [
+    "data/cars/12280.jpg"
    ]
   },
   {
@@ -448,18 +476,6 @@
    "market_usd": 14800,
    "why": "на 19% дешевше за схожі (≈ $14 800)",
    "link": "https://t.me/autoparkua4/85450",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Ford Edge",
-   "year": 2022,
-   "price_usd": 16000,
-   "city": "",
-   "pct": 18,
-   "market_usd": 19500,
-   "why": "на 18% дешевше за схожі (≈ $19 500)",
-   "link": "https://t.me/autocars_uman/37697",
    "photo": "",
    "photos": []
   },
@@ -569,20 +585,6 @@
    "photo": "data/cars/12127.jpg",
    "photos": [
     "data/cars/12127.jpg"
-   ]
-  },
-  {
-   "title": "Renault Megane",
-   "year": 2007,
-   "price_usd": 3450,
-   "city": "Дніпро",
-   "pct": 16,
-   "market_usd": 4100,
-   "why": "на 16% дешевше за схожі (≈ $4 100)",
-   "link": "https://t.me/kupim_avto_dp/6871",
-   "photo": "data/cars/12222.jpg",
-   "photos": [
-    "data/cars/12222.jpg"
    ]
   }
  ]

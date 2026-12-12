@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T14:37:22+00:00",
+ "updated": "2026-12-12T15:37:23+00:00",
  "news": [
+  {
+   "title": "Зеленський прокоментував звинувачення в невдячності: Ми платимо найвищу ціну",
+   "source": "Українська правда",
+   "link": "https://www.pravda.com.ua/news/2026/12/12/8067462/",
+   "photo": "data/news/a67bc3aa0902.jpg",
+   "date": "2026-12-12"
+  },
   {
    "title": "«Ми ж не за вечерею сидимо». Зеленський відповів на звинувачення українців у невдячності",
    "source": "NV",
@@ -20,13 +27,6 @@
    "source": "УНІАН",
    "link": "https://www.unian.ua/curiosities/yaki-babusi-ta-didusi-stayut-nayblizhchimi-dlya-onukiv-5-pravil-13589214.html",
    "photo": "data/news/e90a5de4a801.jpg",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Стало відомо скільки дітей народилося у листопаді та за рік на Рівненщині",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/rivne/1464567-stalo-vidomo-skilki-ditej-narodilosa-u-listopadi-ta-za-rik-na-rivnensini/",
-   "photo": "data/news/07453eb3ff7e.jpg",
    "date": "2026-12-12"
   }
  ]
