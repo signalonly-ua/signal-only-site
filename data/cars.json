@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:16:18+00:00",
+ "updated": "2026-12-12T19:16:19+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -60,6 +60,20 @@
    "photo": "data/cars/11955.jpg",
    "photos": [
     "data/cars/11955.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Touareg",
+   "year": 2012,
+   "price_usd": 11990,
+   "city": "Київ",
+   "pct": 29,
+   "market_usd": 16900,
+   "why": "на 29% дешевше за схожі (≈ $16 900)",
+   "link": "https://t.me/autofocus_ua_tg/74112",
+   "photo": "data/cars/12332.jpg",
+   "photos": [
+    "data/cars/12332.jpg"
    ]
   },
   {
@@ -216,23 +230,6 @@
   },
   {
    "title": "Volkswagen Passat",
-   "year": 2002,
-   "price_usd": 2350,
-   "city": "Івано-Франківськ",
-   "pct": 43,
-   "market_usd": 4100,
-   "why": "на 43% дешевше за схожі (≈ $4 100)",
-   "link": "https://t.me/prodazhavtoif/13094",
-   "photo": "data/cars/11823.jpg",
-   "photos": [
-    "data/cars/11823.jpg",
-    "data/cars/11823_2.jpg",
-    "data/cars/11823_3.jpg",
-    "data/cars/11823_4.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
    "year": 2011,
    "price_usd": 5200,
    "city": "",
@@ -310,21 +307,10 @@
    "link": "https://t.me/vechirnii20/22908",
    "photo": "data/cars/12069.jpg",
    "photos": [
-    "data/cars/12069.jpg"
-   ]
-  },
-  {
-   "title": "BMW 3 Series",
-   "year": 2006,
-   "price_usd": 5000,
-   "city": "Одеса",
-   "pct": 29,
-   "market_usd": 7050,
-   "why": "на 29% дешевше за схожі (≈ $7 050)",
-   "link": "https://t.me/auto_price_odesa/17250",
-   "photo": "data/cars/11803.jpg",
-   "photos": [
-    "data/cars/11803.jpg"
+    "data/cars/12069.jpg",
+    "data/cars/12069_2.jpg",
+    "data/cars/12069_3.jpg",
+    "data/cars/12069_4.jpg"
    ]
   },
   {
@@ -409,6 +395,20 @@
    "photo": "data/cars/12288.jpg",
    "photos": [
     "data/cars/12288.jpg"
+   ]
+  },
+  {
+   "title": "Opel Insignia",
+   "year": 2012,
+   "price_usd": 5500,
+   "city": "Львів",
+   "pct": 24,
+   "market_usd": 7250,
+   "why": "на 24% дешевше за схожі (≈ $7 250)",
+   "link": "https://t.me/GoldCarsLviv/39052",
+   "photo": "data/cars/12316.jpg",
+   "photos": [
+    "data/cars/12316.jpg"
    ]
   },
   {
@@ -508,6 +508,20 @@
    ]
   },
   {
+   "title": "Audi A6",
+   "year": 2021,
+   "price_usd": 29000,
+   "city": "Львів",
+   "pct": 18,
+   "market_usd": 35350,
+   "why": "на 18% дешевше за схожі (≈ $35 350)",
+   "link": "https://t.me/topavtozp/36462",
+   "photo": "data/cars/12334.jpg",
+   "photos": [
+    "data/cars/12334.jpg"
+   ]
+  },
+  {
    "title": "BMW X3",
    "year": 2019,
    "price_usd": 20990,
@@ -571,20 +585,6 @@
    "photo": "data/cars/11956.jpg",
    "photos": [
     "data/cars/11956.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Touareg",
-   "year": 2011,
-   "price_usd": 13990,
-   "city": "Одеса",
-   "pct": 16,
-   "market_usd": 16650,
-   "why": "на 16% дешевше за схожі (≈ $16 650)",
-   "link": "https://t.me/tvoeauto50/8344",
-   "photo": "data/cars/12127.jpg",
-   "photos": [
-    "data/cars/12127.jpg"
    ]
   }
  ]
