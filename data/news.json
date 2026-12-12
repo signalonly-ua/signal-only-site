@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T20:37:24+00:00",
+ "updated": "2026-12-12T21:37:22+00:00",
  "news": [
+  {
+   "title": "«Безмежно за тебе щаслива». Дорофєєва звернулася до Дантеса під час спільного благодійного стріму",
+   "source": "NV",
+   "link": "https://life.nv.ua/ukr/znamenitosti/dantes-i-dorofyeyeva-vpershe-obgovorili-svoye-rozluchennya-dorofyeyeva-zvorushila-zvernennyam-do-dantesa-50667581.html",
+   "photo": "data/news/f3c8d5e96c00.jpg",
+   "date": "2026-12-12"
+  },
   {
    "title": "\"Манчестер Сіті\" врятував нічию з \"Челсі\": результат центрального матчу в АПЛ",
    "source": "РБК-Україна",
@@ -20,13 +27,6 @@
    "source": "Українська правда",
    "link": "https://www.pravda.com.ua/news/2026/12/12/8067462/",
    "photo": "data/news/a67bc3aa0902.jpg",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "У Києві чоловік врятував собаку, який провалився під кригу: з’явилося зворушливе відео",
-   "source": "ТСН",
-   "link": "https://tsn.ua/ukrayina/u-kyyevi-cholovik-vriatuvav-sobaku-shcho-provalyvsia-pid-kryhu-ziavylosia-zvorushlyve-video-3242243.html",
-   "photo": "data/news/66b384ca630c.jpg",
    "date": "2026-12-12"
   }
  ]
