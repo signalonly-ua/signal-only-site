@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-12T08:37:21+00:00",
+ "updated": "2026-12-12T09:37:26+00:00",
  "news": [
+  {
+   "title": "Військового з Тернопільщини нагородили відзнакою Міноборони",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/ternopil/1464112-vijskovogo-z-ternopilsini-nagorodili-vidznakou-minoboroni/",
+   "photo": "data/news/c1f6e4c84619.jpg",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Спортсменки з Миколаївщини здобули два комплекти нагород на чемпіонаті України з синхронного плавання",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/mykolaiv/1464553-sportsmenki-z-mikolaivsini-zdobuli-dva-komplekti-nagorod-na-cempionati-ukraini-z-sinhronnogo-plavanna/",
+   "photo": "data/news/d0018308ddd1.jpg",
+   "date": "2026-12-12"
+  },
   {
    "title": "Як оформити виплати на дитину, якщо вона народилася за кордоном: пояснення ПФУ",
    "source": "РБК-Україна",
@@ -13,20 +27,6 @@
    "source": "РБК-Україна",
    "link": "https://styler.rbc.ua/rus/holostyak/vryatuvalo-navit-znayomstvo-leseyu-nikityuk-1797024758.html",
    "photo": "data/news/13dc39609c7d.jpg",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Три знаки зодіаку, яким варто ризикнути 12 грудня: як доля винагородить сміливих",
-   "source": "ТСН",
-   "link": "https://tsn.ua/astrologiya/try-znaky-zodiaku-iakym-varto-ryzyknuty-12-hrudnia-iak-dolia-vynahorodyt-smilyvykh-3241599.html",
-   "photo": "data/news/3b3353fc2bd1.jpg",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Українські парабіатлоністи здобули чотири нагороди в другий день Кубка світу: усі результати",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sport/1464411-ukrainski-parabiatlonisti-zdobuli-cotiri-nagorodi-v-drugij-den-kubka-svitu-usi-rezultati/",
-   "photo": "data/news/c70cc3ae27fc.jpg",
    "date": "2026-12-11"
   }
  ]
