@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:16:20+00:00",
+ "updated": "2026-12-13T15:16:21+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -46,20 +46,6 @@
     "data/cars/12235_2.jpg",
     "data/cars/12235_3.jpg",
     "data/cars/12235_4.jpg"
-   ]
-  },
-  {
-   "title": "Mitsubishi Lancer",
-   "year": 2008,
-   "price_usd": 3800,
-   "city": "Київ",
-   "pct": 30,
-   "market_usd": 5450,
-   "why": "на 30% дешевше за схожі (≈ $5 450)",
-   "link": "https://t.me/avtobazar_group/227125",
-   "photo": "data/cars/11955.jpg",
-   "photos": [
-    "data/cars/11955.jpg"
    ]
   },
   {
@@ -161,6 +147,20 @@
    ]
   },
   {
+   "title": "Volkswagen Passat",
+   "year": 2020,
+   "price_usd": 13200,
+   "city": "Київ",
+   "pct": 16,
+   "market_usd": 15700,
+   "why": "на 16% дешевше за схожі (≈ $15 700)",
+   "link": "https://t.me/KievavtoSale/18729",
+   "photo": "data/cars/12432.jpg",
+   "photos": [
+    "data/cars/12432.jpg"
+   ]
+  },
+  {
    "title": "Audi A6",
    "year": 2007,
    "price_usd": 3600,
@@ -192,6 +192,20 @@
     "data/cars/12297_2.jpg",
     "data/cars/12297_3.jpg",
     "data/cars/12297_4.jpg"
+   ]
+  },
+  {
+   "title": "Nissan Note",
+   "year": 2010,
+   "price_usd": 3100,
+   "city": "",
+   "pct": 50,
+   "market_usd": 6200,
+   "why": "на 50% дешевше за схожі (≈ $6 200)",
+   "link": "https://t.me/autobazar_zp/44689",
+   "photo": "data/cars/12464.jpg",
+   "photos": [
+    "data/cars/12464.jpg"
    ]
   },
   {
@@ -280,6 +294,23 @@
    ]
   },
   {
+   "title": "BMW 3 Series",
+   "year": 2003,
+   "price_usd": 3100,
+   "city": "",
+   "pct": 35,
+   "market_usd": 4750,
+   "why": "на 35% дешевше за схожі (≈ $4 750)",
+   "link": "https://t.me/autobazarchernihivua/36135",
+   "photo": "data/cars/12424.jpg",
+   "photos": [
+    "data/cars/12424.jpg",
+    "data/cars/12424_2.jpg",
+    "data/cars/12424_3.jpg",
+    "data/cars/12424_4.jpg"
+   ]
+  },
+  {
    "title": "Audi A7 Sportback",
    "year": 2017,
    "price_usd": 20750,
@@ -290,10 +321,7 @@
    "link": "https://t.me/vechirnii20/22908",
    "photo": "data/cars/12069.jpg",
    "photos": [
-    "data/cars/12069.jpg",
-    "data/cars/12069_2.jpg",
-    "data/cars/12069_3.jpg",
-    "data/cars/12069_4.jpg"
+    "data/cars/12069.jpg"
    ]
   },
   {
@@ -307,10 +335,7 @@
    "link": "https://t.me/lutsk_autobazar/33318",
    "photo": "data/cars/12396.jpg",
    "photos": [
-    "data/cars/12396.jpg",
-    "data/cars/12396_2.jpg",
-    "data/cars/12396_3.jpg",
-    "data/cars/12396_4.jpg"
+    "data/cars/12396.jpg"
    ]
   },
   {
@@ -342,31 +367,17 @@
    ]
   },
   {
-   "title": "Audi Q8",
-   "year": 2022,
-   "price_usd": 42500,
-   "city": "Вінниця",
+   "title": "Volkswagen Passat",
+   "year": 2009,
+   "price_usd": 4600,
+   "city": "",
    "pct": 28,
-   "market_usd": 59050,
-   "why": "на 28% дешевше за схожі (≈ $59 050)",
-   "link": "https://t.me/autoodesa/65206",
-   "photo": "data/cars/11923.jpg",
+   "market_usd": 6400,
+   "why": "на 28% дешевше за схожі (≈ $6 400)",
+   "link": "https://t.me/robota_in_lutsk/27936",
+   "photo": "data/cars/12428.jpg",
    "photos": [
-    "data/cars/11923.jpg"
-   ]
-  },
-  {
-   "title": "BMW 3 Series",
-   "year": 2000,
-   "price_usd": 3100,
-   "city": "Луцьк",
-   "pct": 26,
-   "market_usd": 4200,
-   "why": "на 26% дешевше за схожі (≈ $4 200)",
-   "link": "https://t.me/lutsk_autobazar/33261",
-   "photo": "data/cars/11914.jpg",
-   "photos": [
-    "data/cars/11914.jpg"
+    "data/cars/12428.jpg"
    ]
   },
   {
@@ -532,6 +543,20 @@
    ]
   },
   {
+   "title": "Audi Q8",
+   "year": 2019,
+   "price_usd": 37750,
+   "city": "Кривий Ріг",
+   "pct": 19,
+   "market_usd": 46600,
+   "why": "на 19% дешевше за схожі (≈ $46 600)",
+   "link": "https://t.me/vechirnii20/22948",
+   "photo": "data/cars/12439.jpg",
+   "photos": [
+    "data/cars/12439.jpg"
+   ]
+  },
+  {
    "title": "Jeep Grand Cherokee",
    "year": 2023,
    "price_usd": 30000,
@@ -558,32 +583,6 @@
    "photos": [
     "data/cars/12334.jpg"
    ]
-  },
-  {
-   "title": "BMW X3",
-   "year": 2019,
-   "price_usd": 20990,
-   "city": "",
-   "pct": 17,
-   "market_usd": 25300,
-   "why": "на 17% дешевше за схожі (≈ $25 300)",
-   "link": "https://t.me/autobazarkhmelnytskyiua/37401",
-   "photo": "data/cars/12021.jpg",
-   "photos": [
-    "data/cars/12021.jpg"
-   ]
-  },
-  {
-   "title": "Nissan Qashqai",
-   "year": 2016,
-   "price_usd": 11990,
-   "city": "Харків",
-   "pct": 17,
-   "market_usd": 14450,
-   "why": "на 17% дешевше за схожі (≈ $14 450)",
-   "link": "https://t.me/autoparkua4/85452",
-   "photo": "",
-   "photos": []
   }
  ]
 }
