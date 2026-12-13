@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-13T06:37:22+00:00",
+ "updated": "2026-12-13T07:37:23+00:00",
  "news": [
+  {
+   "title": "Протягом тижня у Полтаві народилося 54 немовлят",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/poltava/1464390-protagom-tizna-u-poltavi-narodilosa-54-nemovlat/",
+   "photo": "data/news/c832471caa2a.jpg",
+   "date": "2026-12-13"
+  },
   {
    "title": "Зеленський відповів на заяви Рубіо про недостатню вдячність України за допомогу",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "Укрінформ: суспільство",
    "link": "https://www.ukrinform.ua/rubric-society/4194622-u-kievi-nagorodili-sluzbovih-sobakgeroiv.html",
    "photo": "data/news/f625fa19e4c8.jpg",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "У Києві чоловік врятував собаку, який провалився під кригу: з’явилося зворушливе відео",
-   "source": "ТСН",
-   "link": "https://tsn.ua/ukrayina/u-kyyevi-cholovik-vriatuvav-sobaku-shcho-provalyvsia-pid-kryhu-ziavylosia-zvorushlyve-video-3242243.html",
-   "photo": "data/news/66b384ca630c.jpg",
    "date": "2026-12-12"
   }
  ]
