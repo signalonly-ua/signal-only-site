@@ -1,24 +1,7 @@
 {
- "updated": "2026-12-13T15:16:21+00:00",
+ "updated": "2026-12-13T19:16:21+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "Toyota Highlander",
-   "year": 2017,
-   "price_usd": 18382,
-   "city": "Київ",
-   "pct": 41,
-   "market_usd": 31150,
-   "why": "на 41% дешевше за схожі (≈ $31 150)",
-   "link": "https://t.me/vidiautomarket/3091",
-   "photo": "data/cars/11961.jpg",
-   "photos": [
-    "data/cars/11961.jpg",
-    "data/cars/11961_2.jpg",
-    "data/cars/11961_3.jpg",
-    "data/cars/11961_4.jpg"
-   ]
-  },
   {
    "title": "Volkswagen Polo",
    "year": 2009,
@@ -130,20 +113,6 @@
    "photo": "data/cars/12076.jpg",
    "photos": [
     "data/cars/12076.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Golf",
-   "year": 2017,
-   "price_usd": 10999,
-   "city": "Біла Церква",
-   "pct": 18,
-   "market_usd": 13400,
-   "why": "на 18% дешевше за схожі (≈ $13 400)",
-   "link": "https://t.me/avtobazar_group/227180",
-   "photo": "data/cars/11976.jpg",
-   "photos": [
-    "data/cars/11976.jpg"
    ]
   },
   {
@@ -278,23 +247,6 @@
   },
   {
    "title": "BMW 3 Series",
-   "year": 2000,
-   "price_usd": 2600,
-   "city": "",
-   "pct": 38,
-   "market_usd": 4200,
-   "why": "на 38% дешевше за схожі (≈ $4 200)",
-   "link": "https://t.me/autobazarlvivua/48692",
-   "photo": "data/cars/12007.jpg",
-   "photos": [
-    "data/cars/12007.jpg",
-    "data/cars/12007_2.jpg",
-    "data/cars/12007_3.jpg",
-    "data/cars/12007_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW 3 Series",
    "year": 2003,
    "price_usd": 3100,
    "city": "",
@@ -335,7 +287,10 @@
    "link": "https://t.me/lutsk_autobazar/33318",
    "photo": "data/cars/12396.jpg",
    "photos": [
-    "data/cars/12396.jpg"
+    "data/cars/12396.jpg",
+    "data/cars/12396_2.jpg",
+    "data/cars/12396_3.jpg",
+    "data/cars/12396_4.jpg"
    ]
   },
   {
@@ -505,6 +460,20 @@
    ]
   },
   {
+   "title": "Mazda CX-5",
+   "year": 2021,
+   "price_usd": 18100,
+   "city": "",
+   "pct": 20,
+   "market_usd": 22600,
+   "why": "на 20% дешевше за схожі (≈ $22 600)",
+   "link": "https://t.me/avtobazar_group/228600",
+   "photo": "data/cars/12508.jpg",
+   "photos": [
+    "data/cars/12508.jpg"
+   ]
+  },
+  {
    "title": "Nissan Qashqai",
    "year": 2017,
    "price_usd": 11980,
@@ -557,17 +526,17 @@
    ]
   },
   {
-   "title": "Jeep Grand Cherokee",
-   "year": 2023,
-   "price_usd": 30000,
+   "title": "Toyota RAV4",
+   "year": 2019,
+   "price_usd": 21500,
    "city": "Львів",
-   "pct": 18,
-   "market_usd": 36600,
-   "why": "на 18% дешевше за схожі (≈ $36 600)",
-   "link": "https://t.me/kievavto2/150782",
-   "photo": "data/cars/12001.jpg",
+   "pct": 19,
+   "market_usd": 26550,
+   "why": "на 19% дешевше за схожі (≈ $26 550)",
+   "link": "https://t.me/GoldCarsLviv/39091",
+   "photo": "data/cars/12504.jpg",
    "photos": [
-    "data/cars/12001.jpg"
+    "data/cars/12504.jpg"
    ]
   },
   {
@@ -583,6 +552,30 @@
    "photos": [
     "data/cars/12334.jpg"
    ]
+  },
+  {
+   "title": "BMW X3",
+   "year": 2019,
+   "price_usd": 20990,
+   "city": "",
+   "pct": 17,
+   "market_usd": 25300,
+   "why": "на 17% дешевше за схожі (≈ $25 300)",
+   "link": "https://t.me/autobazarkhmelnytskyiua/37401",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Nissan Qashqai",
+   "year": 2016,
+   "price_usd": 11990,
+   "city": "Харків",
+   "pct": 17,
+   "market_usd": 14450,
+   "why": "на 17% дешевше за схожі (≈ $14 450)",
+   "link": "https://t.me/autoparkua4/85452",
+   "photo": "",
+   "photos": []
   }
  ]
 }
