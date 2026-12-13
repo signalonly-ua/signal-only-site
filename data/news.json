@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-13T20:37:22+00:00",
+ "updated": "2026-12-13T21:37:22+00:00",
  "news": [
+  {
+   "title": "Юнацька збірна Італії вперше в історії виграла чемпіонат світу з футболу (U17)",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-sports/4194879-unacka-zbirna-italii-vperse-v-istorii-vigrala-cempionat-svitu-z-futbolu-u17.html",
+   "photo": "data/news/8c22b7a67c89.jpg",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Володимир Зеленський нагородив 34 футбольних діячів державними відзнаками",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/sport/1465003-volodimir-zelenskij-nagorodiv-34-futbolnih-diaciv-derzavnimi-vidznakami/",
+   "photo": "data/news/70edce39d84a.jpg",
+   "date": "2026-12-13"
+  },
   {
    "title": "Італія U17 вперше в історії стала чемпіоном світу з футболу",
    "source": "Суспільне",
@@ -14,20 +28,6 @@
    "link": "https://tsn.ua/glamur/na-holosi-krayiny-14-finalistka-postupylasia-mistsem-inshiy-monatik-zaproponuvav-yiy-vynahorodu-3242815.html",
    "photo": "data/news/35d71ac61694.jpg",
    "date": "2026-12-13"
-  },
-  {
-   "title": "Бійців стрілецького батальйону поліції Тернопільщини нагородили «Золотим хрестом»",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/ternopil/1464876-bijciv-strileckogo-bataljonu-policii-ternopilsini-nagorodili-zolotim-hrestom/",
-   "photo": "data/news/cc388ddd4e39.jpg",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "\"Манчестер Сіті\" врятував нічию з \"Челсі\": результат центрального матчу в АПЛ",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/football/manchester-siti-vryatuvav-nichiyu-chelsi-1797105872.html",
-   "photo": "data/news/9ca97b43fd09.jpg",
-   "date": "2026-12-12"
   }
  ]
 }
