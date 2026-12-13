@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-13T19:37:24+00:00",
+ "updated": "2026-12-13T20:37:22+00:00",
  "news": [
+  {
+   "title": "Італія U17 вперше в історії стала чемпіоном світу з футболу",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/sport/1464998-italia-u17-vperse-v-istorii-stala-cempionom-svitu-z-futbolu/",
+   "photo": "data/news/c22a0542503c.jpg",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "На \"Голосі країни-14\" фіналістка поступилася місцем іншій: MONATIK запропонував їй винагороду",
+   "source": "ТСН",
+   "link": "https://tsn.ua/glamur/na-holosi-krayiny-14-finalistka-postupylasia-mistsem-inshiy-monatik-zaproponuvav-yiy-vynahorodu-3242815.html",
+   "photo": "data/news/35d71ac61694.jpg",
+   "date": "2026-12-13"
+  },
   {
    "title": "Бійців стрілецького батальйону поліції Тернопільщини нагородили «Золотим хрестом»",
    "source": "Суспільне",
@@ -13,13 +27,6 @@
    "source": "РБК-Україна",
    "link": "https://sport.rbc.ua/rus/football/manchester-siti-vryatuvav-nichiyu-chelsi-1797105872.html",
    "photo": "data/news/9ca97b43fd09.jpg",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "У Києві нагородили службових собак-героїв",
-   "source": "Укрінформ: суспільство",
-   "link": "https://www.ukrinform.ua/rubric-society/4194622-u-kievi-nagorodili-sluzbovih-sobakgeroiv.html",
-   "photo": "data/news/f625fa19e4c8.jpg",
    "date": "2026-12-12"
   }
  ]
