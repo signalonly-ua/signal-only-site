@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-14T07:37:22+00:00",
+ "updated": "2026-12-14T08:37:21+00:00",
  "news": [
+  {
+   "title": "Дебют мрії в Європі: баскетболіст збірної України забрав одразу дві головні нагороди за один матч",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/basketball/debyut-mriyi-evropi-basketbolist-zbirnoyi-1797234012.html",
+   "photo": "data/news/819d0c5efb8c.jpg",
+   "date": "2026-12-14"
+  },
   {
    "title": "Юнацька збірна Італії вперше в історії виграла чемпіонат світу з футболу U17",
    "source": "Укрінформ: спорт",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/sport/1464998-italia-u17-vperse-v-istorii-stala-cempionom-svitu-z-futbolu/",
    "photo": "data/news/c22a0542503c.jpg",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "На \"Голосі країни-14\" фіналістка поступилася місцем іншій: MONATIK запропонував їй винагороду",
-   "source": "ТСН",
-   "link": "https://tsn.ua/glamur/na-holosi-krayiny-14-finalistka-postupylasia-mistsem-inshiy-monatik-zaproponuvav-yiy-vynahorodu-3242815.html",
-   "photo": "data/news/35d71ac61694.jpg",
    "date": "2026-12-13"
   }
  ]
