@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-14T11:15:21+00:00",
+ "updated": "2026-12-14T15:15:23+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "Volkswagen Polo",
-   "year": 2009,
-   "price_usd": 3990,
-   "city": "Київ",
-   "pct": 40,
-   "market_usd": 6650,
-   "why": "на 40% дешевше за схожі (≈ $6 650)",
-   "link": "https://t.me/autoparkua4/85453",
-   "photo": "",
-   "photos": []
-  },
   {
    "title": "Peugeot 207",
    "year": 2008,
@@ -32,6 +20,23 @@
    ]
   },
   {
+   "title": "Mercedes-Benz E-Class",
+   "year": 2020,
+   "price_usd": 28000,
+   "city": "Київ",
+   "pct": 33,
+   "market_usd": 41800,
+   "why": "на 33% дешевше за схожі (≈ $41 800)",
+   "link": "https://t.me/imperiya_auto/95697",
+   "photo": "data/cars/12592.jpg",
+   "photos": [
+    "data/cars/12592.jpg",
+    "data/cars/12592_2.jpg",
+    "data/cars/12592_3.jpg",
+    "data/cars/12592_4.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Touareg",
    "year": 2012,
    "price_usd": 11990,
@@ -42,24 +47,21 @@
    "link": "https://t.me/autofocus_ua_tg/74112",
    "photo": "data/cars/12332.jpg",
    "photos": [
-    "data/cars/12332.jpg",
-    "data/cars/12332_2.jpg",
-    "data/cars/12332_3.jpg",
-    "data/cars/12332_4.jpg"
+    "data/cars/12332.jpg"
    ]
   },
   {
-   "title": "Mercedes-Benz E-Class",
-   "year": 2017,
-   "price_usd": 19900,
+   "title": "Honda CR-V",
+   "year": 2014,
+   "price_usd": 11000,
    "city": "Київ",
-   "pct": 27,
-   "market_usd": 27250,
-   "why": "на 27% дешевше за схожі (≈ $27 250)",
-   "link": "https://t.me/imperiya_auto/95552",
-   "photo": "data/cars/12121.jpg",
+   "pct": 26,
+   "market_usd": 14850,
+   "why": "на 26% дешевше за схожі (≈ $14 850)",
+   "link": "https://t.me/KievavtoSale/18748",
+   "photo": "data/cars/12589.jpg",
    "photos": [
-    "data/cars/12121.jpg"
+    "data/cars/12589.jpg"
    ]
   },
   {
@@ -88,20 +90,6 @@
    "photo": "data/cars/12155.jpg",
    "photos": [
     "data/cars/12155.jpg"
-   ]
-  },
-  {
-   "title": "Opel Astra",
-   "year": 2012,
-   "price_usd": 4950,
-   "city": "Київ",
-   "pct": 23,
-   "market_usd": 6450,
-   "why": "на 23% дешевше за схожі (≈ $6 450)",
-   "link": "https://t.me/kievautotrade/11757",
-   "photo": "data/cars/12094.jpg",
-   "photos": [
-    "data/cars/12094.jpg"
    ]
   },
   {
@@ -184,6 +172,51 @@
    ]
   },
   {
+   "title": "BMW X5",
+   "year": 2020,
+   "price_usd": 24600,
+   "city": "",
+   "pct": 49,
+   "market_usd": 48250,
+   "why": "на 49% дешевше за схожі (≈ $48 250)",
+   "link": "https://t.me/lubeavtopoltava/29400",
+   "photo": "data/cars/12588.jpg",
+   "photos": [
+    "data/cars/12588.jpg",
+    "data/cars/12588_2.jpg",
+    "data/cars/12588_3.jpg",
+    "data/cars/12588_4.jpg"
+   ]
+  },
+  {
+   "title": "Hyundai Sonata",
+   "year": 2016,
+   "price_usd": 5500,
+   "city": "",
+   "pct": 48,
+   "market_usd": 10600,
+   "why": "на 48% дешевше за схожі (≈ $10 600)",
+   "link": "https://t.me/avtobazar_group/228962",
+   "photo": "data/cars/12613.jpg",
+   "photos": [
+    "data/cars/12613.jpg"
+   ]
+  },
+  {
+   "title": "Mitsubishi Lancer",
+   "year": 2006,
+   "price_usd": 2500,
+   "city": "Запоріжжя",
+   "pct": 46,
+   "market_usd": 4650,
+   "why": "на 46% дешевше за схожі (≈ $4 650)",
+   "link": "https://t.me/avto1_zp/19157",
+   "photo": "data/cars/12664.jpg",
+   "photos": [
+    "data/cars/12664.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Passat",
    "year": 2011,
    "price_usd": 5200,
@@ -235,20 +268,6 @@
    ]
   },
   {
-   "title": "Toyota Camry",
-   "year": 2013,
-   "price_usd": 8500,
-   "city": "Полтава",
-   "pct": 29,
-   "market_usd": 11950,
-   "why": "на 29% дешевше за схожі (≈ $11 950)",
-   "link": "https://t.me/borodaautoo/16230",
-   "photo": "data/cars/12099.jpg",
-   "photos": [
-    "data/cars/12099.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Passat",
    "year": 2009,
    "price_usd": 4600,
@@ -259,10 +278,7 @@
    "link": "https://t.me/robota_in_lutsk/27936",
    "photo": "data/cars/12428.jpg",
    "photos": [
-    "data/cars/12428.jpg",
-    "data/cars/12428_2.jpg",
-    "data/cars/12428_3.jpg",
-    "data/cars/12428_4.jpg"
+    "data/cars/12428.jpg"
    ]
   },
   {
@@ -334,6 +350,34 @@
    ]
   },
   {
+   "title": "Tesla Model 3",
+   "year": 2019,
+   "price_usd": 12500,
+   "city": "Запоріжжя",
+   "pct": 24,
+   "market_usd": 16450,
+   "why": "на 24% дешевше за схожі (≈ $16 450)",
+   "link": "https://t.me/avto1_zp/19149",
+   "photo": "data/cars/12611.jpg",
+   "photos": [
+    "data/cars/12611.jpg"
+   ]
+  },
+  {
+   "title": "BMW X3",
+   "year": 2014,
+   "price_usd": 11000,
+   "city": "Харків",
+   "pct": 24,
+   "market_usd": 14450,
+   "why": "на 24% дешевше за схожі (≈ $14 450)",
+   "link": "https://t.me/KievavtoSale/18755",
+   "photo": "data/cars/12617.jpg",
+   "photos": [
+    "data/cars/12617.jpg"
+   ]
+  },
+  {
    "title": "BMW X5",
    "year": 2020,
    "price_usd": 36999,
@@ -373,6 +417,20 @@
    "photo": "data/cars/12537.jpg",
    "photos": [
     "data/cars/12537.jpg"
+   ]
+  },
+  {
+   "title": "Mitsubishi Outlander",
+   "year": 2017,
+   "price_usd": 12500,
+   "city": "Львів",
+   "pct": 22,
+   "market_usd": 16050,
+   "why": "на 22% дешевше за схожі (≈ $16 050)",
+   "link": "https://t.me/avtobazar_group/228986",
+   "photo": "data/cars/12637.jpg",
+   "photos": [
+    "data/cars/12637.jpg"
    ]
   },
   {
@@ -429,6 +487,20 @@
    "photo": "data/cars/12508.jpg",
    "photos": [
     "data/cars/12508.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Atlas",
+   "year": 2021,
+   "price_usd": 22500,
+   "city": "",
+   "pct": 20,
+   "market_usd": 28100,
+   "why": "на 20% дешевше за схожі (≈ $28 100)",
+   "link": "https://t.me/avtobazar_group/228977",
+   "photo": "data/cars/12633.jpg",
+   "photos": [
+    "data/cars/12633.jpg"
    ]
   },
   {
@@ -512,70 +584,6 @@
    "photos": [
     "data/cars/12334.jpg"
    ]
-  },
-  {
-   "title": "Mercedes-Benz E-Class",
-   "year": 2008,
-   "price_usd": 7000,
-   "city": "",
-   "pct": 18,
-   "market_usd": 8550,
-   "why": "на 18% дешевше за схожі (≈ $8 550)",
-   "link": "https://t.me/avtobazar_group/228900",
-   "photo": "data/cars/12568.jpg",
-   "photos": [
-    "data/cars/12568.jpg"
-   ]
-  },
-  {
-   "title": "Hyundai Elantra",
-   "year": 2017,
-   "price_usd": 9500,
-   "city": "Запоріжжя",
-   "pct": 18,
-   "market_usd": 11600,
-   "why": "на 18% дешевше за схожі (≈ $11 600)",
-   "link": "https://t.me/avto1_zp/19135",
-   "photo": "data/cars/12570.jpg",
-   "photos": [
-    "data/cars/12570.jpg"
-   ]
-  },
-  {
-   "title": "Nissan Qashqai",
-   "year": 2016,
-   "price_usd": 11990,
-   "city": "Харків",
-   "pct": 17,
-   "market_usd": 14450,
-   "why": "на 17% дешевше за схожі (≈ $14 450)",
-   "link": "https://t.me/autoparkua4/85452",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "BMW 3 Series",
-   "year": 2015,
-   "price_usd": 11000,
-   "city": "",
-   "pct": 17,
-   "market_usd": 13250,
-   "why": "на 17% дешевше за схожі (≈ $13 250)",
-   "link": "https://t.me/kievavto2/150872",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Volkswagen Touareg",
-   "year": 2011,
-   "price_usd": 13990,
-   "city": "Одеса",
-   "pct": 16,
-   "market_usd": 16650,
-   "why": "на 16% дешевше за схожі (≈ $16 650)",
-   "link": "https://t.me/tvoeauto50/8344",
-   "photo": "",
-   "photos": []
   }
  ]
 }
