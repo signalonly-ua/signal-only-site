@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-14T11:37:26+00:00",
+ "updated": "2026-12-14T12:37:24+00:00",
  "news": [
+  {
+   "title": "Зеленський відзначив 34 діячів футболу державними нагородами",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-sports/4195037-zelenskij-vidznaciv-34-diaciv-futbolu-derzavnimi-nagorodami.html",
+   "photo": "data/news/c11527d9b1e3.jpg",
+   "date": "2026-12-14"
+  },
   {
    "title": "Дівчат більше: у Черкасах за тиждень народилося 21 немовля",
    "source": "Суспільне",
@@ -21,13 +28,6 @@
    "link": "https://sport.rbc.ua/rus/basketball/debyut-mriyi-evropi-basketbolist-zbirnoyi-1797234012.html",
    "photo": "data/news/819d0c5efb8c.jpg",
    "date": "2026-12-14"
-  },
-  {
-   "title": "Юнацька збірна Італії вперше в історії виграла чемпіонат світу з футболу U17",
-   "source": "Укрінформ: спорт",
-   "link": "https://www.ukrinform.ua/rubric-sports/4194879-unacka-zbirna-italii-vperse-v-istorii-vigrala-cempionat-svitu-z-futbolu-u17.html",
-   "photo": "data/news/8c22b7a67c89.jpg",
-   "date": "2026-12-13"
   }
  ]
 }
