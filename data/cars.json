@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:15:20+00:00",
+ "updated": "2026-12-14T07:15:21+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -280,20 +280,6 @@
    ]
   },
   {
-   "title": "Audi A6",
-   "year": 2016,
-   "price_usd": 11900,
-   "city": "",
-   "pct": 29,
-   "market_usd": 16750,
-   "why": "на 29% дешевше за схожі (≈ $16 750)",
-   "link": "https://t.me/autobazarivanofrankivsk/43688",
-   "photo": "data/cars/12022.jpg",
-   "photos": [
-    "data/cars/12022.jpg"
-   ]
-  },
-  {
    "title": "Toyota Camry",
    "year": 2013,
    "price_usd": 8500,
@@ -540,18 +526,6 @@
    ]
   },
   {
-   "title": "BMW X3",
-   "year": 2019,
-   "price_usd": 20990,
-   "city": "",
-   "pct": 17,
-   "market_usd": 25300,
-   "why": "на 17% дешевше за схожі (≈ $25 300)",
-   "link": "https://t.me/autobazarkhmelnytskyiua/37401",
-   "photo": "",
-   "photos": []
-  },
-  {
    "title": "Nissan Qashqai",
    "year": 2016,
    "price_usd": 11990,
@@ -574,6 +548,32 @@
    "link": "https://t.me/kievavto2/150872",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "Volkswagen Touareg",
+   "year": 2011,
+   "price_usd": 13990,
+   "city": "Одеса",
+   "pct": 16,
+   "market_usd": 16650,
+   "why": "на 16% дешевше за схожі (≈ $16 650)",
+   "link": "https://t.me/tvoeauto50/8344",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Renault Megane",
+   "year": 2007,
+   "price_usd": 3450,
+   "city": "Дніпро",
+   "pct": 16,
+   "market_usd": 4100,
+   "why": "на 16% дешевше за схожі (≈ $4 100)",
+   "link": "https://t.me/kupim_avto_dp/6871",
+   "photo": "data/cars/12222.jpg",
+   "photos": [
+    "data/cars/12222.jpg"
+   ]
   }
  ]
 }
