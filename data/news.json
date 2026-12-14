@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-14T08:37:21+00:00",
+ "updated": "2026-12-14T09:37:23+00:00",
  "news": [
+  {
+   "title": "Отримав титул найкращого вчителя фізики світу. У Львові кардіохірурги врятували серце педагога Пауля Пшенічки",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/lviv/1465094-otrimav-titul-najkrasogo-vcitela-fiziki-svitu-u-lvovi-kardiohirurgi-vratuvali-serce-pedagoga-paula-psenicki/",
+   "photo": "data/news/35ff1a628e27.jpg",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "«За його участі було знищено й уражено 117 військових противника». Бійця 129 ОВМБр нагородили орденом «За мужність»",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/dnipro/1465095-za-jogo-ucasti-bulo-zniseno-j-urazeno-117-vijskovih-protivnika-bijca-129-ovmbr-nagorodili-ordenom-za-muznist/",
+   "photo": "data/news/56e17e5d96e4.jpg",
+   "date": "2026-12-14"
+  },
   {
    "title": "Дебют мрії в Європі: баскетболіст збірної України забрав одразу дві головні нагороди за один матч",
    "source": "РБК-Україна",
@@ -13,20 +27,6 @@
    "source": "Укрінформ: спорт",
    "link": "https://www.ukrinform.ua/rubric-sports/4194879-unacka-zbirna-italii-vperse-v-istorii-vigrala-cempionat-svitu-z-futbolu-u17.html",
    "photo": "data/news/8c22b7a67c89.jpg",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Володимир Зеленський нагородив 34 футбольних діячів державними відзнаками",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sport/1465003-volodimir-zelenskij-nagorodiv-34-futbolnih-diaciv-derzavnimi-vidznakami/",
-   "photo": "data/news/70edce39d84a.jpg",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Збірна Італії вперше в історії виграла чемпіонат світу U17 з футболу",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sport/1464998-italia-u17-vperse-v-istorii-stala-cempionom-svitu-z-futbolu/",
-   "photo": "data/news/c22a0542503c.jpg",
    "date": "2026-12-13"
   }
  ]
