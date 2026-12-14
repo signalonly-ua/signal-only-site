@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-14T12:37:24+00:00",
+ "updated": "2026-12-14T13:37:23+00:00",
  "news": [
   {
-   "title": "Зеленський відзначив 34 діячів футболу державними нагородами",
+   "title": "Хлопчиків більше: протягом тижня на Миколаївщині народилися 77 малюків",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/mykolaiv/1465309-hlopcikiv-bilse-protagom-tizna-na-mikolaivsini-narodilisa-77-malukiv/",
+   "photo": "data/news/c0cdf0b43959.jpg",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Вітовська про отримання Астаф’євою ордена княгині Ольги від президента: \"Нагорода втрачає цінність\"",
+   "source": "ТСН",
+   "link": "https://tsn.ua/glamur/vitovska-pro-otrymannia-astafyevoiu-ordena-kniahyni-olhy-vid-prezydenta-nahoroda-vtrachaye-tsinnist-3243563.html",
+   "photo": "data/news/184eb1578a4d.jpg",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Фільм «Ти - Космос» здобув дві нагороди Effie Awards Ukraine",
    "source": "Укрінформ",
-   "link": "https://www.ukrinform.ua/rubric-sports/4195037-zelenskij-vidznaciv-34-diaciv-futbolu-derzavnimi-nagorodami.html",
-   "photo": "data/news/c11527d9b1e3.jpg",
+   "link": "https://www.ukrinform.ua/rubric-culture/4195060-film-ti-kosmos-zdobuv-dvi-nagorodi-effie-awards-ukraine.html",
+   "photo": "data/news/8bbe541a9a96.jpg",
    "date": "2026-12-14"
   },
   {
-   "title": "Дівчат більше: у Черкасах за тиждень народилося 21 немовля",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/cherkasy/1465142-divcat-bilse-u-cerkasah-za-tizden-narodilosa-21-nemovla/",
-   "photo": "data/news/bfcc04985376.jpg",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "У Львівському районі надзвичайники врятували кота, який впав у 10-метровий колодязь",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/lviv/1465184-u-lvivskomu-rajoni-nadzvicajniki-vratuvali-kota-akij-vpav-u-10-metrovij-kolodaz/",
-   "photo": "data/news/b1666f364f64.jpg",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Дебют мрії в Європі: баскетболіст збірної України забрав одразу дві головні нагороди за один матч",
+   "title": "Ірма Вітовська розкритикувала нагородження Даші Астаф'євої орденом княгині Ольги",
    "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/basketball/debyut-mriyi-evropi-basketbolist-zbirnoyi-1797234012.html",
-   "photo": "data/news/819d0c5efb8c.jpg",
+   "link": "https://styler.rbc.ua/rus/people/irma-vitovska-rozkritikuvala-nagorodzhennya-1797248100.html",
+   "photo": "data/news/035626dca92a.jpg",
    "date": "2026-12-14"
   }
  ]
