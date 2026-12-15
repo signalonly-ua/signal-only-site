@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:42:47+00:00",
+ "updated": "2026-12-15T17:42:49+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -74,6 +74,20 @@
    ]
   },
   {
+   "title": "Renault Megane",
+   "year": 2016,
+   "price_usd": 7490,
+   "city": "Київ",
+   "pct": 24,
+   "market_usd": 9850,
+   "why": "на 24% дешевше за схожі (≈ $9 850)",
+   "link": "https://t.me/autofocus_ua_tg/74478",
+   "photo": "data/cars/12861.jpg",
+   "photos": [
+    "data/cars/12861.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Passat",
    "year": 2020,
    "price_usd": 13200,
@@ -88,20 +102,17 @@
    ]
   },
   {
-   "title": "BMW 5 Series",
-   "year": 2005,
-   "price_usd": 4000,
-   "city": "Івано-Франківськ",
-   "pct": 51,
-   "market_usd": 8150,
-   "why": "на 51% дешевше за схожі (≈ $8 150)",
-   "link": "https://t.me/prodazhavtoif/13199",
-   "photo": "data/cars/12297.jpg",
+   "title": "Ford EcoSport",
+   "year": 2018,
+   "price_usd": 10500,
+   "city": "Київ",
+   "pct": 15,
+   "market_usd": 12350,
+   "why": "на 15% дешевше за схожі (≈ $12 350)",
+   "link": "https://t.me/imperiya_auto/95774",
+   "photo": "data/cars/12859.jpg",
    "photos": [
-    "data/cars/12297.jpg",
-    "data/cars/12297_2.jpg",
-    "data/cars/12297_3.jpg",
-    "data/cars/12297_4.jpg"
+    "data/cars/12859.jpg"
    ]
   },
   {
@@ -116,23 +127,6 @@
    "photo": "data/cars/12464.jpg",
    "photos": [
     "data/cars/12464.jpg"
-   ]
-  },
-  {
-   "title": "Daewoo Sens",
-   "year": 2005,
-   "price_usd": 900,
-   "city": "",
-   "pct": 49,
-   "market_usd": 1750,
-   "why": "на 49% дешевше за схожі (≈ $1 750)",
-   "link": "https://t.me/autobazar_kharkiv/45517",
-   "photo": "data/cars/12290.jpg",
-   "photos": [
-    "data/cars/12290.jpg",
-    "data/cars/12290_2.jpg",
-    "data/cars/12290_3.jpg",
-    "data/cars/12290_4.jpg"
    ]
   },
   {
@@ -181,23 +175,6 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2011,
-   "price_usd": 5200,
-   "city": "",
-   "pct": 41,
-   "market_usd": 8800,
-   "why": "на 41% дешевше за схожі (≈ $8 800)",
-   "link": "https://t.me/autobazarcherkasyua/35528",
-   "photo": "data/cars/12292.jpg",
-   "photos": [
-    "data/cars/12292.jpg",
-    "data/cars/12292_2.jpg",
-    "data/cars/12292_3.jpg",
-    "data/cars/12292_4.jpg"
-   ]
-  },
-  {
    "title": "BMW 3 Series",
    "year": 2003,
    "price_usd": 3100,
@@ -243,6 +220,40 @@
    "photo": "data/cars/12775.jpg",
    "photos": [
     "data/cars/12775.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz EQS",
+   "year": 2022,
+   "price_usd": 45999,
+   "city": "Чернівці",
+   "pct": 29,
+   "market_usd": 64800,
+   "why": "на 29% дешевше за схожі (≈ $64 800)",
+   "link": "https://t.me/imperiya_auto/95783",
+   "photo": "data/cars/12898.jpg",
+   "photos": [
+    "data/cars/12898.jpg",
+    "data/cars/12898_2.jpg",
+    "data/cars/12898_3.jpg",
+    "data/cars/12898_4.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz E-Class",
+   "year": 2017,
+   "price_usd": 19300,
+   "city": "Ужгород",
+   "pct": 29,
+   "market_usd": 27200,
+   "why": "на 29% дешевше за схожі (≈ $27 200)",
+   "link": "https://t.me/avtobazar_group/229641",
+   "photo": "data/cars/12904.jpg",
+   "photos": [
+    "data/cars/12904.jpg",
+    "data/cars/12904_2.jpg",
+    "data/cars/12904_3.jpg",
+    "data/cars/12904_4.jpg"
    ]
   },
   {
@@ -297,34 +308,6 @@
    "photo": "data/cars/12733.jpg",
    "photos": [
     "data/cars/12733.jpg"
-   ]
-  },
-  {
-   "title": "Ford Focus",
-   "year": 2009,
-   "price_usd": 3900,
-   "city": "Луцьк",
-   "pct": 24,
-   "market_usd": 5150,
-   "why": "на 24% дешевше за схожі (≈ $5 150)",
-   "link": "https://t.me/lutsk_autobazar/33311",
-   "photo": "data/cars/12288.jpg",
-   "photos": [
-    "data/cars/12288.jpg"
-   ]
-  },
-  {
-   "title": "Opel Insignia",
-   "year": 2012,
-   "price_usd": 5500,
-   "city": "Львів",
-   "pct": 24,
-   "market_usd": 7250,
-   "why": "на 24% дешевше за схожі (≈ $7 250)",
-   "link": "https://t.me/GoldCarsLviv/39052",
-   "photo": "data/cars/12316.jpg",
-   "photos": [
-    "data/cars/12316.jpg"
    ]
   },
   {
@@ -384,17 +367,17 @@
    ]
   },
   {
-   "title": "BMW X5",
-   "year": 2020,
-   "price_usd": 36999,
-   "city": "",
-   "pct": 23,
-   "market_usd": 48050,
-   "why": "на 23% дешевше за схожі (≈ $48 050)",
-   "link": "https://t.me/autobazarrivneua/38025",
-   "photo": "data/cars/12282.jpg",
+   "title": "Volkswagen Golf",
+   "year": 2007,
+   "price_usd": 4320,
+   "city": "Львів",
+   "pct": 24,
+   "market_usd": 5700,
+   "why": "на 24% дешевше за схожі (≈ $5 700)",
+   "link": "https://t.me/avtobazar_group/229602",
+   "photo": "data/cars/12856.jpg",
    "photos": [
-    "data/cars/12282.jpg"
+    "data/cars/12856.jpg"
    ]
   },
   {
@@ -437,20 +420,6 @@
    "photo": "data/cars/12637.jpg",
    "photos": [
     "data/cars/12637.jpg"
-   ]
-  },
-  {
-   "title": "Audi A6",
-   "year": 2021,
-   "price_usd": 28000,
-   "city": "",
-   "pct": 21,
-   "market_usd": 35450,
-   "why": "на 21% дешевше за схожі (≈ $35 450)",
-   "link": "https://t.me/autobazarternopil/43634",
-   "photo": "data/cars/12280.jpg",
-   "photos": [
-    "data/cars/12280.jpg"
    ]
   },
   {
@@ -576,6 +545,32 @@
    "photos": [
     "data/cars/12571.jpg"
    ]
+  },
+  {
+   "title": "Volkswagen Tiguan",
+   "year": 2014,
+   "price_usd": 10900,
+   "city": "Львів",
+   "pct": 19,
+   "market_usd": 13450,
+   "why": "на 19% дешевше за схожі (≈ $13 450)",
+   "link": "https://t.me/GoldCarsLviv/39152",
+   "photo": "data/cars/12717.jpg",
+   "photos": [
+    "data/cars/12717.jpg"
+   ]
+  },
+  {
+   "title": "Audi A6",
+   "year": 2021,
+   "price_usd": 29000,
+   "city": "Львів",
+   "pct": 18,
+   "market_usd": 35350,
+   "why": "на 18% дешевше за схожі (≈ $35 350)",
+   "link": "https://t.me/topavtozp/36462",
+   "photo": "",
+   "photos": []
   }
  ]
 }
