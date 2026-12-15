@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:02:46+00:00",
+ "updated": "2026-12-15T01:02:46+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -294,6 +294,20 @@
    "photos": []
   },
   {
+   "title": "Hyundai Santa FE",
+   "year": 2023,
+   "price_usd": 25000,
+   "city": "Одеса",
+   "pct": 25,
+   "market_usd": 33350,
+   "why": "на 25% дешевше за схожі (≈ $33 350)",
+   "link": "https://t.me/avtobazar_group/229212",
+   "photo": "data/cars/12733.jpg",
+   "photos": [
+    "data/cars/12733.jpg"
+   ]
+  },
+  {
    "title": "Ford Focus",
    "year": 2009,
    "price_usd": 3900,
@@ -569,20 +583,6 @@
    "photo": "data/cars/12717.jpg",
    "photos": [
     "data/cars/12717.jpg"
-   ]
-  },
-  {
-   "title": "Audi A6",
-   "year": 2021,
-   "price_usd": 29000,
-   "city": "Львів",
-   "pct": 18,
-   "market_usd": 35350,
-   "why": "на 18% дешевше за схожі (≈ $35 350)",
-   "link": "https://t.me/topavtozp/36462",
-   "photo": "data/cars/12334.jpg",
-   "photos": [
-    "data/cars/12334.jpg"
    ]
   }
  ]
