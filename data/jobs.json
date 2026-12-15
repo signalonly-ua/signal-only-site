@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-15T19:42:48+00:00",
+ "updated": "2026-12-15T21:42:49+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Кухар, Помічник кухаря, Продавець",
+   "city": "Київ",
+   "district": "Дарницький р-н",
+   "salary": "від 1 700 грн/зміна",
+   "employment": "Позмінно (7/7)",
+   "date": "2026-12-15T20:51:55+00:00",
+   "link": "https://t.me/erobota_kyiv/204438"
+  },
+  {
+   "position": "Продавець-консультант",
+   "city": "Одеса",
+   "district": "",
+   "salary": "500 грн/день",
+   "employment": "",
+   "date": "2026-12-15T20:35:48+00:00",
+   "link": "https://t.me/v_odesse7/736573"
+  },
+  {
+   "position": "Офіціант",
+   "city": "Київ",
+   "district": "Печерський р-н",
+   "salary": "700 грн/зміна",
+   "employment": "",
+   "date": "2026-12-15T20:22:10+00:00",
+   "link": "https://t.me/kyiv_jobs/16229"
+  },
+  {
+   "position": "Різноробочий",
+   "city": "",
+   "district": "",
+   "salary": "",
+   "employment": "Повна зайнятість (5/2)",
+   "date": "2026-12-15T20:19:38+00:00",
+   "link": "https://t.me/chernovtsy_rabota/26401"
+  },
   {
    "position": "Зварювальник",
    "city": "Запоріжжя",
@@ -145,42 +181,6 @@
    "employment": "Повна зайнятість",
    "date": "2026-12-15T17:38:38+00:00",
    "link": "https://t.me/workua_ternopil/66754"
-  },
-  {
-   "position": "Бухгалтер",
-   "city": "Одеса",
-   "district": "",
-   "salary": "від 35 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-15T17:38:38+00:00",
-   "link": "https://t.me/workua_odesa/82753"
-  },
-  {
-   "position": "Продавець-консультант",
-   "city": "Дніпро",
-   "district": "",
-   "salary": "від 15 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-15T17:38:37+00:00",
-   "link": "https://t.me/workua_dnipro/84859"
-  },
-  {
-   "position": "Офіціант",
-   "city": "Луцьк",
-   "district": "",
-   "salary": "від 20 000 грн",
-   "employment": "",
-   "date": "2026-12-15T17:32:45+00:00",
-   "link": "https://t.me/lutsk_vakansii_podrabotka/6982"
-  },
-  {
-   "position": "Вантажник",
-   "city": "Запоріжжя",
-   "district": "",
-   "salary": "від 24 000 грн",
-   "employment": "",
-   "date": "2026-12-15T17:26:53+00:00",
-   "link": "https://t.me/zaporozhe_robota_vakansii/7883"
   }
  ]
 }

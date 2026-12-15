@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-15T17:42:49+00:00",
+ "updated": "2026-12-15T21:42:50+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "Peugeot 207",
-   "year": 2008,
-   "price_usd": 3200,
-   "city": "Київ",
-   "pct": 33,
-   "market_usd": 4800,
-   "why": "на 33% дешевше за схожі (≈ $4 800)",
-   "link": "https://t.me/avtobazar_group/228094",
-   "photo": "",
-   "photos": []
-  },
   {
    "title": "Mercedes-Benz E-Class",
    "year": 2020,
@@ -29,20 +17,6 @@
     "data/cars/12592_2.jpg",
     "data/cars/12592_3.jpg",
     "data/cars/12592_4.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Touareg",
-   "year": 2012,
-   "price_usd": 11990,
-   "city": "Київ",
-   "pct": 29,
-   "market_usd": 16900,
-   "why": "на 29% дешевше за схожі (≈ $16 900)",
-   "link": "https://t.me/autofocus_ua_tg/74112",
-   "photo": "data/cars/12332.jpg",
-   "photos": [
-    "data/cars/12332.jpg"
    ]
   },
   {
@@ -223,6 +197,20 @@
    ]
   },
   {
+   "title": "Opel Zafira",
+   "year": 2010,
+   "price_usd": 4700,
+   "city": "Луцьк",
+   "pct": 30,
+   "market_usd": 6700,
+   "why": "на 30% дешевше за схожі (≈ $6 700)",
+   "link": "https://t.me/lutsk_autobazar/33348",
+   "photo": "data/cars/12926.jpg",
+   "photos": [
+    "data/cars/12926.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz EQS",
    "year": 2022,
    "price_usd": 45999,
@@ -268,20 +256,6 @@
    "photo": "data/cars/12428.jpg",
    "photos": [
     "data/cars/12428.jpg"
-   ]
-  },
-  {
-   "title": "Hyundai Sonata",
-   "year": 2013,
-   "price_usd": 5500,
-   "city": "Одеса",
-   "pct": 26,
-   "market_usd": 7450,
-   "why": "на 26% дешевше за схожі (≈ $7 450)",
-   "link": "https://t.me/auto_price_odesa/17354",
-   "photo": "data/cars/12352.jpg",
-   "photos": [
-    "data/cars/12352.jpg"
    ]
   },
   {
@@ -395,6 +369,20 @@
    ]
   },
   {
+   "title": "Toyota Land Cruiser Prado",
+   "year": 2006,
+   "price_usd": 9900,
+   "city": "Івано-Франківськ",
+   "pct": 23,
+   "market_usd": 12850,
+   "why": "на 23% дешевше за схожі (≈ $12 850)",
+   "link": "https://t.me/prodazhavtoif/13317",
+   "photo": "data/cars/12927.jpg",
+   "photos": [
+    "data/cars/12927.jpg"
+   ]
+  },
+  {
    "title": "Land Rover Range Rover",
    "year": 2018,
    "price_usd": 35000,
@@ -476,6 +464,20 @@
    "photo": "data/cars/12633.jpg",
    "photos": [
     "data/cars/12633.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz S-Class",
+   "year": 2017,
+   "price_usd": 36000,
+   "city": "Харків",
+   "pct": 20,
+   "market_usd": 45000,
+   "why": "на 20% дешевше за схожі (≈ $45 000)",
+   "link": "https://t.me/kievavto2/151263",
+   "photo": "data/cars/12931.jpg",
+   "photos": [
+    "data/cars/12931.jpg"
    ]
   },
   {
@@ -561,16 +563,18 @@
    ]
   },
   {
-   "title": "Audi A6",
-   "year": 2021,
-   "price_usd": 29000,
-   "city": "Львів",
+   "title": "Mercedes-Benz E-Class",
+   "year": 2008,
+   "price_usd": 7000,
+   "city": "",
    "pct": 18,
-   "market_usd": 35350,
-   "why": "на 18% дешевше за схожі (≈ $35 350)",
-   "link": "https://t.me/topavtozp/36462",
-   "photo": "",
-   "photos": []
+   "market_usd": 8550,
+   "why": "на 18% дешевше за схожі (≈ $8 550)",
+   "link": "https://t.me/avtobazar_group/228900",
+   "photo": "data/cars/12568.jpg",
+   "photos": [
+    "data/cars/12568.jpg"
+   ]
   }
  ]
 }
