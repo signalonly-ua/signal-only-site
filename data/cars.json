@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:02:27+00:00",
+ "updated": "2026-12-15T13:26:41+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -85,23 +85,6 @@
    "photo": "data/cars/12432.jpg",
    "photos": [
     "data/cars/12432.jpg"
-   ]
-  },
-  {
-   "title": "Audi A6",
-   "year": 2007,
-   "price_usd": 3600,
-   "city": "",
-   "pct": 53,
-   "market_usd": 7650,
-   "why": "на 53% дешевше за схожі (≈ $7 650)",
-   "link": "https://t.me/ua_autobazar/79804",
-   "photo": "data/cars/12274.jpg",
-   "photos": [
-    "data/cars/12274.jpg",
-    "data/cars/12274_2.jpg",
-    "data/cars/12274_3.jpg",
-    "data/cars/12274_4.jpg"
    ]
   },
   {
@@ -578,6 +561,20 @@
    "photo": "data/cars/12504.jpg",
    "photos": [
     "data/cars/12504.jpg"
+   ]
+  },
+  {
+   "title": "Nissan Navara",
+   "year": 2006,
+   "price_usd": 5000,
+   "city": "Миколаїв",
+   "pct": 19,
+   "market_usd": 6150,
+   "why": "на 19% дешевше за схожі (≈ $6 150)",
+   "link": "https://t.me/avtobazar_group/228911",
+   "photo": "data/cars/12571.jpg",
+   "photos": [
+    "data/cars/12571.jpg"
    ]
   }
  ]
