@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:33:31+00:00",
+ "updated": "2026-12-15T13:02:27+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -7,17 +7,12 @@
    "year": 2008,
    "price_usd": 3200,
    "city": "Київ",
-   "pct": 36,
-   "market_usd": 5000,
-   "why": "на 36% дешевше за схожі (≈ $5 000)",
-   "link": "https://t.me/avtobazar_group/227822",
-   "photo": "data/cars/12235.jpg",
-   "photos": [
-    "data/cars/12235.jpg",
-    "data/cars/12235_2.jpg",
-    "data/cars/12235_3.jpg",
-    "data/cars/12235_4.jpg"
-   ]
+   "pct": 33,
+   "market_usd": 4800,
+   "why": "на 33% дешевше за схожі (≈ $4 800)",
+   "link": "https://t.me/avtobazar_group/228094",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "Mercedes-Benz E-Class",
@@ -254,6 +249,20 @@
    ]
   },
   {
+   "title": "Toyota Land Cruiser",
+   "year": 2021,
+   "price_usd": 50000,
+   "city": "",
+   "pct": 31,
+   "market_usd": 72450,
+   "why": "на 31% дешевше за схожі (≈ $72 450)",
+   "link": "https://t.me/kievavto2/151193",
+   "photo": "data/cars/12775.jpg",
+   "photos": [
+    "data/cars/12775.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Passat",
    "year": 2009,
    "price_usd": 4600,
@@ -378,6 +387,20 @@
    ]
   },
   {
+   "title": "Volkswagen Golf",
+   "year": 2003,
+   "price_usd": 3000,
+   "city": "Запоріжжя",
+   "pct": 24,
+   "market_usd": 3950,
+   "why": "на 24% дешевше за схожі (≈ $3 950)",
+   "link": "https://t.me/avto1_zp/19205",
+   "photo": "data/cars/12824.jpg",
+   "photos": [
+    "data/cars/12824.jpg"
+   ]
+  },
+  {
    "title": "BMW X5",
    "year": 2020,
    "price_usd": 36999,
@@ -392,17 +415,17 @@
    ]
   },
   {
-   "title": "Ford Focus",
-   "year": 2008,
-   "price_usd": 4000,
-   "city": "Івано-Франківськ",
-   "pct": 22,
-   "market_usd": 5150,
-   "why": "на 22% дешевше за схожі (≈ $5 150)",
-   "link": "https://t.me/prodazhavtoif/13191",
-   "photo": "data/cars/12259.jpg",
+   "title": "Audi Q7",
+   "year": 2013,
+   "price_usd": 12300,
+   "city": "Вінниця",
+   "pct": 23,
+   "market_usd": 15950,
+   "why": "на 23% дешевше за схожі (≈ $15 950)",
+   "link": "https://t.me/sgaevskiy/28948",
+   "photo": "data/cars/12783.jpg",
    "photos": [
-    "data/cars/12259.jpg"
+    "data/cars/12783.jpg"
    ]
   },
   {
@@ -555,34 +578,6 @@
    "photo": "data/cars/12504.jpg",
    "photos": [
     "data/cars/12504.jpg"
-   ]
-  },
-  {
-   "title": "Nissan Navara",
-   "year": 2006,
-   "price_usd": 5000,
-   "city": "Миколаїв",
-   "pct": 19,
-   "market_usd": 6150,
-   "why": "на 19% дешевше за схожі (≈ $6 150)",
-   "link": "https://t.me/avtobazar_group/228911",
-   "photo": "data/cars/12571.jpg",
-   "photos": [
-    "data/cars/12571.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Tiguan",
-   "year": 2014,
-   "price_usd": 10900,
-   "city": "Львів",
-   "pct": 19,
-   "market_usd": 13450,
-   "why": "на 19% дешевше за схожі (≈ $13 450)",
-   "link": "https://t.me/GoldCarsLviv/39152",
-   "photo": "data/cars/12717.jpg",
-   "photos": [
-    "data/cars/12717.jpg"
    ]
   }
  ]
