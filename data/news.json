@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-15T01:37:22+00:00",
+ "updated": "2026-12-15T02:37:38+00:00",
  "news": [
   {
    "title": "Найкращий молодий футболіст року: гравець Барселони отримав нагороду Golden Boy — фото",
    "source": "NV",
    "link": "https://sport.nv.ua/ukr/football/golden-boy-2026-pau-kubarsi-stav-naykrashchim-molodim-futbolistom-yevropi-50668067.html",
    "photo": "data/news/74f7949fa826.jpg",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Зеленський нагородив почесною відзнакою 125-ту окрему важку механізовану бригаду ЗСУ",
-   "source": "Укрінформ: фронт",
-   "link": "https://www.ukrinform.ua/rubric-ato/4195205-zelenskij-nagorodiv-pocesnou-vidznakou-125tu-okremu-vazku-mehanizovanu-brigadu-zsu.html",
-   "photo": "data/news/11520568904e.jpg",
    "date": "2026-12-14"
   },
   {
@@ -27,6 +20,13 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/lviv/1465404-kolisnogo-trenera-karpat-mirona-markevica-nagorodili-ordenom-za-zaslugi-i-stupena/",
    "photo": "data/news/ff2bb41ecc7c.jpg",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Найкращий продавець MSC в Україні: «Центр Круїзів» отримав дві нагороди на борту нового флагмана MSC World Asia",
+   "source": "ТСН",
+   "link": "https://tsn.ua/groshi/naykrashchyy-prodavets-msc-v-ukrayini-tsentr-kruyiziv-otrymav-dvi-nahorody-na-bortu-novoho-flahmana-msc-world-asia-3243319.html",
+   "photo": "data/news/287fb4d06059.jpg",
    "date": "2026-12-14"
   }
  ]
