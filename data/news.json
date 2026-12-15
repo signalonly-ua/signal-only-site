@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T13:37:51+00:00",
+ "updated": "2026-12-15T14:37:27+00:00",
  "news": [
+  {
+   "title": "Для трьох знаків Зодіаку 2027 рік стане найщасливішим за довгий час",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/lite/astrology/goroskop-na-2027-rik-dlya-troh-znakiv-zodiaku-noviy-rik-stane-nayshchaslivishim-za-dovgiy-chas-13592148.html",
+   "photo": "data/news/4204e109e5dd.jpg",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Листівка із Шевченком і нагороди: митниця передала шістьом музеям вилучені культурні цінності",
+   "source": "Радіо Свобода",
+   "link": "https://www.radiosvoboda.org/a/news-lystivka-i-nahorody-mytnytsia-peredala-muzeiam-kulturni-tsinnostu/33920223.html",
+   "photo": "data/news/95b94e2e7636.jpg",
+   "date": "2026-12-15"
+  },
   {
    "title": "У Нововоронцовці на Херсонщині 33-річна жінка народила дитину у машині швидкої допомоги",
    "source": "Суспільне",
@@ -14,20 +28,6 @@
    "link": "https://www.ukrinform.ua/rubric-culture/4195303-muzeu-na-hmelniccini-peredali-starovinnij-godinnik-vratovanij-z-pograbovanogo-palacu.html",
    "photo": "data/news/8b836b597bd0.jpg",
    "date": "2026-12-15"
-  },
-  {
-   "title": "Понад двісті спортсменів Ужгорода отримають стипендії та винагороди від міськради",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/uzhhorod/1465558-ponad-dvisti-sportsmeniv-uzgoroda-otrimaut-stipendii-ta-vinagorodi-vid-miskradi/",
-   "photo": "data/news/451da49f9a38.jpg",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Зеленський нагородив почесною відзнакою 125-ту окрему важку механізовану бригаду ЗСУ",
-   "source": "Укрінформ: фронт",
-   "link": "https://www.ukrinform.ua/rubric-ato/4195205-zelenskij-nagorodiv-pocesnou-vidznakou-125tu-okremu-vazku-mehanizovanu-brigadu-zsu.html",
-   "photo": "data/news/11520568904e.jpg",
-   "date": "2026-12-14"
   }
  ]
 }
