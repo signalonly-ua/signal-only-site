@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T08:37:23+00:00",
+ "updated": "2026-12-16T09:37:23+00:00",
  "news": [
+  {
+   "title": "Кома через цукровий діабет: у Львові врятували 14-річну тернополянку",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/lviv/1466091-koma-cerez-cukrovij-diabet-u-lvovi-vratuvali-14-ricnu-ternopolanku/",
+   "photo": "data/news/c8a5b0c20103.jpg",
+   "date": "2026-12-16"
+  },
   {
    "title": "Каратисти з Дніпра здобули шість нагород на європейських змаганнях",
    "source": "Суспільне",
@@ -9,24 +16,17 @@
    "date": "2026-12-16"
   },
   {
-   "title": "«Командні нагороди важливіші». Ліонель Мессі перевершив рекорд МЛС із третім титулом MVP сезону",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sport/1465926-komandni-nagorodi-vazlivisi-lionel-messi-pereversiv-rekord-mls-utrete-pospil-stavsi-najcinnisim-gravcem-sezonu/",
-   "photo": "data/news/e7ecd9648ba3.jpg",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Люди, які народилися цього місяця, вважаються \"старими душами\": що це означає",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/astrology/numerologiya-misyac-narodzhennya-lyudey-zi-staroyu-dusheyu-voni-mudri-ne-po-rokah-13592442.html",
-   "photo": "data/news/1e47fd7e543a.jpg",
-   "date": "2026-12-15"
-  },
-  {
    "title": "«Щоб не застрелили мисливці»: на Чернігівщині бабуся врятувала дику козулю, яка приходить до неї щовечора",
    "source": "ТСН",
    "link": "https://tsn.ua/ukrayina/shchob-ne-zastrelyly-myslyvtsi-na-chernihivshchyni-babusia-vriatuvala-dyku-kozuliu-iaka-prykhodyt-do-neyi-shchovechora-3244755.html",
    "photo": "data/news/2c1b0be086a3.jpg",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Музею на Хмельниччині передали старовинний годинник, врятований з пограбованого палацу",
+   "source": "Укрінформ: культура",
+   "link": "https://www.ukrinform.ua/rubric-culture/4195303-muzeu-na-hmelniccini-peredali-starovinnij-godinnik-vratovanij-z-pograbovanogo-palacu.html",
+   "photo": "data/news/8b836b597bd0.jpg",
    "date": "2026-12-15"
   }
  ]
