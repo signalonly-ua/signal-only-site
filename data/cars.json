@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:42:53+00:00",
+ "updated": "2026-12-16T21:42:53+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -233,6 +233,23 @@
    ]
   },
   {
+   "title": "BMW 3 Series",
+   "year": 2017,
+   "price_usd": 10800,
+   "city": "Луцьк",
+   "pct": 37,
+   "market_usd": 17150,
+   "why": "на 37% дешевше за схожі (≈ $17 150)",
+   "link": "https://t.me/PerekupiKievLive/4345",
+   "photo": "data/cars/13142.jpg",
+   "photos": [
+    "data/cars/13142.jpg",
+    "data/cars/13142_2.jpg",
+    "data/cars/13142_3.jpg",
+    "data/cars/13142_4.jpg"
+   ]
+  },
+  {
    "title": "Hyundai Accent",
    "year": 2012,
    "price_usd": 4400,
@@ -319,10 +336,7 @@
    "link": "https://t.me/kievavto2/151317",
    "photo": "data/cars/13006.jpg",
    "photos": [
-    "data/cars/13006.jpg",
-    "data/cars/13006_2.jpg",
-    "data/cars/13006_3.jpg",
-    "data/cars/13006_4.jpg"
+    "data/cars/13006.jpg"
    ]
   },
   {
@@ -543,20 +557,6 @@
    "photo": "data/cars/13076.jpg",
    "photos": [
     "data/cars/13076.jpg"
-   ]
-  },
-  {
-   "title": "Mazda CX-5",
-   "year": 2021,
-   "price_usd": 18100,
-   "city": "",
-   "pct": 20,
-   "market_usd": 22600,
-   "why": "на 20% дешевше за схожі (≈ $22 600)",
-   "link": "https://t.me/avtobazar_group/228600",
-   "photo": "data/cars/12508.jpg",
-   "photos": [
-    "data/cars/12508.jpg"
    ]
   },
   {
