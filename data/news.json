@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-16T12:37:39+00:00",
+ "updated": "2026-12-16T13:37:41+00:00",
  "news": [
-  {
-   "title": "Як виглядала Ольга Фреймут 14 років тому: ведуча показала архівне фото у щасливій сукні",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/people/k-viglyadala-olga-freymut-14-rokiv-tomu-veducha-1797424191.html",
-   "photo": "data/news/914b7dcbe840.jpg",
-   "date": "2026-12-16"
-  },
   {
    "title": "Навіть без винагороди. Вчені з’ясували, що деякі мавпи можуть навчатися заради задоволення",
    "source": "NV",
@@ -27,6 +20,13 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/lviv/1466091-koma-cerez-cukrovij-diabet-u-lvovi-vratuvali-14-ricnu-ternopolanku/",
    "photo": "data/news/c8a5b0c20103.jpg",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Каратисти з Дніпра здобули шість нагород на європейських змаганнях",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/dnipro/1466011-karatisti-z-dnipra-zdobuli-sist-nagorod-na-evropejskih-zmagannah/",
+   "photo": "data/news/816690a61e6b.jpg",
    "date": "2026-12-16"
   }
  ]
