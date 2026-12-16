@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-16T13:37:41+00:00",
+ "updated": "2026-12-16T14:37:28+00:00",
  "news": [
+  {
+   "title": "Як виглядала Ольга Фреймут 14 років тому: ведуча показала архівне фото у щасливій сукні",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/people/k-viglyadala-olga-freymut-14-rokiv-tomu-veducha-1797424191.html",
+   "photo": "data/news/914b7dcbe840.jpg",
+   "date": "2026-12-16"
+  },
   {
    "title": "Навіть без винагороди. Вчені з’ясували, що деякі мавпи можуть навчатися заради задоволення",
    "source": "NV",
    "link": "https://techno.nv.ua/ukr/popscience/povedinka-pavianiv-doslidzhennya-pokazalo-pragnennya-do-navchannya-bez-vinagorodi-50668482.html",
    "photo": "data/news/339f2aa9d963.jpg",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Українську фридайверку Жаркову нагороджено орденом княгині Ольги — фото",
-   "source": "NV",
-   "link": "https://sport.nv.ua/ukr/other-sport/nataliya-zharkova-otrimala-orden-knyagini-olgi-reakciya-ukrajinki-50668563.html",
-   "photo": "data/news/6eddb978ac9b.jpg",
    "date": "2026-12-16"
   },
   {
@@ -23,11 +23,11 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Каратисти з Дніпра здобули шість нагород на європейських змаганнях",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/dnipro/1466011-karatisti-z-dnipra-zdobuli-sist-nagorod-na-evropejskih-zmagannah/",
-   "photo": "data/news/816690a61e6b.jpg",
-   "date": "2026-12-16"
+   "title": "«Щоб не застрелили мисливці»: на Чернігівщині бабуся врятувала дику козулю, яка приходить до неї щовечора",
+   "source": "ТСН",
+   "link": "https://tsn.ua/ukrayina/shchob-ne-zastrelyly-myslyvtsi-na-chernihivshchyni-babusia-vriatuvala-dyku-kozuliu-iaka-prykhodyt-do-neyi-shchovechora-3244755.html",
+   "photo": "data/news/2c1b0be086a3.jpg",
+   "date": "2026-12-15"
   }
  ]
 }

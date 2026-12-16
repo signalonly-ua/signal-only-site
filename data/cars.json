@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:42:51+00:00",
+ "updated": "2026-12-16T13:42:52+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -34,17 +34,17 @@
    ]
   },
   {
-   "title": "Audi Q8",
-   "year": 2021,
-   "price_usd": 41900,
+   "title": "Porsche Panamera",
+   "year": 2019,
+   "price_usd": 36000,
    "city": "Київ",
-   "pct": 25,
-   "market_usd": 55850,
-   "why": "на 25% дешевше за схожі (≈ $55 850)",
-   "link": "https://t.me/imperiya_auto/95637",
-   "photo": "data/cars/12407.jpg",
+   "pct": 26,
+   "market_usd": 48650,
+   "why": "на 26% дешевше за схожі (≈ $48 650)",
+   "link": "https://t.me/kievavto2/151336",
+   "photo": "data/cars/13034.jpg",
    "photos": [
-    "data/cars/12407.jpg"
+    "data/cars/13034.jpg"
    ]
   },
   {
@@ -62,6 +62,20 @@
    ]
   },
   {
+   "title": "Nissan Qashqai",
+   "year": 2017,
+   "price_usd": 11031,
+   "city": "Київ",
+   "pct": 24,
+   "market_usd": 14500,
+   "why": "на 24% дешевше за схожі (≈ $14 500)",
+   "link": "https://t.me/vidiautomarket/3121",
+   "photo": "data/cars/13004.jpg",
+   "photos": [
+    "data/cars/13004.jpg"
+   ]
+  },
+  {
    "title": "Suzuki Grand Vitara",
    "year": 2007,
    "price_usd": 5000,
@@ -76,17 +90,45 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2020,
-   "price_usd": 13200,
+   "title": "Nissan Rogue",
+   "year": 2014,
+   "price_usd": 9600,
    "city": "Київ",
-   "pct": 16,
-   "market_usd": 15700,
-   "why": "на 16% дешевше за схожі (≈ $15 700)",
-   "link": "https://t.me/KievavtoSale/18729",
-   "photo": "data/cars/12432.jpg",
+   "pct": 19,
+   "market_usd": 11850,
+   "why": "на 19% дешевше за схожі (≈ $11 850)",
+   "link": "https://t.me/KievavtoSale/18775",
+   "photo": "data/cars/13018.jpg",
    "photos": [
-    "data/cars/12432.jpg"
+    "data/cars/13018.jpg"
+   ]
+  },
+  {
+   "title": "MINI Cooper",
+   "year": 2013,
+   "price_usd": 8990,
+   "city": "Київ",
+   "pct": 18,
+   "market_usd": 10950,
+   "why": "на 18% дешевше за схожі (≈ $10 950)",
+   "link": "https://t.me/autofocus_ua_tg/74584",
+   "photo": "data/cars/13026.jpg",
+   "photos": [
+    "data/cars/13026.jpg"
+   ]
+  },
+  {
+   "title": "BMW X5",
+   "year": 2014,
+   "price_usd": 17000,
+   "city": "Київ",
+   "pct": 17,
+   "market_usd": 20500,
+   "why": "на 17% дешевше за схожі (≈ $20 500)",
+   "link": "https://t.me/kievavto2/151326",
+   "photo": "data/cars/13021.jpg",
+   "photos": [
+    "data/cars/13021.jpg"
    ]
   },
   {
@@ -101,6 +143,20 @@
    "photo": "data/cars/12859.jpg",
    "photos": [
     "data/cars/12859.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Avensis",
+   "year": 2007,
+   "price_usd": 3100,
+   "city": "",
+   "pct": 52,
+   "market_usd": 6450,
+   "why": "на 52% дешевше за схожі (≈ $6 450)",
+   "link": "https://t.me/autobazarivanofrankivsk/43866",
+   "photo": "data/cars/12994.jpg",
+   "photos": [
+    "data/cars/12994.jpg"
    ]
   },
   {
@@ -163,37 +219,31 @@
    ]
   },
   {
-   "title": "BMW 3 Series",
-   "year": 2003,
-   "price_usd": 3100,
-   "city": "",
-   "pct": 35,
-   "market_usd": 4750,
-   "why": "на 35% дешевше за схожі (≈ $4 750)",
-   "link": "https://t.me/autobazarchernihivua/36135",
-   "photo": "data/cars/12424.jpg",
+   "title": "Honda Accord",
+   "year": 2008,
+   "price_usd": 5500,
+   "city": "Запоріжжя",
+   "pct": 39,
+   "market_usd": 9000,
+   "why": "на 39% дешевше за схожі (≈ $9 000)",
+   "link": "https://t.me/avto1_zp/19252",
+   "photo": "data/cars/12999.jpg",
    "photos": [
-    "data/cars/12424.jpg",
-    "data/cars/12424_2.jpg",
-    "data/cars/12424_3.jpg",
-    "data/cars/12424_4.jpg"
+    "data/cars/12999.jpg"
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2015,
-   "price_usd": 7900,
-   "city": "Луцьк",
-   "pct": 31,
-   "market_usd": 11450,
-   "why": "на 31% дешевше за схожі (≈ $11 450)",
-   "link": "https://t.me/lutsk_autobazar/33318",
-   "photo": "data/cars/12396.jpg",
+   "title": "Hyundai Accent",
+   "year": 2012,
+   "price_usd": 4400,
+   "city": "Івано-Франківськ",
+   "pct": 32,
+   "market_usd": 6450,
+   "why": "на 32% дешевше за схожі (≈ $6 450)",
+   "link": "https://t.me/prodazhavtoif/13335",
+   "photo": "data/cars/13016.jpg",
    "photos": [
-    "data/cars/12396.jpg",
-    "data/cars/12396_2.jpg",
-    "data/cars/12396_3.jpg",
-    "data/cars/12396_4.jpg"
+    "data/cars/13016.jpg"
    ]
   },
   {
@@ -259,17 +309,17 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2009,
-   "price_usd": 4600,
+   "title": "BMW 5 Series",
+   "year": 2018,
+   "price_usd": 19500,
    "city": "",
    "pct": 28,
-   "market_usd": 6400,
-   "why": "на 28% дешевше за схожі (≈ $6 400)",
-   "link": "https://t.me/robota_in_lutsk/27936",
-   "photo": "data/cars/12428.jpg",
+   "market_usd": 27100,
+   "why": "на 28% дешевше за схожі (≈ $27 100)",
+   "link": "https://t.me/kievavto2/151317",
+   "photo": "data/cars/13006.jpg",
    "photos": [
-    "data/cars/12428.jpg"
+    "data/cars/13006.jpg"
    ]
   },
   {
@@ -285,18 +335,6 @@
    "photos": [
     "data/cars/12944.jpg"
    ]
-  },
-  {
-   "title": "Mercedes-Benz GLS-Class",
-   "year": 2020,
-   "price_usd": 45000,
-   "city": "",
-   "pct": 25,
-   "market_usd": 60000,
-   "why": "на 25% дешевше за схожі (≈ $60 000)",
-   "link": "https://t.me/kievavto2/151020",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "Hyundai Santa FE",
@@ -411,6 +449,18 @@
    ]
   },
   {
+   "title": "Mercedes-Benz C-Class",
+   "year": 2016,
+   "price_usd": 13030,
+   "city": "Харків",
+   "pct": 23,
+   "market_usd": 16900,
+   "why": "на 23% дешевше за схожі (≈ $16 900)",
+   "link": "https://t.me/autoparkua4/85504",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Land Rover Range Rover",
    "year": 2018,
    "price_usd": 35000,
@@ -453,18 +503,16 @@
    ]
   },
   {
-   "title": "Ford Fusion",
-   "year": 2020,
-   "price_usd": 10300,
-   "city": "",
-   "pct": 20,
-   "market_usd": 12900,
-   "why": "на 20% дешевше за схожі (≈ $12 900)",
-   "link": "https://t.me/Avto_Odesa/32538",
-   "photo": "data/cars/12411.jpg",
-   "photos": [
-    "data/cars/12411.jpg"
-   ]
+   "title": "Opel Astra",
+   "year": 2006,
+   "price_usd": 3490,
+   "city": "Львів",
+   "pct": 21,
+   "market_usd": 4400,
+   "why": "на 21% дешевше за схожі (≈ $4 400)",
+   "link": "https://t.me/autoparkua4/85507",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "Mazda CX-5",
@@ -509,73 +557,17 @@
    ]
   },
   {
-   "title": "Opel Astra",
-   "year": 2011,
-   "price_usd": 4600,
-   "city": "",
-   "pct": 19,
-   "market_usd": 5700,
-   "why": "на 19% дешевше за схожі (≈ $5 700)",
-   "link": "https://t.me/autobazar_kharkiv/45539",
-   "photo": "data/cars/12403.jpg",
-   "photos": [
-    "data/cars/12403.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q8",
-   "year": 2019,
-   "price_usd": 37750,
-   "city": "Кривий Ріг",
-   "pct": 19,
-   "market_usd": 46600,
-   "why": "на 19% дешевше за схожі (≈ $46 600)",
-   "link": "https://t.me/vechirnii20/22948",
-   "photo": "data/cars/12439.jpg",
-   "photos": [
-    "data/cars/12439.jpg"
-   ]
-  },
-  {
-   "title": "Toyota RAV4",
-   "year": 2019,
-   "price_usd": 21500,
-   "city": "Львів",
-   "pct": 19,
-   "market_usd": 26550,
-   "why": "на 19% дешевше за схожі (≈ $26 550)",
-   "link": "https://t.me/GoldCarsLviv/39091",
-   "photo": "data/cars/12504.jpg",
-   "photos": [
-    "data/cars/12504.jpg"
-   ]
-  },
-  {
-   "title": "Nissan Navara",
+   "title": "Skoda Octavia",
    "year": 2006,
-   "price_usd": 5000,
-   "city": "Миколаїв",
-   "pct": 19,
-   "market_usd": 6150,
-   "why": "на 19% дешевше за схожі (≈ $6 150)",
-   "link": "https://t.me/avtobazar_group/228911",
-   "photo": "data/cars/12571.jpg",
+   "price_usd": 3600,
+   "city": "Запоріжжя",
+   "pct": 20,
+   "market_usd": 4500,
+   "why": "на 20% дешевше за схожі (≈ $4 500)",
+   "link": "https://t.me/avto1_zp/19264",
+   "photo": "data/cars/13027.jpg",
    "photos": [
-    "data/cars/12571.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Tiguan",
-   "year": 2014,
-   "price_usd": 10900,
-   "city": "Львів",
-   "pct": 19,
-   "market_usd": 13450,
-   "why": "на 19% дешевше за схожі (≈ $13 450)",
-   "link": "https://t.me/GoldCarsLviv/39152",
-   "photo": "data/cars/12717.jpg",
-   "photos": [
-    "data/cars/12717.jpg"
+    "data/cars/13027.jpg"
    ]
   }
  ]
