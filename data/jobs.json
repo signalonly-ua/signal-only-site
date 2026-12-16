@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-16T19:10:30+00:00",
+ "updated": "2026-12-16T21:10:30+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Вантажник",
+   "city": "Київ",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2026-12-16T19:44:35+00:00",
+   "link": "https://t.me/rabota_kieve01/829800"
+  },
+  {
+   "position": "Вантажник",
+   "city": "",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2026-12-16T19:38:56+00:00",
+   "link": "https://t.me/erobota_kyiv/204807"
+  },
+  {
+   "position": "Касир",
+   "city": "Вінниця",
+   "district": "",
+   "salary": "від 12 000 грн",
+   "employment": "",
+   "date": "2026-12-16T19:33:17+00:00",
+   "link": "https://t.me/vinnitsa_rabota_vakansii/8174"
+  },
+  {
+   "position": "Охоронник",
+   "city": "Полтава",
+   "district": "",
+   "salary": "від 25 000 грн",
+   "employment": "",
+   "date": "2026-12-16T19:30:24+00:00",
+   "link": "https://t.me/rabota_robotaq_vakansiiq/6662"
+  },
+  {
+   "position": "Офіціант",
+   "city": "Луцьк",
+   "district": "",
+   "salary": "від 22 000 грн",
+   "employment": "Стажування",
+   "date": "2026-12-16T19:30:24+00:00",
+   "link": "https://t.me/lutsk_vakansii_podrabotka/6991"
+  },
+  {
+   "position": "Автомийник",
+   "city": "Хмельницький",
+   "district": "",
+   "salary": "від 20 000 грн",
+   "employment": "",
+   "date": "2026-12-16T19:30:24+00:00",
+   "link": "https://t.me/khmelnitskiyq_rabota_podrabotka/7183"
+  },
+  {
+   "position": "Кухар, Посудомийник, Вантажник",
+   "city": "Київ",
+   "district": "Оболонський р-н",
+   "salary": "1 512 грн/зміна",
+   "employment": "",
+   "date": "2026-12-16T19:16:14+00:00",
+   "link": "https://t.me/podrabotka_kiev/2108670"
+  },
   {
    "position": "Різноробочий",
    "city": "Київ",
@@ -118,69 +181,6 @@
    "employment": "Позмінно (1/3)",
    "date": "2026-12-16T17:30:44+00:00",
    "link": "https://t.me/v_odesse7/736682"
-  },
-  {
-   "position": "Комплектувальник",
-   "city": "Хмельницький",
-   "district": "",
-   "salary": "",
-   "employment": "",
-   "date": "2026-12-16T17:30:44+00:00",
-   "link": "https://t.me/khmelnitskiyq_rabota_podrabotka/7182"
-  },
-  {
-   "position": "HR-менеджер",
-   "city": "Львів",
-   "district": "",
-   "salary": "від 42 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-16T17:24:57+00:00",
-   "link": "https://t.me/workua_lviv/86714"
-  },
-  {
-   "position": "Офіс-менеджер",
-   "city": "Чернівці",
-   "district": "",
-   "salary": "від 25 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-16T17:24:56+00:00",
-   "link": "https://t.me/workua_ivanofrankivsk/71323"
-  },
-  {
-   "position": "Водій",
-   "city": "Тернопіль",
-   "district": "",
-   "salary": "від 32 000 грн",
-   "employment": "",
-   "date": "2026-12-16T17:24:56+00:00",
-   "link": "https://t.me/ternopol_rabota_vakansii/7379"
-  },
-  {
-   "position": "Прибиральник, Посудомийник",
-   "city": "Вінниця",
-   "district": "",
-   "salary": "від 18 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-16T17:13:17+00:00",
-   "link": "https://t.me/workua_vinnytsya/72366"
-  },
-  {
-   "position": "HR-менеджер",
-   "city": "Миколаїв",
-   "district": "",
-   "salary": "",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-16T17:13:17+00:00",
-   "link": "https://t.me/workua_mykolaiv/53761"
-  },
-  {
-   "position": "Помічник керівника",
-   "city": "Дніпро",
-   "district": "",
-   "salary": "",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-16T17:13:17+00:00",
-   "link": "https://t.me/workua_dnipro/84912"
   }
  ]
 }
