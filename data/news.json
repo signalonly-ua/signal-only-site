@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T09:37:23+00:00",
+ "updated": "2026-12-16T10:37:24+00:00",
  "news": [
+  {
+   "title": "Ольга Фреймут відвідала різдвяний бал у Лондоні і показалася у «щасливій» сукні, якій 14 років",
+   "source": "NV",
+   "link": "https://life.nv.ua/ukr/znamenitosti/olga-freymut-u-svojiy-shchasliviy-sukni-vidvidala-rizdvyaniy-bal-u-londoni-foto-50668518.html",
+   "photo": "data/news/ad4a34e3186c.jpg",
+   "date": "2026-12-16"
+  },
   {
    "title": "Кома через цукровий діабет: у Львові врятували 14-річну тернополянку",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/ukrayina/shchob-ne-zastrelyly-myslyvtsi-na-chernihivshchyni-babusia-vriatuvala-dyku-kozuliu-iaka-prykhodyt-do-neyi-shchovechora-3244755.html",
    "photo": "data/news/2c1b0be086a3.jpg",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Музею на Хмельниччині передали старовинний годинник, врятований з пограбованого палацу",
-   "source": "Укрінформ: культура",
-   "link": "https://www.ukrinform.ua/rubric-culture/4195303-muzeu-na-hmelniccini-peredali-starovinnij-godinnik-vratovanij-z-pograbovanogo-palacu.html",
-   "photo": "data/news/8b836b597bd0.jpg",
    "date": "2026-12-15"
   }
  ]
