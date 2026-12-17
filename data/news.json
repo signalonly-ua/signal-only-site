@@ -1,25 +1,32 @@
 {
- "updated": "2026-12-17T07:37:38+00:00",
+ "updated": "2026-12-17T08:37:22+00:00",
  "news": [
+  {
+   "title": "Названо 4 знаки зодіаку, які будуть найбільш успішними 2027 року: хто ці щасливці",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/nazvano-4-znaky-zodiaku-iaki-budut-naybilsh-uspishnymy-2027-roku-khto-tsi-shchaslyvtsi-3246107.html",
+   "photo": "data/news/f82f473562bb.jpg",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Тіна Кароль отримала особливу нагороду від командира бригади \"АХІЛЛЕС\"",
+   "source": "РБК-Україна",
+   "link": "https://wave.rbc.ua/rus/stars/tina-karol-otrimala-osoblivu-nagorodu-vid-1797493910.html",
+   "photo": "data/news/e4a138e30ef5.jpg",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Провів під завалами майже добу: в якому стані врятований чоловік у Харкові",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/kharkiv/1466555-proviv-pid-zavalami-majze-dobu-v-akomu-stani-vratovanij-colovik-u-harkovi/",
+   "photo": "data/news/d8a397dd9412.jpg",
+   "date": "2026-12-17"
+  },
   {
    "title": "Астролог Аусте Грігутіс назвала щасливчиків 2027 року: серед них Овен, Лев і Діва",
    "source": "РБК-Україна",
    "link": "https://styler.rbc.ua/rus/horoscopes/astrolog-auste-grigutis-nazvala-shchaslivchikiv-1797416715.html",
    "photo": "data/news/069bbb744d24.jpg",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Як прикрасити ялинку, щоб наступний рік був щасливим: несподівані народні прикмети",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/iak-prykrasyty-ialynku-shchob-nastupnyy-rik-buv-shchaslyvym-nespodivani-narodni-prykmety-3245791.html",
-   "photo": "data/news/92bda2e2e45f.jpg",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Кінорежисер Ґас Ван Сент отримає почесну нагороду Берлінале",
-   "source": "Укрінформ: культура",
-   "link": "https://www.ukrinform.ua/rubric-culture/4196006-kinoreziser-gas-van-sent-otrimae-pocesnu-nagorodu-berlinale.html",
-   "photo": "data/news/60f458a79e3a.jpg",
    "date": "2026-12-16"
   }
  ]
