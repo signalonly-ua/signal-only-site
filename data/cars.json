@@ -1,24 +1,7 @@
 {
- "updated": "2026-12-17T09:42:55+00:00",
+ "updated": "2026-12-17T13:42:56+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "Mercedes-Benz E-Class",
-   "year": 2020,
-   "price_usd": 28000,
-   "city": "Київ",
-   "pct": 33,
-   "market_usd": 41800,
-   "why": "на 33% дешевше за схожі (≈ $41 800)",
-   "link": "https://t.me/imperiya_auto/95697",
-   "photo": "data/cars/12592.jpg",
-   "photos": [
-    "data/cars/12592.jpg",
-    "data/cars/12592_2.jpg",
-    "data/cars/12592_3.jpg",
-    "data/cars/12592_4.jpg"
-   ]
-  },
   {
    "title": "Toyota RAV4",
    "year": 2020,
@@ -31,20 +14,6 @@
    "photo": "data/cars/13060.jpg",
    "photos": [
     "data/cars/13060.jpg"
-   ]
-  },
-  {
-   "title": "Honda CR-V",
-   "year": 2014,
-   "price_usd": 11000,
-   "city": "Київ",
-   "pct": 26,
-   "market_usd": 14850,
-   "why": "на 26% дешевше за схожі (≈ $14 850)",
-   "link": "https://t.me/KievavtoSale/18748",
-   "photo": "data/cars/12589.jpg",
-   "photos": [
-    "data/cars/12589.jpg"
    ]
   },
   {
@@ -101,6 +70,20 @@
    "photo": "data/cars/12971.jpg",
    "photos": [
     "data/cars/12971.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2011,
+   "price_usd": 9300,
+   "city": "Біла Церква",
+   "pct": 22,
+   "market_usd": 11900,
+   "why": "на 22% дешевше за схожі (≈ $11 900)",
+   "link": "https://t.me/imperiya_auto_bila_ts/12335",
+   "photo": "data/cars/13259.jpg",
+   "photos": [
+    "data/cars/13259.jpg"
    ]
   },
   {
@@ -174,37 +157,6 @@
    ]
   },
   {
-   "title": "BMW X5",
-   "year": 2020,
-   "price_usd": 24600,
-   "city": "",
-   "pct": 49,
-   "market_usd": 48250,
-   "why": "на 49% дешевше за схожі (≈ $48 250)",
-   "link": "https://t.me/lubeavtopoltava/29400",
-   "photo": "data/cars/12588.jpg",
-   "photos": [
-    "data/cars/12588.jpg",
-    "data/cars/12588_2.jpg",
-    "data/cars/12588_3.jpg",
-    "data/cars/12588_4.jpg"
-   ]
-  },
-  {
-   "title": "Hyundai Sonata",
-   "year": 2016,
-   "price_usd": 5500,
-   "city": "",
-   "pct": 48,
-   "market_usd": 10600,
-   "why": "на 48% дешевше за схожі (≈ $10 600)",
-   "link": "https://t.me/avtobazar_group/228962",
-   "photo": "data/cars/12613.jpg",
-   "photos": [
-    "data/cars/12613.jpg"
-   ]
-  },
-  {
    "title": "Mitsubishi Lancer",
    "year": 2006,
    "price_usd": 2500,
@@ -216,6 +168,20 @@
    "photo": "data/cars/12664.jpg",
    "photos": [
     "data/cars/12664.jpg"
+   ]
+  },
+  {
+   "title": "Hyundai Sonata",
+   "year": 2013,
+   "price_usd": 4000,
+   "city": "",
+   "pct": 46,
+   "market_usd": 7400,
+   "why": "на 46% дешевше за схожі (≈ $7 400)",
+   "link": "https://t.me/ua_autobazar/80050",
+   "photo": "data/cars/13250.jpg",
+   "photos": [
+    "data/cars/13250.jpg"
    ]
   },
   {
@@ -250,6 +216,23 @@
    ]
   },
   {
+   "title": "BMW X5",
+   "year": 2014,
+   "price_usd": 13000,
+   "city": "Рівне",
+   "pct": 36,
+   "market_usd": 20300,
+   "why": "на 36% дешевше за схожі (≈ $20 300)",
+   "link": "https://t.me/kievavto2/151428",
+   "photo": "data/cars/13227.jpg",
+   "photos": [
+    "data/cars/13227.jpg",
+    "data/cars/13227_2.jpg",
+    "data/cars/13227_3.jpg",
+    "data/cars/13227_4.jpg"
+   ]
+  },
+  {
    "title": "Hyundai Accent",
    "year": 2012,
    "price_usd": 4400,
@@ -261,6 +244,23 @@
    "photo": "data/cars/13016.jpg",
    "photos": [
     "data/cars/13016.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Tiguan",
+   "year": 2013,
+   "price_usd": 7700,
+   "city": "",
+   "pct": 32,
+   "market_usd": 11300,
+   "why": "на 32% дешевше за схожі (≈ $11 300)",
+   "link": "https://t.me/KievavtoSale/18789",
+   "photo": "data/cars/13215.jpg",
+   "photos": [
+    "data/cars/13215.jpg",
+    "data/cars/13215_2.jpg",
+    "data/cars/13215_3.jpg",
+    "data/cars/13215_4.jpg"
    ]
   },
   {
@@ -396,48 +396,6 @@
    ]
   },
   {
-   "title": "Hyundai Elantra",
-   "year": 2017,
-   "price_usd": 9300,
-   "city": "",
-   "pct": 24,
-   "market_usd": 12250,
-   "why": "на 24% дешевше за схожі (≈ $12 250)",
-   "link": "https://t.me/autobazarkropyvnytskyiua/36666",
-   "photo": "data/cars/12565.jpg",
-   "photos": [
-    "data/cars/12565.jpg"
-   ]
-  },
-  {
-   "title": "Tesla Model 3",
-   "year": 2019,
-   "price_usd": 12500,
-   "city": "Запоріжжя",
-   "pct": 24,
-   "market_usd": 16450,
-   "why": "на 24% дешевше за схожі (≈ $16 450)",
-   "link": "https://t.me/avto1_zp/19149",
-   "photo": "data/cars/12611.jpg",
-   "photos": [
-    "data/cars/12611.jpg"
-   ]
-  },
-  {
-   "title": "BMW X3",
-   "year": 2014,
-   "price_usd": 11000,
-   "city": "Харків",
-   "pct": 24,
-   "market_usd": 14450,
-   "why": "на 24% дешевше за схожі (≈ $14 450)",
-   "link": "https://t.me/KievavtoSale/18755",
-   "photo": "data/cars/12617.jpg",
-   "photos": [
-    "data/cars/12617.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Golf",
    "year": 2003,
    "price_usd": 3000,
@@ -506,6 +464,20 @@
    "photos": []
   },
   {
+   "title": "Skoda Fabia",
+   "year": 2008,
+   "price_usd": 3900,
+   "city": "Львів",
+   "pct": 23,
+   "market_usd": 5050,
+   "why": "на 23% дешевше за схожі (≈ $5 050)",
+   "link": "https://t.me/GoldCarsLviv/39301",
+   "photo": "data/cars/13224.jpg",
+   "photos": [
+    "data/cars/13224.jpg"
+   ]
+  },
+  {
    "title": "Mitsubishi Outlander",
    "year": 2017,
    "price_usd": 12500,
@@ -571,6 +543,34 @@
    "photo": "data/cars/12931.jpg",
    "photos": [
     "data/cars/12931.jpg"
+   ]
+  },
+  {
+   "title": "Skoda Octavia",
+   "year": 2006,
+   "price_usd": 3600,
+   "city": "Запоріжжя",
+   "pct": 20,
+   "market_usd": 4500,
+   "why": "на 20% дешевше за схожі (≈ $4 500)",
+   "link": "https://t.me/avto1_zp/19264",
+   "photo": "data/cars/13027.jpg",
+   "photos": [
+    "data/cars/13027.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2012,
+   "price_usd": 7600,
+   "city": "Запоріжжя",
+   "pct": 20,
+   "market_usd": 9500,
+   "why": "на 20% дешевше за схожі (≈ $9 500)",
+   "link": "https://t.me/avtobazar_group/230200",
+   "photo": "data/cars/13113.jpg",
+   "photos": [
+    "data/cars/13113.jpg"
    ]
   }
  ]
