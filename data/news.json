@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-17T15:37:23+00:00",
+ "updated": "2026-12-17T16:37:24+00:00",
  "news": [
+  {
+   "title": "Тренер італійського гранда отримав нагороду імені Луческу, випередивши його сина",
+   "source": "NV",
+   "link": "https://sport.nv.ua/ukr/football/kristian-kivu-stav-trenerom-roku-v-rumuniji-ta-otrimav-premiyu-luchesku-50669031.html",
+   "photo": "data/news/e5bf15202038.jpg",
+   "date": "2026-12-17"
+  },
   {
    "title": "На Волині врятували лосиху, яка потрапила у браконьєрську пастку",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "РБК-Україна",
    "link": "https://www.rbc.ua/rus/news/dtek-otrimav-dvi-nagorodi-epica-awards-2026-1797508132.html",
    "photo": "data/news/5ce640f5e3d5.jpg",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Названо 4 знаки зодіаку, які будуть найбільш успішними 2027 року: хто ці щасливці",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/nazvano-4-znaky-zodiaku-iaki-budut-naybilsh-uspishnymy-2027-roku-khto-tsi-shchaslyvtsi-3246107.html",
-   "photo": "data/news/f82f473562bb.jpg",
    "date": "2026-12-17"
   }
  ]
