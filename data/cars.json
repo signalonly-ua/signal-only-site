@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:42:56+00:00",
+ "updated": "2026-12-17T21:42:57+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -13,10 +13,7 @@
    "link": "https://t.me/avtobazar_group/230587",
    "photo": "data/cars/13313.jpg",
    "photos": [
-    "data/cars/13313.jpg",
-    "data/cars/13313_2.jpg",
-    "data/cars/13313_3.jpg",
-    "data/cars/13313_4.jpg"
+    "data/cars/13313.jpg"
    ]
   },
   {
@@ -198,6 +195,40 @@
    "link": "https://t.me/kupim_avto_dp/7000",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "BMW X5",
+   "year": 2015,
+   "price_usd": 12600,
+   "city": "",
+   "pct": 43,
+   "market_usd": 22100,
+   "why": "на 43% дешевше за схожі (≈ $22 100)",
+   "link": "https://t.me/ua_autobazar/80073",
+   "photo": "data/cars/13348.jpg",
+   "photos": [
+    "data/cars/13348.jpg",
+    "data/cars/13348_2.jpg",
+    "data/cars/13348_3.jpg",
+    "data/cars/13348_4.jpg"
+   ]
+  },
+  {
+   "title": "Audi A6",
+   "year": 2014,
+   "price_usd": 8600,
+   "city": "",
+   "pct": 43,
+   "market_usd": 15100,
+   "why": "на 43% дешевше за схожі (≈ $15 100)",
+   "link": "https://t.me/autobazardnepr/46327",
+   "photo": "data/cars/13355.jpg",
+   "photos": [
+    "data/cars/13355.jpg",
+    "data/cars/13355_2.jpg",
+    "data/cars/13355_3.jpg",
+    "data/cars/13355_4.jpg"
+   ]
   },
   {
    "title": "Honda Accord",
@@ -542,34 +573,6 @@
    "link": "https://t.me/autoparkua4/85507",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "BMW X6",
-   "year": 2024,
-   "price_usd": 74900,
-   "city": "Дніпро",
-   "pct": 21,
-   "market_usd": 94800,
-   "why": "на 21% дешевше за схожі (≈ $94 800)",
-   "link": "https://t.me/kievavto2/151356",
-   "photo": "data/cars/13076.jpg",
-   "photos": [
-    "data/cars/13076.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2017,
-   "price_usd": 36000,
-   "city": "Харків",
-   "pct": 20,
-   "market_usd": 45000,
-   "why": "на 20% дешевше за схожі (≈ $45 000)",
-   "link": "https://t.me/kievavto2/151263",
-   "photo": "data/cars/12931.jpg",
-   "photos": [
-    "data/cars/12931.jpg"
-   ]
   }
  ]
 }
