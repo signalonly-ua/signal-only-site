@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T10:37:23+00:00",
+ "updated": "2026-12-17T11:37:25+00:00",
  "news": [
+  {
+   "title": "У Львові врятували 53-річну жінку з важкими ускладненнями панкреатиту",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/lviv/1466666-u-lvovi-vratuvali-53-ricnu-zinku-z-vazkimi-uskladnennami-pankreatitu/",
+   "photo": "data/news/0a6cc13726d3.jpg",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Серед найкращих світу. Три українські виробники шоколаду отримали престижну нагороду",
+   "source": "NV",
+   "link": "https://nv.ua/ukr/food/eat/ukrajinskiy-shokolad-otrimav-nagorodi-academy-of-chocolate-2026-i-50668839.html",
+   "photo": "data/news/27872da7031a.jpg",
+   "date": "2026-12-17"
+  },
   {
    "title": "Названо 4 знаки зодіаку, які будуть найбільш успішними 2027 року: хто ці щасливці",
    "source": "ТСН",
@@ -14,20 +28,6 @@
    "link": "https://wave.rbc.ua/rus/stars/tina-karol-otrimala-osoblivu-nagorodu-vid-1797493910.html",
    "photo": "data/news/e4a138e30ef5.jpg",
    "date": "2026-12-17"
-  },
-  {
-   "title": "Провів під завалами майже добу: в якому стані врятований чоловік у Харкові",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/kharkiv/1466555-proviv-pid-zavalami-majze-dobu-v-akomu-stani-vratovanij-colovik-u-harkovi/",
-   "photo": "data/news/d8a397dd9412.jpg",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Астролог Аусте Грігутіс назвала щасливчиків 2027 року: серед них Овен, Лев і Діва",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/horoscopes/astrolog-auste-grigutis-nazvala-shchaslivchikiv-1797416715.html",
-   "photo": "data/news/069bbb744d24.jpg",
-   "date": "2026-12-16"
   }
  ]
 }
