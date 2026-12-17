@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T11:37:25+00:00",
+ "updated": "2026-12-17T12:37:23+00:00",
  "news": [
+  {
+   "title": "ДТЕК отримав дві нагороди Epica Awards 2026 за проєкти про стійкість української енергетики",
+   "source": "РБК-Україна",
+   "link": "https://www.rbc.ua/rus/news/dtek-otrimav-dvi-nagorodi-epica-awards-2026-1797508132.html",
+   "photo": "data/news/5ce640f5e3d5.jpg",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Історії Лукаса, Найди і Джо. Киян запрошують виконати різдвяні бажання тварин, врятованих із прифронтових міст",
+   "source": "NV",
+   "link": "https://nv.ua/ukr/socium/rizdvyani-podarunki-dlya-tvarin-vryatovanih-iz-prifrontovih-mist-yak-zdiysniti-jihni-bazhannya-50668910.html",
+   "photo": "data/news/879a4ae137ed.jpg",
+   "date": "2026-12-17"
+  },
   {
    "title": "У Львові врятували 53-річну жінку з важкими ускладненнями панкреатиту",
    "source": "Суспільне",
@@ -13,20 +27,6 @@
    "source": "NV",
    "link": "https://nv.ua/ukr/food/eat/ukrajinskiy-shokolad-otrimav-nagorodi-academy-of-chocolate-2026-i-50668839.html",
    "photo": "data/news/27872da7031a.jpg",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Названо 4 знаки зодіаку, які будуть найбільш успішними 2027 року: хто ці щасливці",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/nazvano-4-znaky-zodiaku-iaki-budut-naybilsh-uspishnymy-2027-roku-khto-tsi-shchaslyvtsi-3246107.html",
-   "photo": "data/news/f82f473562bb.jpg",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Тіна Кароль отримала особливу нагороду від командира бригади \"АХІЛЛЕС\"",
-   "source": "РБК-Україна",
-   "link": "https://wave.rbc.ua/rus/stars/tina-karol-otrimala-osoblivu-nagorodu-vid-1797493910.html",
-   "photo": "data/news/e4a138e30ef5.jpg",
    "date": "2026-12-17"
   }
  ]
