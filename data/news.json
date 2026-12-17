@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-17T14:37:24+00:00",
+ "updated": "2026-12-17T15:37:23+00:00",
  "news": [
+  {
+   "title": "На Волині врятували лосиху, яка потрапила у браконьєрську пастку",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/lutsk/1466847-na-volini-vratuvali-losihu-aka-potrapila-u-brakonersku-pastku/",
+   "photo": "data/news/a809cc4224b3.jpg",
+   "date": "2026-12-17"
+  },
   {
    "title": "В Одеському зоопарку народилося дитинча лами: що відомо про малюка",
    "source": "Суспільне",
@@ -13,13 +20,6 @@
    "source": "РБК-Україна",
    "link": "https://www.rbc.ua/rus/news/dtek-otrimav-dvi-nagorodi-epica-awards-2026-1797508132.html",
    "photo": "data/news/5ce640f5e3d5.jpg",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "У Львові врятували 53-річну жінку з важкими ускладненнями панкреатиту",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/lviv/1466666-u-lvovi-vratuvali-53-ricnu-zinku-z-vazkimi-uskladnennami-pankreatitu/",
-   "photo": "data/news/0a6cc13726d3.jpg",
    "date": "2026-12-17"
   },
   {
