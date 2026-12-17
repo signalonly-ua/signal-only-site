@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:42:54+00:00",
+ "updated": "2026-12-17T09:42:55+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -368,6 +368,20 @@
    ]
   },
   {
+   "title": "BMW 5 Series",
+   "year": 1989,
+   "price_usd": 2500,
+   "city": "",
+   "pct": 26,
+   "market_usd": 3400,
+   "why": "на 26% дешевше за схожі (≈ $3 400)",
+   "link": "https://t.me/autobazarchernihivua/36227",
+   "photo": "data/cars/13180.jpg",
+   "photos": [
+    "data/cars/13180.jpg"
+   ]
+  },
+  {
    "title": "Hyundai Santa FE",
    "year": 2023,
    "price_usd": 25000,
@@ -492,20 +506,6 @@
    "photos": []
   },
   {
-   "title": "Land Rover Range Rover",
-   "year": 2018,
-   "price_usd": 35000,
-   "city": "",
-   "pct": 22,
-   "market_usd": 44850,
-   "why": "на 22% дешевше за схожі (≈ $44 850)",
-   "link": "https://t.me/autobazarkhmelnytskyiua/37484",
-   "photo": "data/cars/12537.jpg",
-   "photos": [
-    "data/cars/12537.jpg"
-   ]
-  },
-  {
    "title": "Mitsubishi Outlander",
    "year": 2017,
    "price_usd": 12500,
@@ -517,20 +517,6 @@
    "photo": "data/cars/12637.jpg",
    "photos": [
     "data/cars/12637.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2015,
-   "price_usd": 17500,
-   "city": "",
-   "pct": 21,
-   "market_usd": 22150,
-   "why": "на 21% дешевше за схожі (≈ $22 150)",
-   "link": "https://t.me/OGAN_AUTO/12026",
-   "photo": "data/cars/12557.jpg",
-   "photos": [
-    "data/cars/12557.jpg"
    ]
   },
   {
@@ -571,6 +557,20 @@
    "photo": "data/cars/12633.jpg",
    "photos": [
     "data/cars/12633.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz S-Class",
+   "year": 2017,
+   "price_usd": 36000,
+   "city": "Харків",
+   "pct": 20,
+   "market_usd": 45000,
+   "why": "на 20% дешевше за схожі (≈ $45 000)",
+   "link": "https://t.me/kievavto2/151263",
+   "photo": "data/cars/12931.jpg",
+   "photos": [
+    "data/cars/12931.jpg"
    ]
   }
  ]
