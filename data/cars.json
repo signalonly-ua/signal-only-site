@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-18T09:42:58+00:00",
+ "updated": "2026-12-18T13:42:59+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
+  {
+   "title": "BMW 7 Series",
+   "year": 2022,
+   "price_usd": 45000,
+   "city": "Київ",
+   "pct": 59,
+   "market_usd": 109750,
+   "why": "на 59% дешевше за схожі (≈ $109 750)",
+   "link": "https://t.me/kievavto2/151535",
+   "photo": "data/cars/13439.jpg",
+   "photos": [
+    "data/cars/13439.jpg",
+    "data/cars/13439_2.jpg",
+    "data/cars/13439_3.jpg",
+    "data/cars/13439_4.jpg"
+   ]
+  },
   {
    "title": "Volkswagen Tiguan",
    "year": 2018,
@@ -115,6 +132,18 @@
    ]
   },
   {
+   "title": "Volkswagen Passat",
+   "year": 2015,
+   "price_usd": 9290,
+   "city": "Київ",
+   "pct": 19,
+   "market_usd": 11450,
+   "why": "на 19% дешевше за схожі (≈ $11 450)",
+   "link": "https://t.me/autoparkua4/85531",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "MINI Cooper",
    "year": 2013,
    "price_usd": 8990,
@@ -140,6 +169,20 @@
    "photo": "data/cars/13021.jpg",
    "photos": [
     "data/cars/13021.jpg"
+   ]
+  },
+  {
+   "title": "Mazda CX-5",
+   "year": 2021,
+   "price_usd": 18500,
+   "city": "Київ",
+   "pct": 17,
+   "market_usd": 22300,
+   "why": "на 17% дешевше за схожі (≈ $22 300)",
+   "link": "https://t.me/avtobazar_group/230931",
+   "photo": "data/cars/13455.jpg",
+   "photos": [
+    "data/cars/13455.jpg"
    ]
   },
   {
@@ -336,10 +379,7 @@
    "link": "https://t.me/KievavtoSale/18789",
    "photo": "data/cars/13215.jpg",
    "photos": [
-    "data/cars/13215.jpg",
-    "data/cars/13215_2.jpg",
-    "data/cars/13215_3.jpg",
-    "data/cars/13215_4.jpg"
+    "data/cars/13215.jpg"
    ]
   },
   {
@@ -410,6 +450,20 @@
    "photo": "data/cars/13319.jpg",
    "photos": [
     "data/cars/13319.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz EQS",
+   "year": 2022,
+   "price_usd": 42000,
+   "city": "",
+   "pct": 29,
+   "market_usd": 59150,
+   "why": "на 29% дешевше за схожі (≈ $59 150)",
+   "link": "https://t.me/kievavto2/151527",
+   "photo": "data/cars/13432.jpg",
+   "photos": [
+    "data/cars/13432.jpg"
    ]
   },
   {
@@ -497,18 +551,16 @@
    ]
   },
   {
-   "title": "Volkswagen Golf",
-   "year": 2003,
-   "price_usd": 3000,
-   "city": "Запоріжжя",
-   "pct": 24,
-   "market_usd": 3950,
-   "why": "на 24% дешевше за схожі (≈ $3 950)",
-   "link": "https://t.me/avto1_zp/19205",
-   "photo": "data/cars/12824.jpg",
-   "photos": [
-    "data/cars/12824.jpg"
-   ]
+   "title": "Toyota Avensis",
+   "year": 2007,
+   "price_usd": 4500,
+   "city": "Харків",
+   "pct": 26,
+   "market_usd": 6100,
+   "why": "на 26% дешевше за схожі (≈ $6 100)",
+   "link": "https://t.me/autoparkua4/85528",
+   "photo": "",
+   "photos": []
   },
   {
    "title": "Volkswagen Golf",
@@ -522,60 +574,6 @@
    "photo": "data/cars/12856.jpg",
    "photos": [
     "data/cars/12856.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Land Cruiser Prado",
-   "year": 2006,
-   "price_usd": 9900,
-   "city": "Івано-Франківськ",
-   "pct": 23,
-   "market_usd": 12850,
-   "why": "на 23% дешевше за схожі (≈ $12 850)",
-   "link": "https://t.me/prodazhavtoif/13317",
-   "photo": "data/cars/12927.jpg",
-   "photos": [
-    "data/cars/12927.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz C-Class",
-   "year": 2016,
-   "price_usd": 13030,
-   "city": "Харків",
-   "pct": 23,
-   "market_usd": 16900,
-   "why": "на 23% дешевше за схожі (≈ $16 900)",
-   "link": "https://t.me/autoparkua4/85504",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Skoda Fabia",
-   "year": 2008,
-   "price_usd": 3900,
-   "city": "Львів",
-   "pct": 23,
-   "market_usd": 5050,
-   "why": "на 23% дешевше за схожі (≈ $5 050)",
-   "link": "https://t.me/GoldCarsLviv/39301",
-   "photo": "data/cars/13224.jpg",
-   "photos": [
-    "data/cars/13224.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Jetta",
-   "year": 2018,
-   "price_usd": 10700,
-   "city": "",
-   "pct": 23,
-   "market_usd": 13900,
-   "why": "на 23% дешевше за схожі (≈ $13 900)",
-   "link": "https://t.me/autobazar_poltava_ua/45314",
-   "photo": "data/cars/13309.jpg",
-   "photos": [
-    "data/cars/13309.jpg"
    ]
   }
  ]
