@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-18T12:37:24+00:00",
+ "updated": "2026-12-18T13:37:24+00:00",
  "news": [
   {
-   "title": "Не Лос-Анджелес: Олімпіада-2028 стартує у місті, яке вперше в історії прийме Ігри",
-   "source": "NV",
-   "link": "https://sport.nv.ua/ukr/other-sport/olimpiada-2028-pershiy-match-vidbudetsya-u-nyu-yorku-10-lipnya-50669223.html",
-   "photo": "data/news/72df7f658b22.jpg",
+   "title": "Хмара відвідав підрозділи корпусу «Хартія» на Харківщині та нагородив військових",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-ato/4196750-hmara-vidvidav-pidrozdili-korpusu-hartia-na-harkivsini-ta-nagorodiv-vijskovih.html",
+   "photo": "data/news/40c940f2974a.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "6 щасливих звичок бабусь та дідусів, яких не вистачає сучасним людям",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/sekreti-shchastya-yaki-zvichki-mozhna-pereynyati-u-babus-i-didusiv-13595508.html",
+   "photo": "data/news/4200e9ffb305.jpg",
    "date": "2026-12-18"
   },
   {
@@ -21,13 +28,6 @@
    "link": "https://sport.rbc.ua/rus/othersport/olimpiada-2028-rozpochnetsya-los-andzhelesi-1797581483.html",
    "photo": "data/news/6aa621827e5b.jpg",
    "date": "2026-12-18"
-  },
-  {
-   "title": "ДТЕК отримав дві нагороди Epica Awards 2026 за проєкти про стійкість української енергетики",
-   "source": "РБК-Україна",
-   "link": "https://www.rbc.ua/rus/news/dtek-otrimav-dvi-nagorodi-epica-awards-2026-1797508132.html",
-   "photo": "data/news/5ce640f5e3d5.jpg",
-   "date": "2026-12-17"
   }
  ]
 }
