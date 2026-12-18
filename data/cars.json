@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:42:58+00:00",
+ "updated": "2026-12-18T09:42:58+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -171,6 +171,22 @@
    ]
   },
   {
+   "title": "Mercedes-Benz E-Class",
+   "year": 2008,
+   "price_usd": 4400,
+   "city": "",
+   "pct": 48,
+   "market_usd": 8450,
+   "why": "на 48% дешевше за схожі (≈ $8 450)",
+   "link": "https://t.me/autobazarchernivtsi/44284",
+   "photo": "data/cars/13402.jpg",
+   "photos": [
+    "data/cars/13402.jpg",
+    "data/cars/13402_2.jpg",
+    "data/cars/13402_3.jpg"
+   ]
+  },
+  {
    "title": "Hyundai Sonata",
    "year": 2013,
    "price_usd": 4000,
@@ -327,17 +343,17 @@
    ]
   },
   {
-   "title": "Toyota Land Cruiser",
-   "year": 2021,
-   "price_usd": 50000,
-   "city": "",
+   "title": "Mercedes-Benz Vito",
+   "year": 2012,
+   "price_usd": 9000,
+   "city": "Запоріжжя",
    "pct": 31,
-   "market_usd": 72450,
-   "why": "на 31% дешевше за схожі (≈ $72 450)",
-   "link": "https://t.me/kievavto2/151193",
-   "photo": "data/cars/12775.jpg",
+   "market_usd": 13050,
+   "why": "на 31% дешевше за схожі (≈ $13 050)",
+   "link": "https://t.me/avto1_zp/19367",
+   "photo": "data/cars/13389.jpg",
    "photos": [
-    "data/cars/12775.jpg"
+    "data/cars/13389.jpg"
    ]
   },
   {
@@ -411,6 +427,34 @@
    ]
   },
   {
+   "title": "BMW 5 Series",
+   "year": 2016,
+   "price_usd": 18000,
+   "city": "",
+   "pct": 28,
+   "market_usd": 25000,
+   "why": "на 28% дешевше за схожі (≈ $25 000)",
+   "link": "https://t.me/autobazarkropyvnytskyiua/36754",
+   "photo": "data/cars/13376.jpg",
+   "photos": [
+    "data/cars/13376.jpg"
+   ]
+  },
+  {
+   "title": "Peugeot 308",
+   "year": 2015,
+   "price_usd": 5999,
+   "city": "",
+   "pct": 28,
+   "market_usd": 8350,
+   "why": "на 28% дешевше за схожі (≈ $8 350)",
+   "link": "https://t.me/avtobazar_group/230804",
+   "photo": "data/cars/13401.jpg",
+   "photos": [
+    "data/cars/13401.jpg"
+   ]
+  },
+  {
    "title": "Skoda Kodiaq",
    "year": 2020,
    "price_usd": 19700,
@@ -481,20 +525,6 @@
    ]
   },
   {
-   "title": "Audi Q7",
-   "year": 2013,
-   "price_usd": 12300,
-   "city": "Вінниця",
-   "pct": 23,
-   "market_usd": 15950,
-   "why": "на 23% дешевше за схожі (≈ $15 950)",
-   "link": "https://t.me/sgaevskiy/28948",
-   "photo": "data/cars/12783.jpg",
-   "photos": [
-    "data/cars/12783.jpg"
-   ]
-  },
-  {
    "title": "Toyota Land Cruiser Prado",
    "year": 2006,
    "price_usd": 9900,
@@ -546,32 +576,6 @@
    "photo": "data/cars/13309.jpg",
    "photos": [
     "data/cars/13309.jpg"
-   ]
-  },
-  {
-   "title": "Opel Astra",
-   "year": 2006,
-   "price_usd": 3490,
-   "city": "Львів",
-   "pct": 21,
-   "market_usd": 4400,
-   "why": "на 21% дешевше за схожі (≈ $4 400)",
-   "link": "https://t.me/autoparkua4/85507",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "BMW X6",
-   "year": 2024,
-   "price_usd": 74900,
-   "city": "Дніпро",
-   "pct": 21,
-   "market_usd": 94800,
-   "why": "на 21% дешевше за схожі (≈ $94 800)",
-   "link": "https://t.me/kievavto2/151356",
-   "photo": "data/cars/13076.jpg",
-   "photos": [
-    "data/cars/13076.jpg"
    ]
   }
  ]
