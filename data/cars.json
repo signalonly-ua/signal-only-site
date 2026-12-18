@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:42:59+00:00",
+ "updated": "2026-12-18T17:43:00+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -17,6 +17,37 @@
     "data/cars/13439_2.jpg",
     "data/cars/13439_3.jpg",
     "data/cars/13439_4.jpg"
+   ]
+  },
+  {
+   "title": "BMW X5",
+   "year": 2018,
+   "price_usd": 24900,
+   "city": "Київ",
+   "pct": 36,
+   "market_usd": 38900,
+   "why": "на 36% дешевше за схожі (≈ $38 900)",
+   "link": "https://t.me/imperiya_auto/95947",
+   "photo": "data/cars/13484.jpg",
+   "photos": [
+    "data/cars/13484.jpg",
+    "data/cars/13484_2.jpg",
+    "data/cars/13484_3.jpg",
+    "data/cars/13484_4.jpg"
+   ]
+  },
+  {
+   "title": "Porsche Panamera",
+   "year": 2017,
+   "price_usd": 29500,
+   "city": "Київ",
+   "pct": 31,
+   "market_usd": 42750,
+   "why": "на 31% дешевше за схожі (≈ $42 750)",
+   "link": "https://t.me/imperiya_auto/95938",
+   "photo": "data/cars/13470.jpg",
+   "photos": [
+    "data/cars/13470.jpg"
    ]
   },
   {
@@ -59,20 +90,6 @@
    "photo": "data/cars/13034.jpg",
    "photos": [
     "data/cars/13034.jpg"
-   ]
-  },
-  {
-   "title": "Renault Megane",
-   "year": 2016,
-   "price_usd": 7490,
-   "city": "Київ",
-   "pct": 24,
-   "market_usd": 9850,
-   "why": "на 24% дешевше за схожі (≈ $9 850)",
-   "link": "https://t.me/autofocus_ua_tg/74478",
-   "photo": "data/cars/12861.jpg",
-   "photos": [
-    "data/cars/12861.jpg"
    ]
   },
   {
@@ -183,20 +200,6 @@
    "photo": "data/cars/13455.jpg",
    "photos": [
     "data/cars/13455.jpg"
-   ]
-  },
-  {
-   "title": "Ford EcoSport",
-   "year": 2018,
-   "price_usd": 10500,
-   "city": "Київ",
-   "pct": 15,
-   "market_usd": 12350,
-   "why": "на 15% дешевше за схожі (≈ $12 350)",
-   "link": "https://t.me/imperiya_auto/95774",
-   "photo": "data/cars/12859.jpg",
-   "photos": [
-    "data/cars/12859.jpg"
    ]
   },
   {
@@ -411,34 +414,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz EQS",
-   "year": 2022,
-   "price_usd": 45999,
-   "city": "Чернівці",
-   "pct": 29,
-   "market_usd": 64800,
-   "why": "на 29% дешевше за схожі (≈ $64 800)",
-   "link": "https://t.me/imperiya_auto/95783",
-   "photo": "data/cars/12898.jpg",
-   "photos": [
-    "data/cars/12898.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz E-Class",
-   "year": 2017,
-   "price_usd": 19300,
-   "city": "Ужгород",
-   "pct": 29,
-   "market_usd": 27200,
-   "why": "на 29% дешевше за схожі (≈ $27 200)",
-   "link": "https://t.me/avtobazar_group/229641",
-   "photo": "data/cars/12904.jpg",
-   "photos": [
-    "data/cars/12904.jpg"
-   ]
-  },
-  {
    "title": "BMW 3 Series",
    "year": 2000,
    "price_usd": 3000,
@@ -563,17 +538,41 @@
    "photos": []
   },
   {
-   "title": "Volkswagen Golf",
-   "year": 2007,
-   "price_usd": 4320,
+   "title": "Toyota Land Cruiser Prado",
+   "year": 2006,
+   "price_usd": 9900,
+   "city": "Івано-Франківськ",
+   "pct": 23,
+   "market_usd": 12850,
+   "why": "на 23% дешевше за схожі (≈ $12 850)",
+   "link": "https://t.me/prodazhavtoif/13317",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Mercedes-Benz C-Class",
+   "year": 2016,
+   "price_usd": 13030,
+   "city": "Харків",
+   "pct": 23,
+   "market_usd": 16900,
+   "why": "на 23% дешевше за схожі (≈ $16 900)",
+   "link": "https://t.me/autoparkua4/85504",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Skoda Fabia",
+   "year": 2008,
+   "price_usd": 3900,
    "city": "Львів",
-   "pct": 24,
-   "market_usd": 5700,
-   "why": "на 24% дешевше за схожі (≈ $5 700)",
-   "link": "https://t.me/avtobazar_group/229602",
-   "photo": "data/cars/12856.jpg",
+   "pct": 23,
+   "market_usd": 5050,
+   "why": "на 23% дешевше за схожі (≈ $5 050)",
+   "link": "https://t.me/GoldCarsLviv/39301",
+   "photo": "data/cars/13224.jpg",
    "photos": [
-    "data/cars/12856.jpg"
+    "data/cars/13224.jpg"
    ]
   }
  ]

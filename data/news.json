@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-18T17:37:23+00:00",
+ "updated": "2026-12-18T18:37:24+00:00",
  "news": [
+  {
+   "title": "Тернопільські борці здобули сім нагород на всеукраїнському турнірі",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/ternopil/1467412-ternopilski-borci-zdobuli-sim-nagorod-na-vseukrainskomu-turniri/",
+   "photo": "data/news/3e7e1ecc1215.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Китайський гороскоп на 19 грудня: астролог Гміттер назвала щасливчиків, які відпустять минуле",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/horoscopes/kitayskiy-goroskop-19-grudnya-astrolog-gmitter-1797588429.html",
+   "photo": "data/news/e04a13f45c8b.jpg",
+   "date": "2026-12-18"
+  },
   {
    "title": "У Чорногорії вперше в історії арештували чинного міністра",
    "source": "Європейська правда",
@@ -13,20 +27,6 @@
    "source": "УНІАН",
    "link": "https://www.unian.ua/lite/astrology/numerologiya-za-misyacem-narodzhennya-hto-chastishe-staye-biloyu-voronoyu-13595637.html",
    "photo": "data/news/75805b6fda2b.jpg",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Хмара відвідав підрозділи корпусу «Хартія» на Харківщині та нагородив військових",
-   "source": "Укрінформ: фронт",
-   "link": "https://www.ukrinform.ua/rubric-ato/4196750-hmara-vidvidav-pidrozdili-korpusu-hartia-na-harkivsini-ta-nagorodiv-vijskovih.html",
-   "photo": "data/news/40c940f2974a.jpg",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "6 щасливих звичок бабусь та дідусів, яких не вистачає сучасним людям",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/curiosities/sekreti-shchastya-yaki-zvichki-mozhna-pereynyati-u-babus-i-didusiv-13595508.html",
-   "photo": "data/news/4200e9ffb305.jpg",
    "date": "2026-12-18"
   }
  ]
