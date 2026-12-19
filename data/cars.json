@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:43:04+00:00",
+ "updated": "2026-12-19T21:43:04+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -331,20 +331,6 @@
    ]
   },
   {
-   "title": "BMW 3 Series",
-   "year": 2017,
-   "price_usd": 10800,
-   "city": "Луцьк",
-   "pct": 37,
-   "market_usd": 17150,
-   "why": "на 37% дешевше за схожі (≈ $17 150)",
-   "link": "https://t.me/PerekupiKievLive/4345",
-   "photo": "data/cars/13142.jpg",
-   "photos": [
-    "data/cars/13142.jpg"
-   ]
-  },
-  {
    "title": "BMW X5",
    "year": 2014,
    "price_usd": 13000,
@@ -577,6 +563,18 @@
    "photos": [
     "data/cars/13697.jpg"
    ]
+  },
+  {
+   "title": "Ford Focus",
+   "year": 2018,
+   "price_usd": 6400,
+   "city": "Львів",
+   "pct": 20,
+   "market_usd": 8000,
+   "why": "на 20% дешевше за схожі (≈ $8 000)",
+   "link": "https://t.me/GoldCarsLviv/39321",
+   "photo": "",
+   "photos": []
   }
  ]
 }
