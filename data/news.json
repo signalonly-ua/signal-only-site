@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-19T11:37:23+00:00",
+ "updated": "2026-12-19T12:37:23+00:00",
  "news": [
+  {
+   "title": "Отримав почесну нагороду. Сильвестр Сталлоне вийшов у світ з дружиною Дженніфер Флавін та їхніми трьома доньками",
+   "source": "NV",
+   "link": "https://life.nv.ua/ukr/znamenitosti/silvestr-stallone-z-yavivsya-na-publici-z-druzhinoyu-dzhennifer-flavin-i-troma-donkami-foto-50669510.html",
+   "photo": "data/news/c05943fee686.jpg",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Ідеальна фігура, щаслива родина й успішний бізнес: як чуже життя в соцмережах руйнує самооцінку",
+   "source": "РБК-Україна",
+   "link": "https://wave.rbc.ua/rus/wellness/ka-pogana-zvichka-pozbavlyae-vpevnenosti-1797153734.html",
+   "photo": "data/news/ddae407c027f.jpg",
+   "date": "2026-12-19"
+  },
   {
    "title": "Тернопільські борці здобули сім нагород на всеукраїнському турнірі",
    "source": "Суспільне",
@@ -13,20 +27,6 @@
    "source": "РБК-Україна",
    "link": "https://styler.rbc.ua/rus/horoscopes/kitayskiy-goroskop-19-grudnya-astrolog-gmitter-1797588429.html",
    "photo": "data/news/e04a13f45c8b.jpg",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Хмара відвідав підрозділи корпусу «Хартія» на Харківщині та нагородив військових",
-   "source": "Укрінформ: фронт",
-   "link": "https://www.ukrinform.ua/rubric-ato/4196750-hmara-vidvidav-pidrozdili-korpusu-hartia-na-harkivsini-ta-nagorodiv-vijskovih.html",
-   "photo": "data/news/40c940f2974a.jpg",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Олімпіада-2028 розпочнеться не в Лос-Анджелесі: яке місто вперше в історії прийме старт Ігор",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/othersport/olimpiada-2028-rozpochnetsya-los-andzhelesi-1797581483.html",
-   "photo": "data/news/6aa621827e5b.jpg",
    "date": "2026-12-18"
   }
  ]
