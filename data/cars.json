@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:43:03+00:00",
+ "updated": "2026-12-19T17:43:04+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -30,10 +30,7 @@
    "link": "https://t.me/imperiya_auto/95947",
    "photo": "data/cars/13484.jpg",
    "photos": [
-    "data/cars/13484.jpg",
-    "data/cars/13484_2.jpg",
-    "data/cars/13484_3.jpg",
-    "data/cars/13484_4.jpg"
+    "data/cars/13484.jpg"
    ]
   },
   {
@@ -76,20 +73,6 @@
    "photo": "data/cars/13543.jpg",
    "photos": [
     "data/cars/13543.jpg"
-   ]
-  },
-  {
-   "title": "Toyota RAV4",
-   "year": 2020,
-   "price_usd": 21990,
-   "city": "Київ",
-   "pct": 27,
-   "market_usd": 30100,
-   "why": "на 27% дешевше за схожі (≈ $30 100)",
-   "link": "https://t.me/autofocus_ua_tg/74604",
-   "photo": "data/cars/13060.jpg",
-   "photos": [
-    "data/cars/13060.jpg"
    ]
   },
   {
@@ -222,6 +205,18 @@
    ]
   },
   {
+   "title": "Ford Focus",
+   "year": 2013,
+   "price_usd": 3750,
+   "city": "",
+   "pct": 45,
+   "market_usd": 6800,
+   "why": "на 45% дешевше за схожі (≈ $6 800)",
+   "link": "https://t.me/kupim_avto_dp/7036",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Volkswagen Passat",
    "year": 2013,
    "price_usd": 5400,
@@ -285,6 +280,23 @@
    ]
   },
   {
+   "title": "Volkswagen Passat",
+   "year": 2006,
+   "price_usd": 2600,
+   "city": "",
+   "pct": 43,
+   "market_usd": 4550,
+   "why": "на 43% дешевше за схожі (≈ $4 550)",
+   "link": "https://t.me/autobazar_kharkiv/45727",
+   "photo": "data/cars/13664.jpg",
+   "photos": [
+    "data/cars/13664.jpg",
+    "data/cars/13664_2.jpg",
+    "data/cars/13664_3.jpg",
+    "data/cars/13664_4.jpg"
+   ]
+  },
+  {
    "title": "Audi A4",
    "year": 2019,
    "price_usd": 13100,
@@ -329,10 +341,7 @@
    "link": "https://t.me/PerekupiKievLive/4345",
    "photo": "data/cars/13142.jpg",
    "photos": [
-    "data/cars/13142.jpg",
-    "data/cars/13142_2.jpg",
-    "data/cars/13142_3.jpg",
-    "data/cars/13142_4.jpg"
+    "data/cars/13142.jpg"
    ]
   },
   {
@@ -476,20 +485,6 @@
    ]
   },
   {
-   "title": "Volkswagen Tiguan",
-   "year": 2014,
-   "price_usd": 10000,
-   "city": "Одеса",
-   "pct": 26,
-   "market_usd": 13500,
-   "why": "на 26% дешевше за схожі (≈ $13 500)",
-   "link": "https://t.me/avtobazar_ukraina/93958",
-   "photo": "data/cars/13050.jpg",
-   "photos": [
-    "data/cars/13050.jpg"
-   ]
-  },
-  {
    "title": "BMW 5 Series",
    "year": 1989,
    "price_usd": 2500,
@@ -570,16 +565,18 @@
    "photos": []
   },
   {
-   "title": "BMW X6",
-   "year": 2024,
-   "price_usd": 74900,
-   "city": "Дніпро",
-   "pct": 21,
-   "market_usd": 94800,
-   "why": "на 21% дешевше за схожі (≈ $94 800)",
-   "link": "https://t.me/kievavto2/151356",
-   "photo": "",
-   "photos": []
+   "title": "Nissan Note",
+   "year": 2018,
+   "price_usd": 9990,
+   "city": "",
+   "pct": 23,
+   "market_usd": 12950,
+   "why": "на 23% дешевше за схожі (≈ $12 950)",
+   "link": "https://t.me/autofocus_ua_tg/75054",
+   "photo": "data/cars/13697.jpg",
+   "photos": [
+    "data/cars/13697.jpg"
+   ]
   }
  ]
 }
