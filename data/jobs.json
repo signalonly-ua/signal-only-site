@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-19T19:10:29+00:00",
+ "updated": "2026-12-19T21:10:29+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Різноробочий",
+   "city": "Київ",
+   "district": "Деснянський р-н",
+   "salary": "",
+   "employment": "",
+   "date": "2026-12-19T20:40:57+00:00",
+   "link": "https://t.me/erobota_kyiv/205733"
+  },
+  {
+   "position": "Продавець-консультант",
+   "city": "Полтава",
+   "district": "",
+   "salary": "від 20 000 грн",
+   "employment": "",
+   "date": "2026-12-19T19:40:22+00:00",
+   "link": "https://t.me/rabota_robotaq_vakansiiq/6686"
+  },
+  {
+   "position": "Юрист",
+   "city": "Ужгород",
+   "district": "",
+   "salary": "від 50 000 грн",
+   "employment": "",
+   "date": "2026-12-19T19:37:41+00:00",
+   "link": "https://t.me/zaporozhe_robota_vakansii/7919"
+  },
+  {
+   "position": "Бухгалтер",
+   "city": "Хмельницький",
+   "district": "",
+   "salary": "від 40 000 грн",
+   "employment": "",
+   "date": "2026-12-19T19:35:00+00:00",
+   "link": "https://t.me/khmelnitskiyq_rabota_podrabotka/7207"
+  },
   {
    "position": "Кухар, Офіціант, Бармен",
    "city": "",
@@ -145,42 +181,6 @@
    "employment": "Неповна / підробіток",
    "date": "2026-12-19T16:12:40+00:00",
    "link": "https://t.me/workua_dnipro/85055"
-  },
-  {
-   "position": "Фармацевт",
-   "city": "Київ",
-   "district": "Дарницький р-н",
-   "salary": "",
-   "employment": "",
-   "date": "2026-12-19T16:07:03+00:00",
-   "link": "https://t.me/kiev_rabota_podrabotka/42640"
-  },
-  {
-   "position": "Комплектувальник",
-   "city": "Харків",
-   "district": "",
-   "salary": "від 29 100 грн",
-   "employment": "",
-   "date": "2026-12-19T16:07:03+00:00",
-   "link": "https://t.me/kharkov_robota_vakansiiq/43331"
-  },
-  {
-   "position": "Пакувальник",
-   "city": "Київ",
-   "district": "Печерський р-н",
-   "salary": "",
-   "employment": "Повна зайнятість (5/2)",
-   "date": "2026-12-19T16:04:10+00:00",
-   "link": "https://t.me/robota_rabota_kiev_kyiv/9099"
-  },
-  {
-   "position": "Охоронник",
-   "city": "Запоріжжя",
-   "district": "",
-   "salary": "від 8 000 грн",
-   "employment": "Повна зайнятість · Позмінно (1/3)",
-   "date": "2026-12-19T16:01:22+00:00",
-   "link": "https://t.me/workua_zaporizhzhya/66442"
   }
  ]
 }
