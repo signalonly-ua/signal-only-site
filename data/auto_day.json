@@ -102,5 +102,36 @@
     }
    ]
   }
+ },
+ "2026-12-22": {
+  "avatar_cars_20261222": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Mercedes-Benz E-Class · 1999",
+     "price": "$1 000",
+     "pct": 60,
+     "link": "https://t.me/autobazarkropyvnytskyiua/36794",
+     "photo": "data/cars/13615.jpg"
+    },
+    {
+     "place": 2,
+     "title": "BMW X5 · 2006",
+     "price": "$6 100",
+     "pct": 45,
+     "link": "https://t.me/autobazarchernihivua/36321",
+     "photo": "data/cars/13841.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Mercedes-Benz S-Class · 2020",
+     "price": "$45 000",
+     "pct": 31,
+     "link": "https://t.me/imperiya_auto/96031",
+     "photo": "data/cars/13752.jpg"
+    }
+   ]
+  }
  }
 }
