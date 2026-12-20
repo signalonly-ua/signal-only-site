@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:43:04+00:00",
+ "updated": "2026-12-20T09:43:05+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -129,6 +129,20 @@
    "photo": "data/cars/13614.jpg",
    "photos": [
     "data/cars/13614.jpg"
+   ]
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2017,
+   "price_usd": 19900,
+   "city": "Київ",
+   "pct": 21,
+   "market_usd": 25200,
+   "why": "на 21% дешевше за схожі (≈ $25 200)",
+   "link": "https://t.me/kievavto2/151717",
+   "photo": "data/cars/13725.jpg",
+   "photos": [
+    "data/cars/13725.jpg"
    ]
   },
   {
@@ -471,20 +485,6 @@
    ]
   },
   {
-   "title": "BMW 5 Series",
-   "year": 1989,
-   "price_usd": 2500,
-   "city": "",
-   "pct": 26,
-   "market_usd": 3400,
-   "why": "на 26% дешевше за схожі (≈ $3 400)",
-   "link": "https://t.me/autobazarchernihivua/36227",
-   "photo": "data/cars/13180.jpg",
-   "photos": [
-    "data/cars/13180.jpg"
-   ]
-  },
-  {
    "title": "Toyota Avensis",
    "year": 2007,
    "price_usd": 4500,
@@ -565,16 +565,18 @@
    ]
   },
   {
-   "title": "Ford Focus",
-   "year": 2018,
-   "price_usd": 6400,
-   "city": "Львів",
-   "pct": 20,
-   "market_usd": 8000,
-   "why": "на 20% дешевше за схожі (≈ $8 000)",
-   "link": "https://t.me/GoldCarsLviv/39321",
-   "photo": "",
-   "photos": []
+   "title": "Ford Mustang",
+   "year": 2014,
+   "price_usd": 9800,
+   "city": "Одеса",
+   "pct": 23,
+   "market_usd": 12750,
+   "why": "на 23% дешевше за схожі (≈ $12 750)",
+   "link": "https://t.me/auto_price_odesa/17554",
+   "photo": "data/cars/13745.jpg",
+   "photos": [
+    "data/cars/13745.jpg"
+   ]
   }
  ]
 }
