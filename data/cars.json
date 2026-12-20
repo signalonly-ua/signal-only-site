@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:43:06+00:00",
+ "updated": "2026-12-20T17:43:06+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -62,20 +62,6 @@
    "photo": "data/cars/13752.jpg",
    "photos": [
     "data/cars/13752.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Tiguan",
-   "year": 2018,
-   "price_usd": 12500,
-   "city": "Київ",
-   "pct": 29,
-   "market_usd": 17600,
-   "why": "на 29% дешевше за схожі (≈ $17 600)",
-   "link": "https://t.me/avtobazar_group/230587",
-   "photo": "data/cars/13313.jpg",
-   "photos": [
-    "data/cars/13313.jpg"
    ]
   },
   {
@@ -175,6 +161,18 @@
    ]
   },
   {
+   "title": "Volkswagen Passat",
+   "year": 2015,
+   "price_usd": 9500,
+   "city": "Київ",
+   "pct": 17,
+   "market_usd": 11450,
+   "why": "на 17% дешевше за схожі (≈ $11 450)",
+   "link": "https://t.me/autosellkyiv/67490",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Mercedes-Benz E-Class",
    "year": 1999,
    "price_usd": 1000,
@@ -220,16 +218,21 @@
    "photos": []
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2013,
-   "price_usd": 5400,
-   "city": "Дніпро",
-   "pct": 43,
-   "market_usd": 9450,
-   "why": "на 43% дешевше за схожі (≈ $9 450)",
-   "link": "https://t.me/kupim_avto_dp/7000",
-   "photo": "",
-   "photos": []
+   "title": "BMW X5",
+   "year": 2006,
+   "price_usd": 6100,
+   "city": "",
+   "pct": 45,
+   "market_usd": 11100,
+   "why": "на 45% дешевше за схожі (≈ $11 100)",
+   "link": "https://t.me/autobazarchernihivua/36321",
+   "photo": "data/cars/13841.jpg",
+   "photos": [
+    "data/cars/13841.jpg",
+    "data/cars/13841_2.jpg",
+    "data/cars/13841_3.jpg",
+    "data/cars/13841_4.jpg"
+   ]
   },
   {
    "title": "BMW X5",
@@ -334,20 +337,6 @@
    ]
   },
   {
-   "title": "BMW X5",
-   "year": 2024,
-   "price_usd": 58000,
-   "city": "Луцьк",
-   "pct": 33,
-   "market_usd": 86550,
-   "why": "на 33% дешевше за схожі (≈ $86 550)",
-   "link": "https://t.me/avto_lutsk1/8870",
-   "photo": "data/cars/13320.jpg",
-   "photos": [
-    "data/cars/13320.jpg"
-   ]
-  },
-  {
    "title": "Mercedes-Benz Vito",
    "year": 2012,
    "price_usd": 9000,
@@ -373,20 +362,6 @@
    "photo": "data/cars/13753.jpg",
    "photos": [
     "data/cars/13753.jpg"
-   ]
-  },
-  {
-   "title": "BMW 3 Series",
-   "year": 2000,
-   "price_usd": 3000,
-   "city": "",
-   "pct": 29,
-   "market_usd": 4250,
-   "why": "на 29% дешевше за схожі (≈ $4 250)",
-   "link": "https://t.me/autobazarchernihivua/36241",
-   "photo": "data/cars/13319.jpg",
-   "photos": [
-    "data/cars/13319.jpg"
    ]
   },
   {
@@ -472,20 +447,6 @@
    "photos": []
   },
   {
-   "title": "Volkswagen Jetta",
-   "year": 2018,
-   "price_usd": 10700,
-   "city": "",
-   "pct": 23,
-   "market_usd": 13900,
-   "why": "на 23% дешевше за схожі (≈ $13 900)",
-   "link": "https://t.me/autobazar_poltava_ua/45314",
-   "photo": "data/cars/13309.jpg",
-   "photos": [
-    "data/cars/13309.jpg"
-   ]
-  },
-  {
    "title": "Toyota Camry",
    "year": 2021,
    "price_usd": 22300,
@@ -540,18 +501,6 @@
    ]
   },
   {
-   "title": "Ford Focus",
-   "year": 2018,
-   "price_usd": 6400,
-   "city": "Львів",
-   "pct": 20,
-   "market_usd": 8000,
-   "why": "на 20% дешевше за схожі (≈ $8 000)",
-   "link": "https://t.me/GoldCarsLviv/39321",
-   "photo": "",
-   "photos": []
-  },
-  {
    "title": "Audi Q7",
    "year": 2017,
    "price_usd": 20000,
@@ -577,6 +526,58 @@
    "photo": "data/cars/13551.jpg",
    "photos": [
     "data/cars/13551.jpg"
+   ]
+  },
+  {
+   "title": "Audi Q7",
+   "year": 2014,
+   "price_usd": 13600,
+   "city": "Луцьк",
+   "pct": 20,
+   "market_usd": 17000,
+   "why": "на 20% дешевше за схожі (≈ $17 000)",
+   "link": "https://t.me/auto_ua777/25372",
+   "photo": "data/cars/13640.jpg",
+   "photos": [
+    "data/cars/13640.jpg"
+   ]
+  },
+  {
+   "title": "Audi A4",
+   "year": 2017,
+   "price_usd": 13300,
+   "city": "Івано-Франківськ",
+   "pct": 19,
+   "market_usd": 16400,
+   "why": "на 19% дешевше за схожі (≈ $16 400)",
+   "link": "https://t.me/prodazhavtoif/13409",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2018,
+   "price_usd": 21000,
+   "city": "Чернівці",
+   "pct": 19,
+   "market_usd": 25950,
+   "why": "на 19% дешевше за схожі (≈ $25 950)",
+   "link": "https://t.me/kievavto2/151568",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Audi A4",
+   "year": 2017,
+   "price_usd": 13000,
+   "city": "",
+   "pct": 19,
+   "market_usd": 16050,
+   "why": "на 19% дешевше за схожі (≈ $16 050)",
+   "link": "https://t.me/KievavtoSale/18825",
+   "photo": "data/cars/13776.jpg",
+   "photos": [
+    "data/cars/13776.jpg"
    ]
   }
  ]
