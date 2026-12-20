@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Авто дня: топ нижче ринку — Signal Only</title>
+  <meta name="description" content="Авто з відео Signal Only: 1, 2, 3 місце за ціною нижче ринку і пряме посилання на оголошення продавця в Telegram.">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="canonical" href="https://signalonly-ua.github.io/signal-only-site/top.html">
+  <style>
+    .day{margin:0 0 2.2rem}.day h2{margin:0 0 .3rem}.rows{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+    .car{background:#161b22;border:1px solid #2a3240;border-radius:14px;overflow:hidden}.car img{display:block;width:100%;height:190px;object-fit:cover}
+    .car .in{padding:.9rem 1rem 1.1rem}.place{font-size:1.4rem;font-weight:700}.pct{color:#2ee6a6;font-weight:700}
+    .car a.btn{display:block;text-align:center;margin-top:.8rem}
+  </style>
+</head>
+<body>
+  <header class="site-header"><div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0d1117"/><path d="M8 34h10l5-12 8 26 7-20 4 6h14" fill="none" stroke="#2ee6a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Signal Only</a>
+  </div></header>
+  <main>
+    <section class="hero"><div class="wrap">
+      <p class="eyebrow">Авто дня</p>
+      <h1>Топ авто нижче ринку з наших відео</h1>
+      <p class="lead">Ті самі авто, що в ролику: місця 1, 2, 3 і пряме посилання на оголошення продавця в Telegram.</p>
+    </div></section>
+    <section class="section"><div class="wrap" id="days"><p>Завантаження…</p></div></section>
+  </main>
+  <script>
+  (function () {
+    var MED = {1: '🥇', 2: '🥈', 3: '🥉'}, box = document.getElementById('days');
+    function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+    fetch('data/auto_day.json', {cache: 'no-cache'}).then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) {
+      box.textContent = '';
+      Object.keys(d).sort().reverse().forEach(function (day) {
+        var wrap = el('div', 'day'), dt = new Date(day + 'T12:00:00');
+        wrap.appendChild(el('h2', '', dt.toLocaleDateString('uk-UA', {day: 'numeric', month: 'long'})));
+        Object.keys(d[day]).sort().forEach(function (rid) {
+          var v = d[day][rid], rows = el('div', 'rows');
+          wrap.appendChild(el('p', '', 'Ролик о ' + (v.slot || '')));
+          v.cars.forEach(function (c) {
+            if (!/^https:\/\/t\.me\//.test(c.link || '')) return;
+            var card = el('article', 'car'), inn = el('div', 'in');
+            if (c.photo && /^data\/cars\/[\w.-]+$/.test(c.photo)) { var im = el('img'); im.src = c.photo; im.alt = c.title || ''; im.loading = 'lazy'; card.appendChild(im); }
+            inn.appendChild(el('div', 'place', (MED[c.place] || '') + ' ' + c.place + ' місце'));
+            inn.appendChild(el('div', '', c.title || ''));
+            var p = el('div', '', c.price || ''); if (c.pct) { p.appendChild(document.createTextNode(' · ')); p.appendChild(el('span', 'pct', 'на ' + c.pct + '% нижче ринку')); }
+            inn.appendChild(p);
+            var a = el('a', 'btn', 'Відкрити оголошення в Telegram'); a.href = c.link; a.rel = 'noopener nofollow'; inn.appendChild(a);
+            card.appendChild(inn); rows.appendChild(card);
+          });
+          wrap.appendChild(rows);
+        });
+        box.appendChild(wrap);
+      });
+      if (!box.children.length) box.appendChild(el('p', '', 'Зараз нових добірок немає. Дивіться бота @filtrautobot.'));
+    }).catch(function () { box.textContent = 'Не вдалося завантажити. Відкрийте бота @filtrautobot.'; });
+  })();
+  </script>
+</body>
+</html>
