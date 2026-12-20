@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:43:06+00:00",
+ "updated": "2026-12-20T21:43:06+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -61,7 +61,10 @@
    "link": "https://t.me/imperiya_auto/96031",
    "photo": "data/cars/13752.jpg",
    "photos": [
-    "data/cars/13752.jpg"
+    "data/cars/13752.jpg",
+    "data/cars/13752_2.jpg",
+    "data/cars/13752_3.jpg",
+    "data/cars/13752_4.jpg"
    ]
   },
   {
@@ -173,6 +176,20 @@
    "photos": []
   },
   {
+   "title": "Mazda 3",
+   "year": 2016,
+   "price_usd": 9500,
+   "city": "Київ",
+   "pct": 17,
+   "market_usd": 11450,
+   "why": "на 17% дешевше за схожі (≈ $11 450)",
+   "link": "https://t.me/avtobazar_ukraina/94022",
+   "photo": "data/cars/13857.jpg",
+   "photos": [
+    "data/cars/13857.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz E-Class",
    "year": 1999,
    "price_usd": 1000,
@@ -232,40 +249,6 @@
     "data/cars/13841_2.jpg",
     "data/cars/13841_3.jpg",
     "data/cars/13841_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2015,
-   "price_usd": 12600,
-   "city": "",
-   "pct": 43,
-   "market_usd": 22100,
-   "why": "на 43% дешевше за схожі (≈ $22 100)",
-   "link": "https://t.me/ua_autobazar/80073",
-   "photo": "data/cars/13348.jpg",
-   "photos": [
-    "data/cars/13348.jpg",
-    "data/cars/13348_2.jpg",
-    "data/cars/13348_3.jpg",
-    "data/cars/13348_4.jpg"
-   ]
-  },
-  {
-   "title": "Audi A6",
-   "year": 2014,
-   "price_usd": 8600,
-   "city": "",
-   "pct": 43,
-   "market_usd": 15100,
-   "why": "на 43% дешевше за схожі (≈ $15 100)",
-   "link": "https://t.me/autobazardnepr/46327",
-   "photo": "data/cars/13355.jpg",
-   "photos": [
-    "data/cars/13355.jpg",
-    "data/cars/13355_2.jpg",
-    "data/cars/13355_3.jpg",
-    "data/cars/13355_4.jpg"
    ]
   },
   {
@@ -579,6 +562,18 @@
    "photos": [
     "data/cars/13776.jpg"
    ]
+  },
+  {
+   "title": "Dodge Journey",
+   "year": 2017,
+   "price_usd": 10030,
+   "city": "Львів",
+   "pct": 18,
+   "market_usd": 12250,
+   "why": "на 18% дешевше за схожі (≈ $12 250)",
+   "link": "https://t.me/autoparkua4/85541",
+   "photo": "",
+   "photos": []
   }
  ]
 }
