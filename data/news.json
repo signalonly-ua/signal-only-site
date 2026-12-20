@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-20T14:37:22+00:00",
+ "updated": "2026-12-20T15:37:22+00:00",
  "news": [
+  {
+   "title": "Обертілліах. Змішана естафета принесла Україні першу нагороду у біатлонному сезоні",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-sports/4197271-obertilliah-zmisana-estafeta-prinesla-ukraini-persu-nagorodu-u-biatlonnomu-sezoni.html",
+   "photo": "data/news/51906f5bb558.jpg",
+   "date": "2026-12-20"
+  },
   {
    "title": "Астрологи назвали щасливців і невдах початку 2027 року: китайський гороскоп",
    "source": "УНІАН",
@@ -21,13 +28,6 @@
    "link": "https://www.unian.ua/curiosities/psihologicheskiy-test-po-kartinke-vybrannaya-elka-dast-sovet-na-2027-god-13588800.html",
    "photo": "data/news/fd3801583100.jpg",
    "date": "2026-12-20"
-  },
-  {
-   "title": "День вшанування пенсіонерів та ветеранів МВС: щирі привітання, слова вдячності та поваги",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/den-vshanuvannia-pensioneriv-ta-veteraniv-mvs-shchyri-pryvitannia-slova-vdiachnosti-ta-povahy-3235579.html",
-   "photo": "data/news/d7954bd7a343.jpg",
-   "date": "2026-12-19"
   }
  ]
 }
