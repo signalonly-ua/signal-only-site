@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-20T19:10:31+00:00",
+ "updated": "2026-12-20T21:10:31+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Продавець-консультант, Продавець",
+   "city": "",
+   "district": "",
+   "salary": "",
+   "employment": "Позмінно (2/2)",
+   "date": "2026-12-20T20:14:22+00:00",
+   "link": "https://t.me/v_odesse7/737207"
+  },
+  {
+   "position": "Продавець-консультант",
+   "city": "Запоріжжя",
+   "district": "",
+   "salary": "від 16 000 грн",
+   "employment": "",
+   "date": "2026-12-20T19:27:33+00:00",
+   "link": "https://t.me/zaporozhe_robota_vakansii/7925"
+  },
+  {
+   "position": "Офіціант",
+   "city": "Івано-Франківськ",
+   "district": "",
+   "salary": "від 28 000 грн",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-20T19:25:10+00:00",
+   "link": "https://t.me/rabotaq_podrabotkaq_if/32965"
+  },
+  {
+   "position": "Бариста, Продавець",
+   "city": "Ужгород",
+   "district": "",
+   "salary": "від 24 000 грн",
+   "employment": "",
+   "date": "2026-12-20T19:25:10+00:00",
+   "link": "https://t.me/rabotag_vakansiid_podrabotkaqw2/43299"
+  },
   {
    "position": "Вантажник",
    "city": "",
@@ -145,42 +181,6 @@
    "employment": "Повна зайнятість · Неповна / підробіток · Позмінно",
    "date": "2026-12-20T16:14:10+00:00",
    "link": "https://t.me/workua_khmelnytskyi/66394"
-  },
-  {
-   "position": "Офіціант",
-   "city": "Харків",
-   "district": "",
-   "salary": "від 50 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-20T16:14:10+00:00",
-   "link": "https://t.me/workua_kharkiv/74539"
-  },
-  {
-   "position": "Посудомийник",
-   "city": "Одеса",
-   "district": "",
-   "salary": "1 080 грн/зміна",
-   "employment": "",
-   "date": "2026-12-20T16:14:10+00:00",
-   "link": "https://t.me/robota_odesa4/52720"
-  },
-  {
-   "position": "Оператор call-центру",
-   "city": "Київ",
-   "district": "Подільський р-н",
-   "salary": "від 20 800 грн",
-   "employment": "Позмінно (2/2)",
-   "date": "2026-12-20T16:05:51+00:00",
-   "link": "https://t.me/robota_rabota_kiev_kyiv/9112"
-  },
-  {
-   "position": "Продавець-консультант, Продавець",
-   "city": "Київ",
-   "district": "Голосіївський р-н",
-   "salary": "від 24 000 грн",
-   "employment": "Повна зайнятість (5/2)",
-   "date": "2026-12-20T16:05:51+00:00",
-   "link": "https://t.me/kiev_rabota_podrabotka/42654"
   }
  ]
 }
