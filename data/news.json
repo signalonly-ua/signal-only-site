@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-21T08:37:23+00:00",
+ "updated": "2026-12-21T09:37:22+00:00",
  "news": [
+  {
+   "title": "Вчені з Гарварду назвали один конкретний спогад, який свідчить про щасливе дитинство",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/yak-zrozumiti-shcho-u-lyudini-bulo-shchaslive-ditinstvo-odin-vazhliviy-spogad-13597812.html",
+   "photo": "data/news/0bac7844b899.jpg",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "На Житомирщині врятували родину лосів, які провалилися під кригу на річці Случ",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/zhytomyr/1468071-na-zitomirsini-vratuvali-rodinu-losiv-aki-provalilisa-pid-krigu-na-ricci-sluc/",
+   "photo": "data/news/8ea54c00d314.jpg",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Лілія Ребрик повернулася додому після гастролей і замилувала фото з чоловіком та трьома доньками",
+   "source": "ТСН",
+   "link": "https://tsn.ua/glamur/liliia-rebryk-povernulasia-dodomu-pislia-hastroley-i-zamyluvala-foto-z-cholovikom-ta-tryoma-donkamy-3249103.html",
+   "photo": "data/news/c60653bb60f5.jpg",
+   "date": "2026-12-21"
+  },
   {
    "title": "Більше дівчаток: у Черкасах за минулий тиждень народилися понад 20 дітей",
    "source": "Суспільне",
    "link": "https://suspilne.media/cherkasy/1468021-bilse-divcatok-u-cerkasah-za-minulij-tizden-narodilisa-ponad-20-ditej/",
    "photo": "data/news/19acf4f7b2df.jpg",
    "date": "2026-12-21"
-  },
-  {
-   "title": "Що на нас чекає 2027-го: астролог назвав головних щасливчиків року",
-   "source": "ТСН",
-   "link": "https://tsn.ua/astrologiya/shcho-na-nas-chekaye-2027-ho-astroloh-nazvav-holovnykh-shchaslyvchykiv-roku-3248995.html",
-   "photo": "data/news/6108cfa5ef6e.jpg",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Люди, які народилися цього місяця, можуть дожити до 100 років і заробляти мільйони",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/astrology/misyac-narodzhennya-lyudi-yaki-narodilisya-v-comu-misyaci-mozhut-dozhiti-do-100-rokiv-13597416.html",
-   "photo": "data/news/a95abd195456.jpg",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "У Коломиї провели благодійний вечір «Музика вдячності» на підтримку військових",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/ivano-frankivsk/1467901-u-kolomii-proveli-blagodijnij-vecir-muzika-vdacnosti-na-pidtrimku-vijskovih/",
-   "photo": "data/news/638c7d2bb156.jpg",
-   "date": "2026-12-20"
   }
  ]
 }
