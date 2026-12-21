@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:15:22+00:00",
+ "updated": "2026-12-21T19:15:22+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -116,6 +116,20 @@
    ]
   },
   {
+   "title": "Mercedes-Benz S-Class",
+   "year": 2022,
+   "price_usd": 76000,
+   "city": "Київ",
+   "pct": 17,
+   "market_usd": 91550,
+   "why": "на 17% дешевше за схожі (≈ $91 550)",
+   "link": "https://t.me/kievavto2/151906",
+   "photo": "data/cars/14019.jpg",
+   "photos": [
+    "data/cars/14019.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz E-Class",
    "year": 1999,
    "price_usd": 1000,
@@ -130,6 +144,20 @@
     "data/cars/13615_2.jpg",
     "data/cars/13615_3.jpg",
     "data/cars/13615_4.jpg"
+   ]
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2015,
+   "price_usd": 6800,
+   "city": "Івано-Франківськ",
+   "pct": 56,
+   "market_usd": 15450,
+   "why": "на 56% дешевше за схожі (≈ $15 450)",
+   "link": "https://t.me/ua_autobazar/80263",
+   "photo": "data/cars/14040.jpg",
+   "photos": [
+    "data/cars/14040.jpg"
    ]
   },
   {
@@ -275,6 +303,20 @@
    ]
   },
   {
+   "title": "Renault Megane",
+   "year": 2012,
+   "price_usd": 5100,
+   "city": "",
+   "pct": 29,
+   "market_usd": 7200,
+   "why": "на 29% дешевше за схожі (≈ $7 200)",
+   "link": "https://t.me/autobazarzhytomyr/43562",
+   "photo": "data/cars/14048.jpg",
+   "photos": [
+    "data/cars/14048.jpg"
+   ]
+  },
+  {
    "title": "Ford Edge",
    "year": 2016,
    "price_usd": 9999,
@@ -352,20 +394,6 @@
    "photo": "data/cars/13745.jpg",
    "photos": [
     "data/cars/13745.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q7",
-   "year": 2017,
-   "price_usd": 20000,
-   "city": "",
-   "pct": 20,
-   "market_usd": 25000,
-   "why": "на 20% дешевше за схожі (≈ $25 000)",
-   "link": "https://t.me/kievavto2/151579",
-   "photo": "data/cars/13501.jpg",
-   "photos": [
-    "data/cars/13501.jpg"
    ]
   },
   {
@@ -503,16 +531,32 @@
    "photos": []
   },
   {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2007,
-   "price_usd": 9500,
-   "city": "Запоріжжя",
+   "title": "Ford Fusion",
+   "year": 2020,
+   "price_usd": 10200,
+   "city": "",
+   "pct": 18,
+   "market_usd": 12450,
+   "why": "на 18% дешевше за схожі (≈ $12 450)",
+   "link": "https://t.me/Avto_Odesa/33087",
+   "photo": "data/cars/14024.jpg",
+   "photos": [
+    "data/cars/14024.jpg"
+   ]
+  },
+  {
+   "title": "BMW X7",
+   "year": 2022,
+   "price_usd": 63000,
+   "city": "Львів",
    "pct": 17,
-   "market_usd": 11450,
-   "why": "на 17% дешевше за схожі (≈ $11 450)",
-   "link": "https://t.me/avto1_zp/19412",
-   "photo": "",
-   "photos": []
+   "market_usd": 75900,
+   "why": "на 17% дешевше за схожі (≈ $75 900)",
+   "link": "https://t.me/kievavto2/151899",
+   "photo": "data/cars/14004.jpg",
+   "photos": [
+    "data/cars/14004.jpg"
+   ]
   },
   {
    "title": "Audi A4",
@@ -527,32 +571,6 @@
    "photos": [
     "data/cars/13726.jpg"
    ]
-  },
-  {
-   "title": "Mercedes-Benz GLS-Class",
-   "year": 2018,
-   "price_usd": 33900,
-   "city": "",
-   "pct": 15,
-   "market_usd": 39900,
-   "why": "на 15% дешевше за схожі (≈ $39 900)",
-   "link": "https://t.me/avtobazar_group/231548",
-   "photo": "data/cars/13744.jpg",
-   "photos": [
-    "data/cars/13744.jpg"
-   ]
-  },
-  {
-   "title": "Mazda 3",
-   "year": 2024,
-   "price_usd": 16990,
-   "city": "Харків",
-   "pct": 15,
-   "market_usd": 20000,
-   "why": "на 15% дешевше за схожі (≈ $20 000)",
-   "link": "https://t.me/autoparkua4/85561",
-   "photo": "",
-   "photos": []
   }
  ]
 }
