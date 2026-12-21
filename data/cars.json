@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:15:21+00:00",
+ "updated": "2026-12-21T11:15:21+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -207,22 +207,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz E-Class",
-   "year": 2008,
-   "price_usd": 4400,
-   "city": "",
-   "pct": 48,
-   "market_usd": 8450,
-   "why": "на 48% дешевше за схожі (≈ $8 450)",
-   "link": "https://t.me/autobazarchernivtsi/44284",
-   "photo": "data/cars/13402.jpg",
-   "photos": [
-    "data/cars/13402.jpg",
-    "data/cars/13402_2.jpg",
-    "data/cars/13402_3.jpg"
-   ]
-  },
-  {
    "title": "Ford Focus",
    "year": 2013,
    "price_usd": 3750,
@@ -320,20 +304,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz Vito",
-   "year": 2012,
-   "price_usd": 9000,
-   "city": "Запоріжжя",
-   "pct": 31,
-   "market_usd": 13050,
-   "why": "на 31% дешевше за схожі (≈ $13 050)",
-   "link": "https://t.me/avto1_zp/19367",
-   "photo": "data/cars/13389.jpg",
-   "photos": [
-    "data/cars/13389.jpg"
-   ]
-  },
-  {
    "title": "Jeep Grand Cherokee",
    "year": 2021,
    "price_usd": 24200,
@@ -345,34 +315,6 @@
    "photo": "data/cars/13753.jpg",
    "photos": [
     "data/cars/13753.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz EQS",
-   "year": 2022,
-   "price_usd": 42000,
-   "city": "",
-   "pct": 29,
-   "market_usd": 59150,
-   "why": "на 29% дешевше за схожі (≈ $59 150)",
-   "link": "https://t.me/kievavto2/151527",
-   "photo": "data/cars/13432.jpg",
-   "photos": [
-    "data/cars/13432.jpg"
-   ]
-  },
-  {
-   "title": "Peugeot 308",
-   "year": 2015,
-   "price_usd": 5999,
-   "city": "",
-   "pct": 28,
-   "market_usd": 8350,
-   "why": "на 28% дешевше за схожі (≈ $8 350)",
-   "link": "https://t.me/avtobazar_group/230804",
-   "photo": "data/cars/13401.jpg",
-   "photos": [
-    "data/cars/13401.jpg"
    ]
   },
   {
@@ -404,30 +346,16 @@
    ]
   },
   {
-   "title": "Toyota Avensis",
-   "year": 2007,
-   "price_usd": 4500,
-   "city": "Харків",
-   "pct": 26,
-   "market_usd": 6100,
-   "why": "на 26% дешевше за схожі (≈ $6 100)",
-   "link": "https://t.me/autoparkua4/85528",
+   "title": "Ford Focus",
+   "year": 2008,
+   "price_usd": 3490,
+   "city": "",
+   "pct": 25,
+   "market_usd": 4650,
+   "why": "на 25% дешевше за схожі (≈ $4 650)",
+   "link": "https://t.me/autofocus_ua_tg/75233",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2021,
-   "price_usd": 22300,
-   "city": "",
-   "pct": 23,
-   "market_usd": 28950,
-   "why": "на 23% дешевше за схожі (≈ $28 950)",
-   "link": "https://t.me/avtobazar_group/230772",
-   "photo": "data/cars/13393.jpg",
-   "photos": [
-    "data/cars/13393.jpg"
-   ]
   },
   {
    "title": "Skoda Octavia",
@@ -512,6 +440,20 @@
    ]
   },
   {
+   "title": "Mercedes-Benz S-Class",
+   "year": 2022,
+   "price_usd": 79900,
+   "city": "",
+   "pct": 20,
+   "market_usd": 99900,
+   "why": "на 20% дешевше за схожі (≈ $99 900)",
+   "link": "https://t.me/imperiya_auto/96088",
+   "photo": "data/cars/13879.jpg",
+   "photos": [
+    "data/cars/13879.jpg"
+   ]
+  },
+  {
    "title": "Audi A4",
    "year": 2017,
    "price_usd": 13300,
@@ -550,6 +492,20 @@
    ]
   },
   {
+   "title": "Nissan Leaf",
+   "year": 2018,
+   "price_usd": 10490,
+   "city": "",
+   "pct": 19,
+   "market_usd": 12950,
+   "why": "на 19% дешевше за схожі (≈ $12 950)",
+   "link": "https://t.me/autofocus_ua_tg/75244",
+   "photo": "data/cars/13917.jpg",
+   "photos": [
+    "data/cars/13917.jpg"
+   ]
+  },
+  {
    "title": "Dodge Journey",
    "year": 2017,
    "price_usd": 10030,
@@ -573,6 +529,44 @@
    "photo": "data/cars/13710.jpg",
    "photos": [
     "data/cars/13710.jpg"
+   ]
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2014,
+   "price_usd": 11990,
+   "city": "Львів",
+   "pct": 18,
+   "market_usd": 14600,
+   "why": "на 18% дешевше за схожі (≈ $14 600)",
+   "link": "https://t.me/autoparkua4/85563",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Mercedes-Benz S-Class",
+   "year": 2007,
+   "price_usd": 9500,
+   "city": "Запоріжжя",
+   "pct": 17,
+   "market_usd": 11450,
+   "why": "на 17% дешевше за схожі (≈ $11 450)",
+   "link": "https://t.me/avto1_zp/19412",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Audi A4",
+   "year": 2017,
+   "price_usd": 13700,
+   "city": "Львів",
+   "pct": 16,
+   "market_usd": 16300,
+   "why": "на 16% дешевше за схожі (≈ $16 300)",
+   "link": "https://t.me/GoldCarsLviv/39436",
+   "photo": "data/cars/13726.jpg",
+   "photos": [
+    "data/cars/13726.jpg"
    ]
   }
  ]
