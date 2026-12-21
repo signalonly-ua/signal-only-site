@@ -1,56 +1,4 @@
 {
- "2026-12-20": {
-  "avatar_cars_20261220": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "BMW 7 Series · 2022",
-     "price": "$45 000",
-     "pct": 59,
-     "link": "https://t.me/kievavto2/151535",
-     "photo": "data/cars/13439.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Mercedes-Benz GLE · 2019",
-     "price": "$23 000",
-     "pct": 43,
-     "link": "https://t.me/GoldCarsLviv/39394",
-     "photo": "data/cars/13541.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Audi A4 · 2019",
-     "price": "$13 100",
-     "pct": 38,
-     "link": "https://t.me/lubeavtopoltava/29629",
-     "photo": "data/cars/13583.jpg"
-    }
-   ]
-  },
-  "avatar_cars2_20261220": {
-   "slot": "20:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "BMW X5 · 2015",
-     "price": "$12 600",
-     "pct": 43,
-     "link": "https://t.me/ua_autobazar/80073",
-     "photo": "data/cars/13348.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Volkswagen Passat · 2006",
-     "price": "$2 600",
-     "pct": 43,
-     "link": "https://t.me/autobazar_kharkiv/45727",
-     "photo": "data/cars/13664.jpg"
-    }
-   ]
-  }
- },
  "2026-12-21": {
   "avatar_cars_20261221": {
    "slot": "16:15",
@@ -130,6 +78,58 @@
      "pct": 31,
      "link": "https://t.me/imperiya_auto/96031",
      "photo": "data/cars/13752.jpg"
+    }
+   ]
+  }
+ },
+ "2026-12-23": {
+  "avatar_cars_20261223": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "BMW 5 Series · 2015",
+     "price": "$6 800",
+     "pct": 56,
+     "link": "https://t.me/ua_autobazar/80263",
+     "photo": "data/cars/14040.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Mercedes-Benz S-Class · 2006",
+     "price": "$7 500",
+     "pct": 34,
+     "link": "https://t.me/ua_autobazar/80253",
+     "photo": "data/cars/13943.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Volkswagen Touareg · 2016",
+     "price": "$16 499",
+     "pct": 27,
+     "link": "https://t.me/avtobazar_group/231310",
+     "photo": "data/cars/13612.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20261223": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Audi Q7 · 2014",
+     "price": "$11 990",
+     "pct": 29,
+     "link": "https://t.me/autofocus_ua_tg/74951",
+     "photo": "data/cars/13543.jpg"
+    },
+    {
+     "place": 2,
+     "title": "BMW X4 · 2019",
+     "price": "$28 900",
+     "pct": 22,
+     "link": "https://t.me/imperiya_auto/95986",
+     "photo": "data/cars/13633.jpg"
     }
    ]
   }
