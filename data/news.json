@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-21T22:37:25+00:00",
+ "updated": "2026-12-21T23:37:23+00:00",
  "news": [
+  {
+   "title": "Секретний ШІ від OpenAI розв'язав одну із \"задач тисячоліття\" з нагородою в $1 млн",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/techno/neiroseti/shi-openai-rozv-yazav-zadachu-tisyacholittya-zagadka-1960-h-iz-nagorodoyu-v-1-mln-13598655.html",
+   "photo": "data/news/a1b019879886.jpg",
+   "date": "2026-12-21"
+  },
   {
    "title": "Вперше в історії: Україна дізналася суперниць у боротьбі за фінал Кубка Біллі Джин Кінг",
    "source": "РБК-Україна",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/glamur/liliia-rebryk-povernulasia-dodomu-pislia-hastroley-i-zamyluvala-foto-z-cholovikom-ta-tryoma-donkamy-3249103.html",
    "photo": "data/news/c60653bb60f5.jpg",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Що на нас чекає 2027-го: астролог назвав головних щасливчиків року",
-   "source": "ТСН",
-   "link": "https://tsn.ua/astrologiya/shcho-na-nas-chekaye-2027-ho-astroloh-nazvav-holovnykh-shchaslyvchykiv-roku-3248995.html",
-   "photo": "data/news/6108cfa5ef6e.jpg",
    "date": "2026-12-21"
   }
  ]
