@@ -1,55 +1,7 @@
 {
- "updated": "2026-12-21T11:15:21+00:00",
+ "updated": "2026-12-21T15:15:22+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "BMW 7 Series",
-   "year": 2022,
-   "price_usd": 45000,
-   "city": "Київ",
-   "pct": 59,
-   "market_usd": 109750,
-   "why": "на 59% дешевше за схожі (≈ $109 750)",
-   "link": "https://t.me/kievavto2/151535",
-   "photo": "data/cars/13439.jpg",
-   "photos": [
-    "data/cars/13439.jpg",
-    "data/cars/13439_2.jpg",
-    "data/cars/13439_3.jpg",
-    "data/cars/13439_4.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2018,
-   "price_usd": 24900,
-   "city": "Київ",
-   "pct": 36,
-   "market_usd": 38900,
-   "why": "на 36% дешевше за схожі (≈ $38 900)",
-   "link": "https://t.me/imperiya_auto/95947",
-   "photo": "data/cars/13484.jpg",
-   "photos": [
-    "data/cars/13484.jpg",
-    "data/cars/13484_2.jpg",
-    "data/cars/13484_3.jpg",
-    "data/cars/13484_4.jpg"
-   ]
-  },
-  {
-   "title": "Porsche Panamera",
-   "year": 2017,
-   "price_usd": 29500,
-   "city": "Київ",
-   "pct": 31,
-   "market_usd": 42750,
-   "why": "на 31% дешевше за схожі (≈ $42 750)",
-   "link": "https://t.me/imperiya_auto/95938",
-   "photo": "data/cars/13470.jpg",
-   "photos": [
-    "data/cars/13470.jpg"
-   ]
-  },
   {
    "title": "Mercedes-Benz S-Class",
    "year": 2020,
@@ -140,32 +92,6 @@
   {
    "title": "Volkswagen Passat",
    "year": 2015,
-   "price_usd": 9290,
-   "city": "Київ",
-   "pct": 19,
-   "market_usd": 11450,
-   "why": "на 19% дешевше за схожі (≈ $11 450)",
-   "link": "https://t.me/autoparkua4/85531",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Mazda CX-5",
-   "year": 2021,
-   "price_usd": 18500,
-   "city": "Київ",
-   "pct": 17,
-   "market_usd": 22300,
-   "why": "на 17% дешевше за схожі (≈ $22 300)",
-   "link": "https://t.me/avtobazar_group/230931",
-   "photo": "data/cars/13455.jpg",
-   "photos": [
-    "data/cars/13455.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2015,
    "price_usd": 9500,
    "city": "Київ",
    "pct": 17,
@@ -236,6 +162,20 @@
    ]
   },
   {
+   "title": "Volkswagen Touran",
+   "year": 2008,
+   "price_usd": 3800,
+   "city": "",
+   "pct": 44,
+   "market_usd": 6800,
+   "why": "на 44% дешевше за схожі (≈ $6 800)",
+   "link": "https://t.me/autobazarchernihivua/36352",
+   "photo": "data/cars/13979.jpg",
+   "photos": [
+    "data/cars/13979.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz GLE",
    "year": 2019,
    "price_usd": 23000,
@@ -301,6 +241,23 @@
     "data/cars/13600_2.jpg",
     "data/cars/13600_3.jpg",
     "data/cars/13600_4.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz S-Class",
+   "year": 2006,
+   "price_usd": 7500,
+   "city": "",
+   "pct": 34,
+   "market_usd": 11350,
+   "why": "на 34% дешевше за схожі (≈ $11 350)",
+   "link": "https://t.me/ua_autobazar/80253",
+   "photo": "data/cars/13943.jpg",
+   "photos": [
+    "data/cars/13943.jpg",
+    "data/cars/13943_2.jpg",
+    "data/cars/13943_3.jpg",
+    "data/cars/13943_4.jpg"
    ]
   },
   {
@@ -456,30 +413,6 @@
   {
    "title": "Audi A4",
    "year": 2017,
-   "price_usd": 13300,
-   "city": "Івано-Франківськ",
-   "pct": 19,
-   "market_usd": 16400,
-   "why": "на 19% дешевше за схожі (≈ $16 400)",
-   "link": "https://t.me/prodazhavtoif/13409",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2018,
-   "price_usd": 21000,
-   "city": "Чернівці",
-   "pct": 19,
-   "market_usd": 25950,
-   "why": "на 19% дешевше за схожі (≈ $25 950)",
-   "link": "https://t.me/kievavto2/151568",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Audi A4",
-   "year": 2017,
    "price_usd": 13000,
    "city": "",
    "pct": 19,
@@ -544,6 +477,32 @@
    "photos": []
   },
   {
+   "title": "Land Rover Range Rover",
+   "year": 2019,
+   "price_usd": 40000,
+   "city": "Дніпро",
+   "pct": 18,
+   "market_usd": 48800,
+   "why": "на 18% дешевше за схожі (≈ $48 800)",
+   "link": "https://t.me/kievavto2/151860",
+   "photo": "data/cars/13931.jpg",
+   "photos": [
+    "data/cars/13931.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2017,
+   "price_usd": 10900,
+   "city": "",
+   "pct": 18,
+   "market_usd": 13300,
+   "why": "на 18% дешевше за схожі (≈ $13 300)",
+   "link": "https://t.me/metra_avto/8339",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Mercedes-Benz S-Class",
    "year": 2007,
    "price_usd": 9500,
@@ -568,6 +527,32 @@
    "photos": [
     "data/cars/13726.jpg"
    ]
+  },
+  {
+   "title": "Mercedes-Benz GLS-Class",
+   "year": 2018,
+   "price_usd": 33900,
+   "city": "",
+   "pct": 15,
+   "market_usd": 39900,
+   "why": "на 15% дешевше за схожі (≈ $39 900)",
+   "link": "https://t.me/avtobazar_group/231548",
+   "photo": "data/cars/13744.jpg",
+   "photos": [
+    "data/cars/13744.jpg"
+   ]
+  },
+  {
+   "title": "Mazda 3",
+   "year": 2024,
+   "price_usd": 16990,
+   "city": "Харків",
+   "pct": 15,
+   "market_usd": 20000,
+   "why": "на 15% дешевше за схожі (≈ $20 000)",
+   "link": "https://t.me/autoparkua4/85561",
+   "photo": "",
+   "photos": []
   }
  ]
 }
