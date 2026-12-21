@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T07:37:23+00:00",
+ "updated": "2026-12-21T08:37:23+00:00",
  "news": [
+  {
+   "title": "Більше дівчаток: у Черкасах за минулий тиждень народилися понад 20 дітей",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/cherkasy/1468021-bilse-divcatok-u-cerkasah-za-minulij-tizden-narodilisa-ponad-20-ditej/",
+   "photo": "data/news/19acf4f7b2df.jpg",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Що на нас чекає 2027-го: астролог назвав головних щасливчиків року",
+   "source": "ТСН",
+   "link": "https://tsn.ua/astrologiya/shcho-na-nas-chekaye-2027-ho-astroloh-nazvav-holovnykh-shchaslyvchykiv-roku-3248995.html",
+   "photo": "data/news/6108cfa5ef6e.jpg",
+   "date": "2026-12-21"
+  },
   {
    "title": "Люди, які народилися цього місяця, можуть дожити до 100 років і заробляти мільйони",
    "source": "УНІАН",
@@ -13,20 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/ivano-frankivsk/1467901-u-kolomii-proveli-blagodijnij-vecir-muzika-vdacnosti-na-pidtrimku-vijskovih/",
    "photo": "data/news/638c7d2bb156.jpg",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Юні танцівниці з Тростянця здобули 12 нагород на Кубку Європи з бальних танців у Польщі",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sumy/1467917-uni-tancivnici-z-trostanca-zdobuli-12-nagorod-na-kubku-evropi-z-balnih-tanciv-u-polsi/",
-   "photo": "data/news/412988d872a7.jpg",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Людям, які народилися в ці дати, постійно не щастить у коханні: їм складно будувати стосунки",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/liudiam-iaki-narodylysia-v-tsi-daty-postiyno-ne-shchastyt-u-kokhanni-yim-skladno-buduvaty-stosunky-3248687.html",
-   "photo": "data/news/efc875a185ef.jpg",
    "date": "2026-12-20"
   }
  ]
