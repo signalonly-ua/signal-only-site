@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-21T20:37:39+00:00",
+ "updated": "2026-12-21T21:37:25+00:00",
  "news": [
+  {
+   "title": "Вперше в історії: Україна дізналася суперниць у боротьбі за фінал Кубка Біллі Джин Кінг",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/tennis/vpershe-istoriyi-ukrayina-diznalasya-supernits-1797871460.html",
+   "photo": "data/news/512fec690540.jpg",
+   "date": "2026-12-21"
+  },
   {
    "title": "Шукали крізь туман: у Дніпрі з річки врятували чоловіка, який провалився під кригу",
    "source": "Суспільне",
@@ -21,13 +28,6 @@
    "link": "https://tsn.ua/astrologiya/shcho-na-nas-chekaye-2027-ho-astroloh-nazvav-holovnykh-shchaslyvchykiv-roku-3248995.html",
    "photo": "data/news/6108cfa5ef6e.jpg",
    "date": "2026-12-21"
-  },
-  {
-   "title": "Обертілліах. Змішана естафета принесла Україні першу нагороду у біатлонному сезоні",
-   "source": "Укрінформ: спорт",
-   "link": "https://www.ukrinform.ua/rubric-sports/4197271-obertilliah-zmisana-estafeta-prinesla-ukraini-persu-nagorodu-u-biatlonnomu-sezoni.html",
-   "photo": "data/news/51906f5bb558.jpg",
-   "date": "2026-12-20"
   }
  ]
 }

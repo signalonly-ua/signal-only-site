@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-21T19:10:30+00:00",
+ "updated": "2026-12-21T21:10:30+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Кухар",
+   "city": "Одеса",
+   "district": "",
+   "salary": "від 40 000 грн",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-21T20:59:10+00:00",
+   "link": "https://t.me/v_odesse7/737344"
+  },
+  {
+   "position": "Швачка",
+   "city": "Хмельницький",
+   "district": "",
+   "salary": "від 20 000 грн",
+   "employment": "",
+   "date": "2026-12-21T19:38:29+00:00",
+   "link": "https://t.me/khmelnitskiyq_rabota_podrabotka/7215"
+  },
+  {
+   "position": "Кухар",
+   "city": "Чернівці",
+   "district": "",
+   "salary": "від 28 000 грн",
+   "employment": "",
+   "date": "2026-12-21T19:30:03+00:00",
+   "link": "https://t.me/vakansii_chernovtsy_rabota2/34507"
+  },
+  {
+   "position": "Кухар",
+   "city": "Кропивницький",
+   "district": "",
+   "salary": "від 20 000 грн",
+   "employment": "Позмінно (3/3)",
+   "date": "2026-12-21T19:30:03+00:00",
+   "link": "https://t.me/robota_rabota_kropivnitsky_2/28854"
+  },
+  {
+   "position": "Продавець-консультант",
+   "city": "Ужгород",
+   "district": "",
+   "salary": "від 22 000 грн",
+   "employment": "",
+   "date": "2026-12-21T19:24:25+00:00",
+   "link": "https://t.me/rabotag_vakansiid_podrabotkaqw2/43328"
+  },
   {
    "position": "Касир, Кухар",
    "city": "",
@@ -136,51 +181,6 @@
    "employment": "Повна зайнятість",
    "date": "2026-12-21T17:26:41+00:00",
    "link": "https://t.me/workua_lutsk/64263"
-  },
-  {
-   "position": "Бариста",
-   "city": "Київ",
-   "district": "Солом'янський р-н",
-   "salary": "від 30 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-21T17:26:41+00:00",
-   "link": "https://t.me/workua_kyiv/94302"
-  },
-  {
-   "position": "Продавець-консультант",
-   "city": "Чернівці",
-   "district": "",
-   "salary": "від 25 000 грн",
-   "employment": "Позмінно (2/2)",
-   "date": "2026-12-21T17:26:40+00:00",
-   "link": "https://t.me/vakansii_chernovtsy_rabota2/34505"
-  },
-  {
-   "position": "Різноробочий",
-   "city": "Кропивницький",
-   "district": "",
-   "salary": "від 20 000 грн",
-   "employment": "",
-   "date": "2026-12-21T17:26:40+00:00",
-   "link": "https://t.me/robota_rabota_kropivnitsky_2/28853"
-  },
-  {
-   "position": "Бариста",
-   "city": "Луцьк",
-   "district": "",
-   "salary": "від 15 000 грн",
-   "employment": "",
-   "date": "2026-12-21T17:26:38+00:00",
-   "link": "https://t.me/lutskq_rabota_vakansii/7134"
-  },
-  {
-   "position": "Адміністратор",
-   "city": "Тернопіль",
-   "district": "",
-   "salary": "",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-21T17:14:17+00:00",
-   "link": "https://t.me/workua_ternopil/66967"
   }
  ]
 }
