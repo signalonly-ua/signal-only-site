@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T10:37:23+00:00",
+ "updated": "2026-12-22T11:37:25+00:00",
  "news": [
+  {
+   "title": "Уперше відчули газон під лапами: зірки підтримали врятованих із лабораторії біглів",
+   "source": "РБК-Україна",
+   "link": "https://wave.rbc.ua/rus/pets/upershe-vidchuli-gazon-pid-lapami-zirki-pidtrimali-1797933145.html",
+   "photo": "data/news/2519d5dfb357.jpg",
+   "date": "2026-12-22"
+  },
   {
    "title": "Різдвяник скидає листя: чотири причини та способи врятувати рослину",
    "source": "УНІАН",
@@ -20,13 +27,6 @@
    "source": "DevUA",
    "link": "https://dev.ua/news/sense-bank-zapuskaie-sensejong-20",
    "photo": "data/news/601d1c830a14.jpg",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Провалився під лід: на Черкащині врятували чоловіка, який не міг дістатися берега",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/cherkasy/1468482-provalivsa-pid-lid-na-cerkasini-vratuvali-colovika-akij-ne-mig-distatisa-berega/",
-   "photo": "data/news/7e6b6707916b.jpg",
    "date": "2026-12-22"
   }
  ]
