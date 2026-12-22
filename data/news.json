@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T06:37:23+00:00",
+ "updated": "2026-12-22T07:37:23+00:00",
  "news": [
+  {
+   "title": "Провалився під лід: на Черкащині врятували чоловіка, який не міг дістатися берега",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/cherkasy/1468482-provalivsa-pid-lid-na-cerkasini-vratuvali-colovika-akij-ne-mig-distatisa-berega/",
+   "photo": "data/news/7e6b6707916b.jpg",
+   "date": "2026-12-22"
+  },
   {
    "title": "Секретний ШІ від OpenAI розв'язав одну із \"задач тисячоліття\" з нагородою в $1 млн",
    "source": "УНІАН",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/dnipro/1468339-sukali-kriz-tuman-u-dnipri-z-ricki-vratuvali-colovika-akij-provalivsa-pid-krigu/",
    "photo": "data/news/4732baea7e97.jpg",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Лілія Ребрик повернулася додому після гастролей і замилувала фото з чоловіком та трьома доньками",
-   "source": "ТСН",
-   "link": "https://tsn.ua/glamur/liliia-rebryk-povernulasia-dodomu-pislia-hastroley-i-zamyluvala-foto-z-cholovikom-ta-tryoma-donkamy-3249103.html",
-   "photo": "data/news/c60653bb60f5.jpg",
    "date": "2026-12-21"
   }
  ]

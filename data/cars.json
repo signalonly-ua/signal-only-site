@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:15:23+00:00",
+ "updated": "2026-12-22T07:15:24+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -17,20 +17,6 @@
     "data/cars/13752_2.jpg",
     "data/cars/13752_3.jpg",
     "data/cars/13752_4.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q7",
-   "year": 2014,
-   "price_usd": 11990,
-   "city": "Київ",
-   "pct": 29,
-   "market_usd": 16900,
-   "why": "на 29% дешевше за схожі (≈ $16 900)",
-   "link": "https://t.me/autofocus_ua_tg/74951",
-   "photo": "data/cars/13543.jpg",
-   "photos": [
-    "data/cars/13543.jpg"
    ]
   },
   {
@@ -201,23 +187,6 @@
    "photo": "data/cars/13979.jpg",
    "photos": [
     "data/cars/13979.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz GLE",
-   "year": 2019,
-   "price_usd": 23000,
-   "city": "Львів",
-   "pct": 43,
-   "market_usd": 40350,
-   "why": "на 43% дешевше за схожі (≈ $40 350)",
-   "link": "https://t.me/GoldCarsLviv/39394",
-   "photo": "data/cars/13541.jpg",
-   "photos": [
-    "data/cars/13541.jpg",
-    "data/cars/13541_2.jpg",
-    "data/cars/13541_3.jpg",
-    "data/cars/13541_4.jpg"
    ]
   },
   {
@@ -571,6 +540,32 @@
    "photos": [
     "data/cars/13726.jpg"
    ]
+  },
+  {
+   "title": "Mercedes-Benz GLS-Class",
+   "year": 2018,
+   "price_usd": 33900,
+   "city": "",
+   "pct": 15,
+   "market_usd": 39900,
+   "why": "на 15% дешевше за схожі (≈ $39 900)",
+   "link": "https://t.me/avtobazar_group/231548",
+   "photo": "data/cars/13744.jpg",
+   "photos": [
+    "data/cars/13744.jpg"
+   ]
+  },
+  {
+   "title": "Mazda 3",
+   "year": 2024,
+   "price_usd": 16990,
+   "city": "Харків",
+   "pct": 15,
+   "market_usd": 20000,
+   "why": "на 15% дешевше за схожі (≈ $20 000)",
+   "link": "https://t.me/autoparkua4/85561",
+   "photo": "",
+   "photos": []
   }
  ]
 }
