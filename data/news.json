@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T11:37:25+00:00",
+ "updated": "2026-12-22T12:37:23+00:00",
  "news": [
+  {
+   "title": "Хромосомний набір. У Китаї народилася перша дитина, зачата за допомогою незрілих сперматозоїдів",
+   "source": "NV",
+   "link": "https://techno.nv.ua/ukr/popscience/narodzhennya-ditini-z-nezrilih-statevih-klitin-batka-noviy-etap-reproduktivnoji-medicini-50670080.html",
+   "photo": "data/news/0f87e198d3c0.jpg",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Кейн, зірка Формули-1 та боксер: DAZN оголосила номінантів на спортивні нагороди 2026 року",
+   "source": "NV",
+   "link": "https://sport.nv.ua/ukr/football/dazn-fan-awards-2026-keyn-goland-i-yamal-sered-nominantiv-50670170.html",
+   "photo": "data/news/468a07730c19.jpg",
+   "date": "2026-12-22"
+  },
   {
    "title": "Уперше відчули газон під лапами: зірки підтримали врятованих із лабораторії біглів",
    "source": "РБК-Україна",
@@ -13,20 +27,6 @@
    "source": "УНІАН",
    "link": "https://www.unian.ua/curiosities/chomu-dekabrist-skidaye-listya-4-prichini-ta-sposobi-poryatunku-13599069.html",
    "photo": "data/news/8e27785dc67c.jpg",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "У бегонії сохнуть краї листя: як врятувати рослину в опалювальний сезон",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/useful/begoniyi-sohnut-krayi-listya-k-vryatuvati-1797928428.html",
-   "photo": "data/news/874e168528d5.jpg",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Sense Bank запускає Sensejong 2.0 — ігрову платформу із сезонними завданнями та винагородами",
-   "source": "DevUA",
-   "link": "https://dev.ua/news/sense-bank-zapuskaie-sensejong-20",
-   "photo": "data/news/601d1c830a14.jpg",
    "date": "2026-12-22"
   }
  ]
