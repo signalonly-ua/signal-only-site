@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-22T11:15:25+00:00",
+ "updated": "2026-12-22T15:15:25+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
+  {
+   "title": "BMW X5",
+   "year": 2025,
+   "price_usd": 47000,
+   "city": "Київ",
+   "pct": 48,
+   "market_usd": 90400,
+   "why": "на 48% дешевше за схожі (≈ $90 400)",
+   "link": "https://t.me/kievavto2/151975",
+   "photo": "data/cars/14126.jpg",
+   "photos": [
+    "data/cars/14126.jpg"
+   ]
+  },
+  {
+   "title": "BMW X5",
+   "year": 2014,
+   "price_usd": 13300,
+   "city": "Київ",
+   "pct": 34,
+   "market_usd": 20150,
+   "why": "на 34% дешевше за схожі (≈ $20 150)",
+   "link": "https://t.me/KievavtoSale/18868",
+   "photo": "data/cars/14119.jpg",
+   "photos": [
+    "data/cars/14119.jpg"
+   ]
+  },
   {
    "title": "Mercedes-Benz S-Class",
    "year": 2020,
@@ -20,31 +48,17 @@
    ]
   },
   {
-   "title": "BMW X4",
+   "title": "Mazda 3",
    "year": 2019,
-   "price_usd": 28900,
+   "price_usd": 14500,
    "city": "Київ",
    "pct": 22,
-   "market_usd": 37050,
-   "why": "на 22% дешевше за схожі (≈ $37 050)",
-   "link": "https://t.me/imperiya_auto/95986",
-   "photo": "data/cars/13633.jpg",
+   "market_usd": 18600,
+   "why": "на 22% дешевше за схожі (≈ $18 600)",
+   "link": "https://t.me/kievautotrade/11845",
+   "photo": "data/cars/14162.jpg",
    "photos": [
-    "data/cars/13633.jpg"
-   ]
-  },
-  {
-   "title": "Land Rover Range Rover",
-   "year": 2019,
-   "price_usd": 38900,
-   "city": "Київ",
-   "pct": 21,
-   "market_usd": 49250,
-   "why": "на 21% дешевше за схожі (≈ $49 250)",
-   "link": "https://t.me/kievautotrade/11818",
-   "photo": "data/cars/13614.jpg",
-   "photos": [
-    "data/cars/13614.jpg"
+    "data/cars/14162.jpg"
    ]
   },
   {
@@ -102,23 +116,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz E-Class",
-   "year": 1999,
-   "price_usd": 1000,
-   "city": "",
-   "pct": 60,
-   "market_usd": 2500,
-   "why": "на 60% дешевше за схожі (≈ $2 500)",
-   "link": "https://t.me/autobazarkropyvnytskyiua/36794",
-   "photo": "data/cars/13615.jpg",
-   "photos": [
-    "data/cars/13615.jpg",
-    "data/cars/13615_2.jpg",
-    "data/cars/13615_3.jpg",
-    "data/cars/13615_4.jpg"
-   ]
-  },
-  {
    "title": "BMW 5 Series",
    "year": 2015,
    "price_usd": 6800,
@@ -145,18 +142,6 @@
    "photos": [
     "data/cars/14071.jpg"
    ]
-  },
-  {
-   "title": "Ford Focus",
-   "year": 2013,
-   "price_usd": 3750,
-   "city": "",
-   "pct": 45,
-   "market_usd": 6800,
-   "why": "на 45% дешевше за схожі (≈ $6 800)",
-   "link": "https://t.me/kupim_avto_dp/7036",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "BMW X5",
@@ -190,37 +175,17 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2006,
-   "price_usd": 2600,
-   "city": "",
-   "pct": 43,
-   "market_usd": 4550,
-   "why": "на 43% дешевше за схожі (≈ $4 550)",
-   "link": "https://t.me/autobazar_kharkiv/45727",
-   "photo": "data/cars/13664.jpg",
-   "photos": [
-    "data/cars/13664.jpg",
-    "data/cars/13664_2.jpg",
-    "data/cars/13664_3.jpg",
-    "data/cars/13664_4.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Golf",
-   "year": 2001,
-   "price_usd": 2250,
-   "city": "Одеса",
+   "title": "Audi Q7",
+   "year": 2013,
+   "price_usd": 9600,
+   "city": "Дніпро",
    "pct": 38,
-   "market_usd": 3650,
-   "why": "на 38% дешевше за схожі (≈ $3 650)",
-   "link": "https://t.me/auto_price_odesa/17506",
-   "photo": "data/cars/13600.jpg",
+   "market_usd": 15500,
+   "why": "на 38% дешевше за схожі (≈ $15 500)",
+   "link": "https://t.me/kupim_avto_dp/7115",
+   "photo": "data/cars/14175.jpg",
    "photos": [
-    "data/cars/13600.jpg",
-    "data/cars/13600_2.jpg",
-    "data/cars/13600_3.jpg",
-    "data/cars/13600_4.jpg"
+    "data/cars/14175.jpg"
    ]
   },
   {
@@ -283,17 +248,17 @@
    ]
   },
   {
-   "title": "Volkswagen Touareg",
-   "year": 2016,
-   "price_usd": 16499,
-   "city": "",
+   "title": "Audi A4",
+   "year": 2005,
+   "price_usd": 3999,
+   "city": "Харків",
    "pct": 27,
-   "market_usd": 22600,
-   "why": "на 27% дешевше за схожі (≈ $22 600)",
-   "link": "https://t.me/avtobazar_group/231310",
-   "photo": "data/cars/13612.jpg",
+   "market_usd": 5500,
+   "why": "на 27% дешевше за схожі (≈ $5 500)",
+   "link": "https://t.me/avto_kh/106510",
+   "photo": "data/cars/14118.jpg",
    "photos": [
-    "data/cars/13612.jpg"
+    "data/cars/14118.jpg"
    ]
   },
   {
@@ -307,6 +272,20 @@
    "link": "https://t.me/autofocus_ua_tg/75233",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2006,
+   "price_usd": 5999,
+   "city": "",
+   "pct": 24,
+   "market_usd": 7900,
+   "why": "на 24% дешевше за схожі (≈ $7 900)",
+   "link": "https://t.me/avtobazar_group/232526",
+   "photo": "data/cars/14191.jpg",
+   "photos": [
+    "data/cars/14191.jpg"
+   ]
   },
   {
    "title": "Nissan Note",
@@ -348,20 +327,6 @@
    "photo": "data/cars/14060.jpg",
    "photos": [
     "data/cars/14060.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q7",
-   "year": 2014,
-   "price_usd": 13600,
-   "city": "Луцьк",
-   "pct": 20,
-   "market_usd": 17000,
-   "why": "на 20% дешевше за схожі (≈ $17 000)",
-   "link": "https://t.me/auto_ua777/25372",
-   "photo": "data/cars/13640.jpg",
-   "photos": [
-    "data/cars/13640.jpg"
    ]
   },
   {
@@ -512,6 +477,20 @@
    "photo": "data/cars/13726.jpg",
    "photos": [
     "data/cars/13726.jpg"
+   ]
+  },
+  {
+   "title": "Renault Megane",
+   "year": 2019,
+   "price_usd": 11500,
+   "city": "Харків",
+   "pct": 16,
+   "market_usd": 13700,
+   "why": "на 16% дешевше за схожі (≈ $13 700)",
+   "link": "https://t.me/avto_kh/106529",
+   "photo": "data/cars/14147.jpg",
+   "photos": [
+    "data/cars/14147.jpg"
    ]
   },
   {
