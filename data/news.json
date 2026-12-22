@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T17:37:33+00:00",
+ "updated": "2026-12-22T18:37:23+00:00",
  "news": [
+  {
+   "title": "Українську тенісистку визнали найкращою в Європі: хто отримав престижну нагороду",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/tennis/ukrayinsku-tenisistku-viznali-naykrashchoyu-1797963420.html",
+   "photo": "data/news/69104337a9a9.jpg",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Зеленський вручив енергетикам державні нагороди",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4197997-zelenskij-vruciv-energetikam-derzavni-nagorodi.html",
+   "photo": "data/news/e6586bb16499.jpg",
+   "date": "2026-12-22"
+  },
   {
    "title": "НОК України назвав найкращих спортсменів 2026 року: хто отримав нагороди",
    "source": "Суспільне",
@@ -13,20 +27,6 @@
    "source": "РБК-Україна",
    "link": "https://sport.rbc.ua/rus/othersport/nok-ogolosiv-naykrashchih-sportsmeniv-ukrayini-1797955480.html",
    "photo": "data/news/9b09d5439971.jpg",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Жінка народила дитину просто під час польоту: авіакомпанія приголомшила подарунком",
-   "source": "ТСН",
-   "link": "https://tsn.ua/svit/zinka-narodyla-dytynu-prosto-pid-chas-polyotu-aviakompaniia-pryholomshyla-podarunkom-3250403.html",
-   "photo": "data/news/da653573a38d.jpg",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Нагородження військових, звільнення керівників та наглядові ради: які рішення ухвалила Сумська облрада 22 грудня",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sumy/1468687-nagorodzenna-vijskovih-zvilnenna-kerivnikiv-ta-nagladovi-radi-aki-risenna-uhvalila-sumska-oblrada-22-grudna/",
-   "photo": "data/news/c43129d9e5f0.jpg",
    "date": "2026-12-22"
   }
  ]
