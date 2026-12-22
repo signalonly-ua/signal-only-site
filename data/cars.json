@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:15:25+00:00",
+ "updated": "2026-12-22T19:15:25+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -248,6 +248,18 @@
    ]
   },
   {
+   "title": "Land Rover Range Rover",
+   "year": 2012,
+   "price_usd": 16000,
+   "city": "",
+   "pct": 28,
+   "market_usd": 22200,
+   "why": "на 28% дешевше за схожі (≈ $22 200)",
+   "link": "https://t.me/kievavto2/152045",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "Audi A4",
    "year": 2005,
    "price_usd": 3999,
@@ -288,17 +300,17 @@
    ]
   },
   {
-   "title": "Nissan Note",
-   "year": 2018,
-   "price_usd": 9990,
-   "city": "",
-   "pct": 23,
-   "market_usd": 12950,
-   "why": "на 23% дешевше за схожі (≈ $12 950)",
-   "link": "https://t.me/autofocus_ua_tg/75054",
-   "photo": "data/cars/13697.jpg",
+   "title": "Skoda Octavia",
+   "year": 2013,
+   "price_usd": 7200,
+   "city": "Рівне",
+   "pct": 24,
+   "market_usd": 9450,
+   "why": "на 24% дешевше за схожі (≈ $9 450)",
+   "link": "https://t.me/avtobazar_group/232591",
+   "photo": "data/cars/14229.jpg",
    "photos": [
-    "data/cars/13697.jpg"
+    "data/cars/14229.jpg"
    ]
   },
   {
@@ -316,6 +328,20 @@
    ]
   },
   {
+   "title": "Opel Astra",
+   "year": 2013,
+   "price_usd": 5500,
+   "city": "Рівне",
+   "pct": 23,
+   "market_usd": 7150,
+   "why": "на 23% дешевше за схожі (≈ $7 150)",
+   "link": "https://t.me/lutsk_autobazar/33487",
+   "photo": "data/cars/14249.jpg",
+   "photos": [
+    "data/cars/14249.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz E-Class",
    "year": 2009,
    "price_usd": 7999,
@@ -327,6 +353,20 @@
    "photo": "data/cars/14060.jpg",
    "photos": [
     "data/cars/14060.jpg"
+   ]
+  },
+  {
+   "title": "BMW 7 Series",
+   "year": 2022,
+   "price_usd": 73000,
+   "city": "Львів",
+   "pct": 21,
+   "market_usd": 92400,
+   "why": "на 21% дешевше за схожі (≈ $92 400)",
+   "link": "https://t.me/kievavto2/152023",
+   "photo": "data/cars/14221.jpg",
+   "photos": [
+    "data/cars/14221.jpg"
    ]
   },
   {
@@ -466,6 +506,20 @@
    ]
   },
   {
+   "title": "Renault Fluence",
+   "year": 2014,
+   "price_usd": 6000,
+   "city": "",
+   "pct": 17,
+   "market_usd": 7250,
+   "why": "на 17% дешевше за схожі (≈ $7 250)",
+   "link": "https://t.me/Avto_Odesa/33166",
+   "photo": "data/cars/14255.jpg",
+   "photos": [
+    "data/cars/14255.jpg"
+   ]
+  },
+  {
    "title": "Audi A4",
    "year": 2017,
    "price_usd": 13700,
@@ -505,32 +559,6 @@
    "photo": "data/cars/13744.jpg",
    "photos": [
     "data/cars/13744.jpg"
-   ]
-  },
-  {
-   "title": "Mazda 3",
-   "year": 2024,
-   "price_usd": 16990,
-   "city": "Харків",
-   "pct": 15,
-   "market_usd": 20000,
-   "why": "на 15% дешевше за схожі (≈ $20 000)",
-   "link": "https://t.me/autoparkua4/85561",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Audi A4",
-   "year": 2018,
-   "price_usd": 14200,
-   "city": "Житомир",
-   "pct": 15,
-   "market_usd": 16700,
-   "why": "на 15% дешевше за схожі (≈ $16 700)",
-   "link": "https://t.me/KievavtoSale/18860",
-   "photo": "data/cars/14078.jpg",
-   "photos": [
-    "data/cars/14078.jpg"
    ]
   }
  ]
