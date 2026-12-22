@@ -1,56 +1,4 @@
 {
- "2026-12-21": {
-  "avatar_cars_20261221": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "BMW X5 · 2018",
-     "price": "$24 900",
-     "pct": 36,
-     "link": "https://t.me/imperiya_auto/95947",
-     "photo": "data/cars/13484.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Porsche Panamera · 2017",
-     "price": "$29 500",
-     "pct": 31,
-     "link": "https://t.me/imperiya_auto/95938",
-     "photo": "data/cars/13470.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Mercedes-Benz EQS · 2022",
-     "price": "$42 000",
-     "pct": 29,
-     "link": "https://t.me/kievavto2/151527",
-     "photo": "data/cars/13432.jpg"
-    }
-   ]
-  },
-  "avatar_cars2_20261221": {
-   "slot": "20:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Mercedes-Benz Vito · 2012",
-     "price": "$9 000",
-     "pct": 31,
-     "link": "https://t.me/avto1_zp/19367",
-     "photo": "data/cars/13389.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Skoda Fabia · 2008",
-     "price": "$3 900",
-     "pct": 23,
-     "link": "https://t.me/GoldCarsLviv/39301",
-     "photo": ""
-    }
-   ]
-  }
- },
  "2026-12-22": {
   "avatar_cars_20261222": {
    "slot": "16:15",
@@ -130,6 +78,58 @@
      "pct": 22,
      "link": "https://t.me/imperiya_auto/95986",
      "photo": "data/cars/13633.jpg"
+    }
+   ]
+  }
+ },
+ "2026-12-24": {
+  "avatar_cars_20261224": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "BMW X5 · 2025",
+     "price": "$47 000",
+     "pct": 48,
+     "link": "https://t.me/kievavto2/151975",
+     "photo": "data/cars/14126.jpg"
+    },
+    {
+     "place": 2,
+     "title": "BMW 5 Series · 2006",
+     "price": "$5 999",
+     "pct": 24,
+     "link": "https://t.me/avtobazar_group/232526",
+     "photo": "data/cars/14191.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Mazda 3 · 2019",
+     "price": "$14 500",
+     "pct": 22,
+     "link": "https://t.me/kievautotrade/11845",
+     "photo": "data/cars/14162.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20261224": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Opel Astra · 2006",
+     "price": "$2 300",
+     "pct": 47,
+     "link": "https://t.me/autobazarkhersonua/33281",
+     "photo": "data/cars/14071.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Opel Astra · 2013",
+     "price": "$5 500",
+     "pct": 23,
+     "link": "https://t.me/lutsk_autobazar/33487",
+     "photo": "data/cars/14249.jpg"
     }
    ]
   }
