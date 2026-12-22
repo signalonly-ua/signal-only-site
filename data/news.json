@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T08:37:23+00:00",
+ "updated": "2026-12-22T09:37:22+00:00",
  "news": [
+  {
+   "title": "Різдвяник скидає листя: чотири причини та способи врятувати рослину",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/chomu-dekabrist-skidaye-listya-4-prichini-ta-sposobi-poryatunku-13599069.html",
+   "photo": "data/news/8e27785dc67c.jpg",
+   "date": "2026-12-22"
+  },
   {
    "title": "У бегонії сохнуть краї листя: як врятувати рослину в опалювальний сезон",
    "source": "РБК-Україна",
@@ -21,13 +28,6 @@
    "link": "https://suspilne.media/cherkasy/1468482-provalivsa-pid-lid-na-cerkasini-vratuvali-colovika-akij-ne-mig-distatisa-berega/",
    "photo": "data/news/7e6b6707916b.jpg",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Секретний ШІ від OpenAI розв'язав одну із \"задач тисячоліття\" з нагородою в $1 млн",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/techno/neiroseti/shi-openai-rozv-yazav-zadachu-tisyacholittya-zagadka-1960-h-iz-nagorodoyu-v-1-mln-13598655.html",
-   "photo": "data/news/a1b019879886.jpg",
-   "date": "2026-12-21"
   }
  ]
 }
