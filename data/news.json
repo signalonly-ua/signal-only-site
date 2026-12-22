@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T12:37:23+00:00",
+ "updated": "2026-12-22T13:37:23+00:00",
  "news": [
+  {
+   "title": "Жінка народила дитину просто під час польоту: авіакомпанія приголомшила подарунком",
+   "source": "ТСН",
+   "link": "https://tsn.ua/svit/zinka-narodyla-dytynu-prosto-pid-chas-polyotu-aviakompaniia-pryholomshyla-podarunkom-3250403.html",
+   "photo": "data/news/da653573a38d.jpg",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Нагородження військових, звільнення керівників та наглядові ради: які рішення ухвалила Сумська облрада 22 грудня",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/sumy/1468687-nagorodzenna-vijskovih-zvilnenna-kerivnikiv-ta-nagladovi-radi-aki-risenna-uhvalila-sumska-oblrada-22-grudna/",
+   "photo": "data/news/c43129d9e5f0.jpg",
+   "date": "2026-12-22"
+  },
   {
    "title": "Хромосомний набір. У Китаї народилася перша дитина, зачата за допомогою незрілих сперматозоїдів",
    "source": "NV",
@@ -13,20 +27,6 @@
    "source": "NV",
    "link": "https://sport.nv.ua/ukr/football/dazn-fan-awards-2026-keyn-goland-i-yamal-sered-nominantiv-50670170.html",
    "photo": "data/news/468a07730c19.jpg",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Уперше відчули газон під лапами: зірки підтримали врятованих із лабораторії біглів",
-   "source": "РБК-Україна",
-   "link": "https://wave.rbc.ua/rus/pets/upershe-vidchuli-gazon-pid-lapami-zirki-pidtrimali-1797933145.html",
-   "photo": "data/news/2519d5dfb357.jpg",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Різдвяник скидає листя: чотири причини та способи врятувати рослину",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/curiosities/chomu-dekabrist-skidaye-listya-4-prichini-ta-sposobi-poryatunku-13599069.html",
-   "photo": "data/news/8e27785dc67c.jpg",
    "date": "2026-12-22"
   }
  ]
