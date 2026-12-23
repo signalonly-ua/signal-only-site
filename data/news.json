@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T20:37:23+00:00",
+ "updated": "2026-12-23T21:37:33+00:00",
  "news": [
+  {
+   "title": "Генасамблея ООН вперше в історії призначила жінку на чолі організації",
+   "source": "РБК-Україна",
+   "link": "https://www.rbc.ua/rus/news/genasambleya-oon-vpershe-istoriyi-priznachila-1798059474.html",
+   "photo": "data/news/0baa8cb3134f.jpg",
+   "date": "2026-12-23"
+  },
   {
    "title": "Троє лелек, ворона Квазімодо та інші: жителька Чернігівщини прихистила чотири десятки врятованих тварин",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "УНІАН",
    "link": "https://www.unian.ua/lite/astrology/numerologiya-za-misyacem-narodzhennya-u-lyudey-yaki-narodilisya-v-ci-misyaci-naychistishi-dushi-13600875.html",
    "photo": "data/news/f4fdb7add3d1.jpg",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Беллінгем отримав особливу нагороду в Англії: якої честі удостоїли зірку \"Реала\"",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/football/bellingem-otrimav-osoblivu-nagorodu-angliyi-1798031961.html",
-   "photo": "data/news/214e9dff287b.jpg",
    "date": "2026-12-23"
   }
  ]
