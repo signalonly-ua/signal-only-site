@@ -1,9 +1,16 @@
 {
- "updated": "2026-12-23T10:37:23+00:00",
+ "updated": "2026-12-23T11:37:24+00:00",
  "news": [
   {
-   "title": "Зеленський нагородив відзнакою «За мужність та відвагу» Східне регіональне управління ДПСУ",
+   "title": "Зеленський нагородив сімох військових та викладача КПІ за захист інформаційного простору України",
    "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4198178-zelenskij-nagorodiv-simoh-vijskovih-ta-vikladaca-kpi-za-zahist-informacijnogo-prostoru-ukraini.html",
+   "photo": "data/news/89bf891e7f1d.jpg",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Зеленський нагородив відзнакою «За мужність та відвагу» Східне регіональне управління ДПСУ",
+   "source": "Укрінформ: суспільство",
    "link": "https://www.ukrinform.ua/rubric-society/4198134-zelenskij-nagorodiv-vidznakou-za-muznist-ta-vidvagu-shidne-regionalne-upravlinna-dpsu.html",
    "photo": "data/news/0872349eb2d9.jpg",
    "date": "2026-12-23"
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/glamur/divchyna-volodymyra-dantesa-zamyluvala-yikhnim-shchaslyvym-foto-iakyy-vyhliad-maye-para-3250939.html",
    "photo": "data/news/ff6a126cf91e.jpg",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Як врятувати орхідею, що в'яне: квіткарі використовують простий домашній розчин",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/curiosities/yak-vryatuvati-orhideyu-za-dopomogoyu-chasniku-ta-medu-recept-pidzhivlennya-13600158.html",
-   "photo": "data/news/09faa7a5b521.jpg",
    "date": "2026-12-23"
   }
  ]
