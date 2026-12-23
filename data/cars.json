@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:15:26+00:00",
+ "updated": "2026-12-23T15:16:44+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -14,6 +14,20 @@
    "photo": "data/cars/14126.jpg",
    "photos": [
     "data/cars/14126.jpg"
+   ]
+  },
+  {
+   "title": "BMW X3",
+   "year": 2023,
+   "price_usd": 30950,
+   "city": "Київ",
+   "pct": 38,
+   "market_usd": 49900,
+   "why": "на 38% дешевше за схожі (≈ $49 900)",
+   "link": "https://t.me/autosellkyiv/67495",
+   "photo": "data/cars/14362.jpg",
+   "photos": [
+    "data/cars/14362.jpg"
    ]
   },
   {
@@ -42,6 +56,20 @@
    "photo": "data/cars/14162.jpg",
    "photos": [
     "data/cars/14162.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz GLS-Class",
+   "year": 2016,
+   "price_usd": 25000,
+   "city": "Київ",
+   "pct": 19,
+   "market_usd": 30850,
+   "why": "на 19% дешевше за схожі (≈ $30 850)",
+   "link": "https://t.me/autoodesa/65558",
+   "photo": "data/cars/14375.jpg",
+   "photos": [
+    "data/cars/14375.jpg"
    ]
   },
   {
@@ -228,6 +256,34 @@
    ]
   },
   {
+   "title": "Jeep Cherokee",
+   "year": 2018,
+   "price_usd": 9600,
+   "city": "",
+   "pct": 37,
+   "market_usd": 15250,
+   "why": "на 37% дешевше за схожі (≈ $15 250)",
+   "link": "https://t.me/avtobazar_group/232888",
+   "photo": "data/cars/14386.jpg",
+   "photos": [
+    "data/cars/14386.jpg"
+   ]
+  },
+  {
+   "title": "Chevrolet Cruze",
+   "year": 2016,
+   "price_usd": 5600,
+   "city": "",
+   "pct": 35,
+   "market_usd": 8600,
+   "why": "на 35% дешевше за схожі (≈ $8 600)",
+   "link": "https://t.me/autobazar_odessa/53266",
+   "photo": "data/cars/14392.jpg",
+   "photos": [
+    "data/cars/14392.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz S-Class",
    "year": 2006,
    "price_usd": 7500,
@@ -238,10 +294,7 @@
    "link": "https://t.me/ua_autobazar/80253",
    "photo": "data/cars/13943.jpg",
    "photos": [
-    "data/cars/13943.jpg",
-    "data/cars/13943_2.jpg",
-    "data/cars/13943_3.jpg",
-    "data/cars/13943_4.jpg"
+    "data/cars/13943.jpg"
    ]
   },
   {
@@ -310,6 +363,20 @@
    "photo": "data/cars/14118.jpg",
    "photos": [
     "data/cars/14118.jpg"
+   ]
+  },
+  {
+   "title": "Opel Astra",
+   "year": 2011,
+   "price_usd": 4100,
+   "city": "",
+   "pct": 27,
+   "market_usd": 5600,
+   "why": "на 27% дешевше за схожі (≈ $5 600)",
+   "link": "https://t.me/autobazar_nikolaev/42336",
+   "photo": "data/cars/14396.jpg",
+   "photos": [
+    "data/cars/14396.jpg"
    ]
   },
   {
@@ -451,20 +518,6 @@
    ]
   },
   {
-   "title": "Audi A4",
-   "year": 2017,
-   "price_usd": 13000,
-   "city": "",
-   "pct": 19,
-   "market_usd": 16050,
-   "why": "на 19% дешевше за схожі (≈ $16 050)",
-   "link": "https://t.me/KievavtoSale/18825",
-   "photo": "data/cars/13776.jpg",
-   "photos": [
-    "data/cars/13776.jpg"
-   ]
-  },
-  {
    "title": "Nissan Leaf",
    "year": 2018,
    "price_usd": 10490,
@@ -493,70 +546,16 @@
    ]
   },
   {
-   "title": "BMW 5 Series",
-   "year": 2014,
-   "price_usd": 11990,
+   "title": "Volkswagen Golf",
+   "year": 2007,
+   "price_usd": 4530,
    "city": "Львів",
-   "pct": 18,
-   "market_usd": 14600,
-   "why": "на 18% дешевше за схожі (≈ $14 600)",
-   "link": "https://t.me/autoparkua4/85563",
+   "pct": 19,
+   "market_usd": 5600,
+   "why": "на 19% дешевше за схожі (≈ $5 600)",
+   "link": "https://t.me/autoparkua4/85593",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Land Rover Range Rover",
-   "year": 2019,
-   "price_usd": 40000,
-   "city": "Дніпро",
-   "pct": 18,
-   "market_usd": 48800,
-   "why": "на 18% дешевше за схожі (≈ $48 800)",
-   "link": "https://t.me/kievavto2/151860",
-   "photo": "data/cars/13931.jpg",
-   "photos": [
-    "data/cars/13931.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2017,
-   "price_usd": 10900,
-   "city": "",
-   "pct": 18,
-   "market_usd": 13300,
-   "why": "на 18% дешевше за схожі (≈ $13 300)",
-   "link": "https://t.me/metra_avto/8339",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Ford Fusion",
-   "year": 2020,
-   "price_usd": 10200,
-   "city": "",
-   "pct": 18,
-   "market_usd": 12450,
-   "why": "на 18% дешевше за схожі (≈ $12 450)",
-   "link": "https://t.me/Avto_Odesa/33087",
-   "photo": "data/cars/14024.jpg",
-   "photos": [
-    "data/cars/14024.jpg"
-   ]
-  },
-  {
-   "title": "BMW X7",
-   "year": 2022,
-   "price_usd": 63000,
-   "city": "Львів",
-   "pct": 17,
-   "market_usd": 75900,
-   "why": "на 17% дешевше за схожі (≈ $75 900)",
-   "link": "https://t.me/kievavto2/151899",
-   "photo": "data/cars/14004.jpg",
-   "photos": [
-    "data/cars/14004.jpg"
-   ]
   }
  ]
 }
