@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:16:45+00:00",
+ "updated": "2026-12-23T23:16:47+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -70,20 +70,6 @@
    "photo": "data/cars/14375.jpg",
    "photos": [
     "data/cars/14375.jpg"
-   ]
-  },
-  {
-   "title": "Mazda 3",
-   "year": 2016,
-   "price_usd": 9500,
-   "city": "Київ",
-   "pct": 17,
-   "market_usd": 11450,
-   "why": "на 17% дешевше за схожі (≈ $11 450)",
-   "link": "https://t.me/avtobazar_ukraina/94022",
-   "photo": "data/cars/13857.jpg",
-   "photos": [
-    "data/cars/13857.jpg"
    ]
   },
   {
@@ -402,6 +388,20 @@
    "photo": "data/cars/14229.jpg",
    "photos": [
     "data/cars/14229.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Jetta",
+   "year": 2013,
+   "price_usd": 6422,
+   "city": "",
+   "pct": 24,
+   "market_usd": 8450,
+   "why": "на 24% дешевше за схожі (≈ $8 450)",
+   "link": "https://t.me/avtobazar_group/233104",
+   "photo": "data/cars/14467.jpg",
+   "photos": [
+    "data/cars/14467.jpg"
    ]
   },
   {

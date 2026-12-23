@@ -1,35 +1,4 @@
 {
- "2026-12-22": {
-  "avatar_cars_20261222": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Mercedes-Benz E-Class · 1999",
-     "price": "$1 000",
-     "pct": 60,
-     "link": "https://t.me/autobazarkropyvnytskyiua/36794",
-     "photo": "data/cars/13615.jpg"
-    },
-    {
-     "place": 2,
-     "title": "BMW X5 · 2006",
-     "price": "$6 100",
-     "pct": 45,
-     "link": "https://t.me/autobazarchernihivua/36321",
-     "photo": "data/cars/13841.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Mercedes-Benz S-Class · 2020",
-     "price": "$45 000",
-     "pct": 31,
-     "link": "https://t.me/imperiya_auto/96031",
-     "photo": "data/cars/13752.jpg"
-    }
-   ]
-  }
- },
  "2026-12-23": {
   "avatar_cars_20261223": {
    "slot": "16:15",
@@ -130,6 +99,58 @@
      "pct": 21,
      "link": "https://t.me/kievavto2/152023",
      "photo": "data/cars/14221.jpg"
+    }
+   ]
+  }
+ },
+ "2026-12-25": {
+  "avatar_cars_20261225": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Subaru Forester · 2014",
+     "price": "$7 300",
+     "pct": 38,
+     "link": "https://t.me/autobazarlvivua/49029",
+     "photo": "data/cars/14315.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Mercedes-Benz GLS-Class · 2017",
+     "price": "$24 000",
+     "pct": 28,
+     "link": "https://t.me/avto_kh/106552",
+     "photo": "data/cars/14322.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Audi A4 · 2005",
+     "price": "$3 999",
+     "pct": 27,
+     "link": "https://t.me/avto_kh/106510",
+     "photo": "data/cars/14118.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20261225": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Kia Niro · 2018",
+     "price": "$12 500",
+     "pct": 26,
+     "link": "https://t.me/borodaautoo/16615",
+     "photo": "data/cars/14326.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Opel Astra · 2013",
+     "price": "$5 500",
+     "pct": 23,
+     "link": "https://t.me/lutsk_autobazar/33487",
+     "photo": "data/cars/14249.jpg"
     }
    ]
   }
