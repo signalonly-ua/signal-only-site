@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T11:37:24+00:00",
+ "updated": "2026-12-23T12:37:23+00:00",
  "news": [
+  {
+   "title": "Покинута вівчарка знайшла прихисток у волинських прикордонників і народила 11 цуценят",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/lutsk/1469108-pokinuta-vivcarka-znajsla-prihistok-u-volinskih-prikordonnikiv-i-narodila-11-cucenat/",
+   "photo": "data/news/bdbbe6575a2a.jpg",
+   "date": "2026-12-23"
+  },
   {
    "title": "Зеленський нагородив сімох військових та викладача КПІ за захист інформаційного простору України",
    "source": "Укрінформ",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/chernihiv/1469013-prezident-zelenskij-vidznaciv-simoh-energetikiv-z-cernigivsini-derzavnimi-nagorodami-ta-zvannami/",
    "photo": "data/news/1307c8a6fcf0.jpg",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Дівчина Володимира Дантеса замилувала їхнім щасливим фото: який вигляд має пара",
-   "source": "ТСН",
-   "link": "https://tsn.ua/glamur/divchyna-volodymyra-dantesa-zamyluvala-yikhnim-shchaslyvym-foto-iakyy-vyhliad-maye-para-3250939.html",
-   "photo": "data/news/ff6a126cf91e.jpg",
    "date": "2026-12-23"
   }
  ]
