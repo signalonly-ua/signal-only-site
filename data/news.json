@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T12:37:23+00:00",
+ "updated": "2026-12-23T13:37:26+00:00",
  "news": [
+  {
+   "title": "Беллінгем отримав особливу нагороду в Англії: якої честі удостоїли зірку \"Реала\"",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/football/bellingem-otrimav-osoblivu-nagorodu-angliyi-1798031961.html",
+   "photo": "data/news/214e9dff287b.jpg",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Найщасливіші люди завжди роблять ці 7 речей",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/shchaslivi-lyudi-znayut-odin-sekret-7-dribnic-yaki-roblyat-jihnye-zhittya-krashchim-13600275.html",
+   "photo": "data/news/09510413f026.jpg",
+   "date": "2026-12-23"
+  },
   {
    "title": "Покинута вівчарка знайшла прихисток у волинських прикордонників і народила 11 цуценят",
    "source": "Суспільне",
@@ -10,23 +24,9 @@
   },
   {
    "title": "Зеленський нагородив сімох військових та викладача КПІ за захист інформаційного простору України",
-   "source": "Укрінформ",
+   "source": "Укрінформ: суспільство",
    "link": "https://www.ukrinform.ua/rubric-society/4198178-zelenskij-nagorodiv-simoh-vijskovih-ta-vikladaca-kpi-za-zahist-informacijnogo-prostoru-ukraini.html",
    "photo": "data/news/89bf891e7f1d.jpg",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Зеленський нагородив відзнакою «За мужність та відвагу» Східне регіональне управління ДПСУ",
-   "source": "Укрінформ: суспільство",
-   "link": "https://www.ukrinform.ua/rubric-society/4198134-zelenskij-nagorodiv-vidznakou-za-muznist-ta-vidvagu-shidne-regionalne-upravlinna-dpsu.html",
-   "photo": "data/news/0872349eb2d9.jpg",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Президент Зеленський відзначив сімох енергетиків з Чернігівщини державними нагородами та званнями",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/chernihiv/1469013-prezident-zelenskij-vidznaciv-simoh-energetikiv-z-cernigivsini-derzavnimi-nagorodami-ta-zvannami/",
-   "photo": "data/news/1307c8a6fcf0.jpg",
    "date": "2026-12-23"
   }
  ]
