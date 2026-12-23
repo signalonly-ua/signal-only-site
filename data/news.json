@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T08:37:26+00:00",
+ "updated": "2026-12-23T09:37:23+00:00",
  "news": [
+  {
+   "title": "Зеленський нагородив відзнакою «За мужність та відвагу» Східне регіональне управління ДПСУ",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4198134-zelenskij-nagorodiv-vidznakou-za-muznist-ta-vidvagu-shidne-regionalne-upravlinna-dpsu.html",
+   "photo": "data/news/0872349eb2d9.jpg",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Президент Зеленський відзначив сімох енергетиків з Чернігівщини державними нагородами та званнями",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/chernihiv/1469013-prezident-zelenskij-vidznaciv-simoh-energetikiv-z-cernigivsini-derzavnimi-nagorodami-ta-zvannami/",
+   "photo": "data/news/1307c8a6fcf0.jpg",
+   "date": "2026-12-23"
+  },
   {
    "title": "Дівчина Володимира Дантеса замилувала їхнім щасливим фото: який вигляд має пара",
    "source": "ТСН",
@@ -14,20 +28,6 @@
    "link": "https://www.unian.ua/curiosities/yak-vryatuvati-orhideyu-za-dopomogoyu-chasniku-ta-medu-recept-pidzhivlennya-13600158.html",
    "photo": "data/news/09faa7a5b521.jpg",
    "date": "2026-12-23"
-  },
-  {
-   "title": "День тижня, коли ви народилися, підкаже вашу ідеальну породу котів",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/curiosities/yaka-poroda-kotiv-pidhodit-vam-za-dnem-narodzhennya-vidpovid-astrologiv-13600125.html",
-   "photo": "data/news/c0843042d371.jpg",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Президент Зеленський нагородив шістьох енергетиків з Івано-Франківщини. Кого саме",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/ivano-frankivsk/1468913-prezident-zelenskij-nagorodiv-sistoh-energetikiv-z-ivano-frankivsini-kogo-same/",
-   "photo": "data/news/baa21030e4c8.jpg",
-   "date": "2026-12-22"
   }
  ]
 }
