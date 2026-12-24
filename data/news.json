@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-24T08:37:25+00:00",
+ "updated": "2026-12-24T09:37:23+00:00",
  "news": [
   {
-   "title": "Наука має жіночі обличчя: у Києві відбулася VIII церемонія нагородження премії L’Oréal-UNESCO «Для жінок у науці»",
-   "source": "NV",
-   "link": "https://nv.ua/ukr/project/premiya-dlya-zhinok-u-nauci-2026-kogo-nagorodiv-l-oreal-u-kiyevi-50669266.html",
-   "photo": "data/news/88dadd2117ad.jpg",
+   "title": "Чому кутя виходить сухою: 5 поширених помилок під час приготування та як врятувати різдвяну страву",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/useful/chomu-kutya-vihodit-suhoyu-5-poshirenih-pomilok-1798039037.html",
+   "photo": "data/news/4a9283406c7b.jpg",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Провалилися під кригу: на Черкащині за добу врятували двох людей",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/cherkasy/1469468-provalilisa-pid-krigu-na-cerkasini-za-dobu-vratuvali-dvoh-ludej/",
+   "photo": "data/news/726b6b0bd0b4.jpg",
    "date": "2026-12-24"
   },
   {
@@ -14,13 +21,6 @@
    "link": "https://styler.rbc.ua/rus/useful/ditina-narodilasya-poza-shlyubom-ki-prava-1798029889.html",
    "photo": "data/news/c10afddb8c0c.jpg",
    "date": "2026-12-24"
-  },
-  {
-   "title": "Генасамблея ООН вперше в історії призначила жінку на чолі організації",
-   "source": "РБК-Україна",
-   "link": "https://www.rbc.ua/rus/news/genasambleya-oon-vpershe-istoriyi-priznachila-1798059474.html",
-   "photo": "data/news/0baa8cb3134f.jpg",
-   "date": "2026-12-23"
   },
   {
    "title": "Троє лелек, ворона Квазімодо та інші: жителька Чернігівщини прихистила чотири десятки врятованих тварин",
