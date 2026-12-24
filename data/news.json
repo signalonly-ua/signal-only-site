@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-24T12:37:23+00:00",
+ "updated": "2026-12-24T13:37:24+00:00",
  "news": [
+  {
+   "title": "У Подільському зоопарку на Вінниччині напередодні Різдва народилися козенята та ягнята",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/vinnytsia/1469691-u-podilskomu-zooparku-na-vinniccini-naperedodni-rizdva-narodilisa-kozenata-ta-agnata/",
+   "photo": "data/news/9cad23dbfc72.jpg",
+   "date": "2026-12-24"
+  },
   {
    "title": "Зеленський відзначив нагородами та присвоїв почесні звання 28 підприємцям і представникам бізнесу",
    "source": "Укрінформ",
@@ -20,13 +27,6 @@
    "source": "РБК-Україна",
    "link": "https://styler.rbc.ua/rus/useful/chomu-kutya-vihodit-suhoyu-5-poshirenih-pomilok-1798039037.html",
    "photo": "data/news/4a9283406c7b.jpg",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Провалилися під кригу: на Черкащині за добу врятували двох людей",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/cherkasy/1469468-provalilisa-pid-krigu-na-cerkasini-za-dobu-vratuvali-dvoh-ludej/",
-   "photo": "data/news/726b6b0bd0b4.jpg",
    "date": "2026-12-24"
   }
  ]
