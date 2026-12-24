@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:16:48+00:00",
+ "updated": "2026-12-24T15:16:48+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -129,6 +129,20 @@
    ]
   },
   {
+   "title": "Volkswagen Touareg",
+   "year": 2014,
+   "price_usd": 17950,
+   "city": "Київ",
+   "pct": 15,
+   "market_usd": 21100,
+   "why": "на 15% дешевше за схожі (≈ $21 100)",
+   "link": "https://t.me/kievautotrade/11901",
+   "photo": "data/cars/14529.jpg",
+   "photos": [
+    "data/cars/14529.jpg"
+   ]
+  },
+  {
    "title": "BMW 5 Series",
    "year": 2015,
    "price_usd": 6800,
@@ -171,20 +185,6 @@
    ]
   },
   {
-   "title": "Volkswagen Touran",
-   "year": 2008,
-   "price_usd": 3800,
-   "city": "",
-   "pct": 44,
-   "market_usd": 6800,
-   "why": "на 44% дешевше за схожі (≈ $6 800)",
-   "link": "https://t.me/autobazarchernihivua/36352",
-   "photo": "data/cars/13979.jpg",
-   "photos": [
-    "data/cars/13979.jpg"
-   ]
-  },
-  {
    "title": "MINI Cooper",
    "year": 2015,
    "price_usd": 7489,
@@ -210,6 +210,20 @@
    "photo": "data/cars/14305.jpg",
    "photos": [
     "data/cars/14305.jpg"
+   ]
+  },
+  {
+   "title": "Honda CR-V",
+   "year": 2007,
+   "price_usd": 5700,
+   "city": "",
+   "pct": 40,
+   "market_usd": 9500,
+   "why": "на 40% дешевше за схожі (≈ $9 500)",
+   "link": "https://t.me/autobazarcherkasyua/35835",
+   "photo": "data/cars/14535.jpg",
+   "photos": [
+    "data/cars/14535.jpg"
    ]
   },
   {
@@ -255,6 +269,20 @@
    ]
   },
   {
+   "title": "BMW 5 Series",
+   "year": 1999,
+   "price_usd": 3200,
+   "city": "Львів",
+   "pct": 36,
+   "market_usd": 5000,
+   "why": "на 36% дешевше за схожі (≈ $5 000)",
+   "link": "https://t.me/avtobazar_group/233263",
+   "photo": "data/cars/14518.jpg",
+   "photos": [
+    "data/cars/14518.jpg"
+   ]
+  },
+  {
    "title": "Chevrolet Cruze",
    "year": 2016,
    "price_usd": 5600,
@@ -283,20 +311,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2006,
-   "price_usd": 7500,
-   "city": "",
-   "pct": 34,
-   "market_usd": 11350,
-   "why": "на 34% дешевше за схожі (≈ $11 350)",
-   "link": "https://t.me/ua_autobazar/80253",
-   "photo": "data/cars/13943.jpg",
-   "photos": [
-    "data/cars/13943.jpg"
-   ]
-  },
-  {
    "title": "Opel Astra",
    "year": 2016,
    "price_usd": 7100,
@@ -322,6 +336,20 @@
    "photo": "data/cars/14048.jpg",
    "photos": [
     "data/cars/14048.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2008,
+   "price_usd": 5500,
+   "city": "Запоріжжя",
+   "pct": 29,
+   "market_usd": 7750,
+   "why": "на 29% дешевше за схожі (≈ $7 750)",
+   "link": "https://t.me/avto1_zp/19736",
+   "photo": "data/cars/14568.jpg",
+   "photos": [
+    "data/cars/14568.jpg"
    ]
   },
   {
@@ -530,34 +558,6 @@
    "photo": "data/cars/14411.jpg",
    "photos": [
     "data/cars/14411.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Tiguan",
-   "year": 2016,
-   "price_usd": 11200,
-   "city": "Полтава",
-   "pct": 20,
-   "market_usd": 14000,
-   "why": "на 20% дешевше за схожі (≈ $14 000)",
-   "link": "https://t.me/borodaautoo/16625",
-   "photo": "data/cars/14340.jpg",
-   "photos": [
-    "data/cars/14340.jpg"
-   ]
-  },
-  {
-   "title": "Ford Edge",
-   "year": 2019,
-   "price_usd": 14700,
-   "city": "Вінниця",
-   "pct": 19,
-   "market_usd": 18150,
-   "why": "на 19% дешевше за схожі (≈ $18 150)",
-   "link": "https://t.me/sgaevskiy/29174",
-   "photo": "data/cars/14098.jpg",
-   "photos": [
-    "data/cars/14098.jpg"
    ]
   }
  ]
