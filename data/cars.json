@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:16:47+00:00",
+ "updated": "2026-12-24T11:16:48+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -143,6 +143,20 @@
    ]
   },
   {
+   "title": "Audi A6",
+   "year": 2017,
+   "price_usd": 7600,
+   "city": "",
+   "pct": 55,
+   "market_usd": 16900,
+   "why": "на 55% дешевше за схожі (≈ $16 900)",
+   "link": "https://t.me/autobazarchernihivua/36389",
+   "photo": "data/cars/14502.jpg",
+   "photos": [
+    "data/cars/14502.jpg"
+   ]
+  },
+  {
    "title": "Opel Astra",
    "year": 2006,
    "price_usd": 2300,
@@ -255,6 +269,20 @@
    ]
   },
   {
+   "title": "Hyundai Tucson",
+   "year": 2015,
+   "price_usd": 9999,
+   "city": "Львів",
+   "pct": 35,
+   "market_usd": 15400,
+   "why": "на 35% дешевше за схожі (≈ $15 400)",
+   "link": "https://t.me/GoldCarsLviv/39613",
+   "photo": "data/cars/14480.jpg",
+   "photos": [
+    "data/cars/14480.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz S-Class",
    "year": 2006,
    "price_usd": 7500,
@@ -351,6 +379,20 @@
    ]
   },
   {
+   "title": "Nissan X-Trail",
+   "year": 2010,
+   "price_usd": 7500,
+   "city": "Запоріжжя",
+   "pct": 27,
+   "market_usd": 10250,
+   "why": "на 27% дешевше за схожі (≈ $10 250)",
+   "link": "https://t.me/avto1_zp/19712",
+   "photo": "data/cars/14498.jpg",
+   "photos": [
+    "data/cars/14498.jpg"
+   ]
+  },
+  {
    "title": "Kia Niro",
    "year": 2018,
    "price_usd": 12500,
@@ -365,16 +407,18 @@
    ]
   },
   {
-   "title": "Ford Focus",
-   "year": 2008,
-   "price_usd": 3490,
-   "city": "",
+   "title": "Skoda Octavia",
+   "year": 2018,
+   "price_usd": 9750,
+   "city": "Харків",
    "pct": 25,
-   "market_usd": 4650,
-   "why": "на 25% дешевше за схожі (≈ $4 650)",
-   "link": "https://t.me/autofocus_ua_tg/75233",
-   "photo": "",
-   "photos": []
+   "market_usd": 13000,
+   "why": "на 25% дешевше за схожі (≈ $13 000)",
+   "link": "https://t.me/avto_kh/106576",
+   "photo": "data/cars/14490.jpg",
+   "photos": [
+    "data/cars/14490.jpg"
+   ]
   },
   {
    "title": "BMW 5 Series",
@@ -489,20 +533,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2022,
-   "price_usd": 79900,
-   "city": "",
-   "pct": 20,
-   "market_usd": 99900,
-   "why": "на 20% дешевше за схожі (≈ $99 900)",
-   "link": "https://t.me/imperiya_auto/96088",
-   "photo": "data/cars/13879.jpg",
-   "photos": [
-    "data/cars/13879.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Tiguan",
    "year": 2016,
    "price_usd": 11200,
@@ -514,20 +544,6 @@
    "photo": "data/cars/14340.jpg",
    "photos": [
     "data/cars/14340.jpg"
-   ]
-  },
-  {
-   "title": "Nissan Leaf",
-   "year": 2018,
-   "price_usd": 10490,
-   "city": "",
-   "pct": 19,
-   "market_usd": 12950,
-   "why": "на 19% дешевше за схожі (≈ $12 950)",
-   "link": "https://t.me/autofocus_ua_tg/75244",
-   "photo": "data/cars/13917.jpg",
-   "photos": [
-    "data/cars/13917.jpg"
    ]
   },
   {
@@ -543,18 +559,6 @@
    "photos": [
     "data/cars/14098.jpg"
    ]
-  },
-  {
-   "title": "Volkswagen Golf",
-   "year": 2007,
-   "price_usd": 4530,
-   "city": "Львів",
-   "pct": 19,
-   "market_usd": 5600,
-   "why": "на 19% дешевше за схожі (≈ $5 600)",
-   "link": "https://t.me/autoparkua4/85593",
-   "photo": "",
-   "photos": []
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-24T10:37:23+00:00",
+ "updated": "2026-12-24T11:37:24+00:00",
  "news": [
+  {
+   "title": "Військового з Тернопільщини нагородили «Золотим хрестом»",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/ternopil/1469563-vijskovogo-z-ternopilsini-nagorodili-zolotim-hrestom-6/",
+   "photo": "data/news/6a5873f20e81.jpg",
+   "date": "2026-12-24"
+  },
   {
    "title": "Чому кутя виходить сухою: 5 поширених помилок під час приготування та як врятувати різдвяну страву",
    "source": "РБК-Україна",
@@ -21,13 +28,6 @@
    "link": "https://styler.rbc.ua/rus/useful/ditina-narodilasya-poza-shlyubom-ki-prava-1798029889.html",
    "photo": "data/news/c10afddb8c0c.jpg",
    "date": "2026-12-24"
-  },
-  {
-   "title": "Троє лелек, ворона Квазімодо та інші: жителька Чернігівщини прихистила чотири десятки врятованих тварин",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/chernihiv/1469205-troe-lelek-vorona-kvazimodo-ta-insi-zitelka-cernigivsini-prihistila-cotiri-desatki-vratovanih-tvarin/",
-   "photo": "data/news/8ef56c30d3b2.jpg",
-   "date": "2026-12-23"
   }
  ]
 }
