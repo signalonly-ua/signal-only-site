@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:16:48+00:00",
+ "updated": "2026-12-24T19:16:48+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -73,20 +73,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2022,
-   "price_usd": 76000,
-   "city": "Київ",
-   "pct": 17,
-   "market_usd": 91550,
-   "why": "на 17% дешевше за схожі (≈ $91 550)",
-   "link": "https://t.me/kievavto2/151906",
-   "photo": "data/cars/14019.jpg",
-   "photos": [
-    "data/cars/14019.jpg"
-   ]
-  },
-  {
    "title": "Land Rover Range Rover",
    "year": 2019,
    "price_usd": 38000,
@@ -140,20 +126,6 @@
    "photo": "data/cars/14529.jpg",
    "photos": [
     "data/cars/14529.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2015,
-   "price_usd": 6800,
-   "city": "Івано-Франківськ",
-   "pct": 56,
-   "market_usd": 15450,
-   "why": "на 56% дешевше за схожі (≈ $15 450)",
-   "link": "https://t.me/ua_autobazar/80263",
-   "photo": "data/cars/14040.jpg",
-   "photos": [
-    "data/cars/14040.jpg"
    ]
   },
   {
@@ -322,20 +294,6 @@
    "photo": "data/cars/14104.jpg",
    "photos": [
     "data/cars/14104.jpg"
-   ]
-  },
-  {
-   "title": "Renault Megane",
-   "year": 2012,
-   "price_usd": 5100,
-   "city": "",
-   "pct": 29,
-   "market_usd": 7200,
-   "why": "на 29% дешевше за схожі (≈ $7 200)",
-   "link": "https://t.me/autobazarzhytomyr/43562",
-   "photo": "data/cars/14048.jpg",
-   "photos": [
-    "data/cars/14048.jpg"
    ]
   },
   {
@@ -559,6 +517,44 @@
    "photos": [
     "data/cars/14411.jpg"
    ]
+  },
+  {
+   "title": "Volkswagen Tiguan",
+   "year": 2016,
+   "price_usd": 11200,
+   "city": "Полтава",
+   "pct": 20,
+   "market_usd": 14000,
+   "why": "на 20% дешевше за схожі (≈ $14 000)",
+   "link": "https://t.me/borodaautoo/16625",
+   "photo": "data/cars/14340.jpg",
+   "photos": [
+    "data/cars/14340.jpg"
+   ]
+  },
+  {
+   "title": "Ford Edge",
+   "year": 2019,
+   "price_usd": 14700,
+   "city": "Вінниця",
+   "pct": 19,
+   "market_usd": 18150,
+   "why": "на 19% дешевше за схожі (≈ $18 150)",
+   "link": "https://t.me/sgaevskiy/29174",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Volkswagen Golf",
+   "year": 2007,
+   "price_usd": 4530,
+   "city": "Львів",
+   "pct": 19,
+   "market_usd": 5600,
+   "why": "на 19% дешевше за схожі (≈ $5 600)",
+   "link": "https://t.me/autoparkua4/85593",
+   "photo": "",
+   "photos": []
   }
  ]
 }
