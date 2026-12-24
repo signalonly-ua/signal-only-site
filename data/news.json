@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-24T06:37:22+00:00",
+ "updated": "2026-12-24T07:37:24+00:00",
  "news": [
+  {
+   "title": "Наука має жіночі обличчя: у Києві відбулася VIII церемонія нагородження премії L’Oréal-UNESCO «Для жінок у науці»",
+   "source": "NV",
+   "link": "https://nv.ua/ukr/project/premiya-dlya-zhinok-u-nauci-2026-kogo-nagorodiv-l-oreal-u-kiyevi-50669266.html",
+   "photo": "data/news/88dadd2117ad.jpg",
+   "date": "2026-12-24"
+  },
   {
    "title": "Дитина народилася поза шлюбом: які права та обов'язки має батько за законом",
    "source": "РБК-Україна",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/chernihiv/1469205-troe-lelek-vorona-kvazimodo-ta-insi-zitelka-cernigivsini-prihistila-cotiri-desatki-vratovanih-tvarin/",
    "photo": "data/news/8ef56c30d3b2.jpg",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "У людей, які народилися в ці місяці, найчистіші душі",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/astrology/numerologiya-za-misyacem-narodzhennya-u-lyudey-yaki-narodilisya-v-ci-misyaci-naychistishi-dushi-13600875.html",
-   "photo": "data/news/f4fdb7add3d1.jpg",
    "date": "2026-12-23"
   }
  ]

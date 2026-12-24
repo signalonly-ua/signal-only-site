@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:16:47+00:00",
+ "updated": "2026-12-24T07:16:47+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -112,6 +112,20 @@
    "photo": "data/cars/14277.jpg",
    "photos": [
     "data/cars/14277.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Golf",
+   "year": 2014,
+   "price_usd": 8199,
+   "city": "Київ",
+   "pct": 16,
+   "market_usd": 9750,
+   "why": "на 16% дешевше за схожі (≈ $9 750)",
+   "link": "https://t.me/autofocus_ua_tg/75622",
+   "photo": "data/cars/14471.jpg",
+   "photos": [
+    "data/cars/14471.jpg"
    ]
   },
   {
@@ -541,20 +555,6 @@
    "link": "https://t.me/autoparkua4/85593",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2018,
-   "price_usd": 11559,
-   "city": "",
-   "pct": 19,
-   "market_usd": 14250,
-   "why": "на 19% дешевше за схожі (≈ $14 250)",
-   "link": "https://t.me/avtobazar_group/232937",
-   "photo": "data/cars/14414.jpg",
-   "photos": [
-    "data/cars/14414.jpg"
-   ]
   }
  ]
 }
