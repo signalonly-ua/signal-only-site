@@ -1,56 +1,4 @@
 {
- "2026-12-23": {
-  "avatar_cars_20261223": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Mercedes-Benz S-Class · 2006",
-     "price": "$7 500",
-     "pct": 34,
-     "link": "https://t.me/ua_autobazar/80253",
-     "photo": "data/cars/13943.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Opel Astra · 2016",
-     "price": "$7 100",
-     "pct": 32,
-     "link": "https://t.me/autobazarchernivtsi/44393",
-     "photo": "data/cars/14104.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Skoda Octavia · 2013",
-     "price": "$7 200",
-     "pct": 24,
-     "link": "https://t.me/avtobazar_group/232591",
-     "photo": "data/cars/14229.jpg"
-    }
-   ]
-  },
-  "avatar_cars2_20261223": {
-   "slot": "20:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "BMW 5 Series · 2015",
-     "price": "$6 800",
-     "pct": 56,
-     "link": "https://t.me/ua_autobazar/80263",
-     "photo": "data/cars/14040.jpg"
-    },
-    {
-     "place": 2,
-     "title": "BMW 5 Series · 2006",
-     "price": "$5 999",
-     "pct": 24,
-     "link": "https://t.me/avtobazar_group/232526",
-     "photo": "data/cars/14191.jpg"
-    }
-   ]
-  }
- },
  "2026-12-24": {
   "avatar_cars_20261224": {
    "slot": "16:15",
@@ -151,6 +99,58 @@
      "pct": 23,
      "link": "https://t.me/lutsk_autobazar/33487",
      "photo": "data/cars/14249.jpg"
+    }
+   ]
+  }
+ },
+ "2026-12-26": {
+  "avatar_cars_20261226": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Audi A6 · 2017",
+     "price": "$7 600",
+     "pct": 55,
+     "link": "https://t.me/autobazarchernihivua/36389",
+     "photo": "data/cars/14502.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Audi Q7 · 2014",
+     "price": "$9 990",
+     "pct": 41,
+     "link": "https://t.me/avtobazar_ukraina/94042",
+     "photo": "data/cars/14305.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Honda CR-V · 2007",
+     "price": "$5 700",
+     "pct": 40,
+     "link": "https://t.me/autobazarcherkasyua/35835",
+     "photo": "data/cars/14535.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20261226": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Audi Q7 · 2013",
+     "price": "$9 600",
+     "pct": 38,
+     "link": "https://t.me/kupim_avto_dp/7115",
+     "photo": "data/cars/14175.jpg"
+    },
+    {
+     "place": 2,
+     "title": "BMW X3 · 2023",
+     "price": "$30 950",
+     "pct": 38,
+     "link": "https://t.me/autosellkyiv/67495",
+     "photo": "data/cars/14362.jpg"
     }
    ]
   }
