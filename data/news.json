@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-25T08:37:24+00:00",
+ "updated": "2026-12-25T09:37:24+00:00",
  "news": [
+  {
+   "title": "У ніч на Різдво волинянка народила дівчинку у кареті швидкої допомоги",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/lutsk/1469897-u-nic-na-rizdvo-volinanka-narodila-divcinku-u-kareti-svidkoi-dopomogi/",
+   "photo": "data/news/7013434eaf9b.jpg",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Від Рікі Мартіна до Енні Леннокс: зірки, які народилися на Різдво та Святвечір",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/people/vid-riki-martina-enni-lennoks-zirki-ki-narodilisya-1798183391.html",
+   "photo": "data/news/dfb7a2e66a41.jpg",
+   "date": "2026-12-25"
+  },
   {
    "title": "Як врятувати пересолений борщ на Святвечір: 4 способи повернути різдвяній страві правильний смак",
    "source": "ТСН",
@@ -13,20 +27,6 @@
    "source": "Укрінформ: економіка",
    "link": "https://www.ukrinform.ua/rubric-economy/4198571-zelenskij-vidznaciv-nagorodami-ta-prisvoiv-pocesni-zvanna-28-pidpriemcam-i-predstavnikam-biznesu.html",
    "photo": "data/news/f2e7d2416349.jpg",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Чому кутя виходить сухою: 5 поширених помилок під час приготування та як врятувати різдвяну страву",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/useful/chomu-kutya-vihodit-suhoyu-5-poshirenih-pomilok-1798039037.html",
-   "photo": "data/news/4a9283406c7b.jpg",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Дитина народилася поза шлюбом: які права та обов'язки має батько за законом",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/useful/ditina-narodilasya-poza-shlyubom-ki-prava-1798029889.html",
-   "photo": "data/news/c10afddb8c0c.jpg",
    "date": "2026-12-24"
   }
  ]
