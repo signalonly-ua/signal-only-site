@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T13:37:24+00:00",
+ "updated": "2026-12-25T14:37:24+00:00",
  "news": [
+  {
+   "title": "Названо два знаки зодіаку, з якими кожна людина буде щасливою: хто вони",
+   "source": "ТСН",
+   "link": "https://tsn.ua/other/nazvano-dva-znaky-zodiaku-z-iakymy-kozna-liudyna-bude-shchaslyvoiu-khto-vony-3252599.html",
+   "photo": "data/news/d29e0d0b5877.jpg",
+   "date": "2026-12-25"
+  },
   {
    "title": "У Харкові врятували чоловіка, який провалився під кригу під час риболовлі",
    "source": "Суспільне",
@@ -21,13 +28,6 @@
    "link": "https://styler.rbc.ua/rus/people/vid-riki-martina-enni-lennoks-zirki-ki-narodilisya-1798183391.html",
    "photo": "data/news/dfb7a2e66a41.jpg",
    "date": "2026-12-25"
-  },
-  {
-   "title": "Як врятувати пересолений борщ на Святвечір: 4 способи повернути різдвяній страві правильний смак",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/iak-vriatuvaty-peresolenyy-borshch-na-sviatvechir-4-sposoby-povernuty-rizdvianiy-stravi-pravylnyy-smak-3247507.html",
-   "photo": "data/news/139b659a41b4.jpg",
-   "date": "2026-12-24"
   }
  ]
 }
