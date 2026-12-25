@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T20:37:23+00:00",
+ "updated": "2026-12-25T21:37:27+00:00",
  "news": [
+  {
+   "title": "Вперше в історії українського Холостяка. В’ячеслав Кравцов не обрав переможницю у фіналі шоу — подробиці випуску",
+   "source": "NV",
+   "link": "https://life.nv.ua/ukr/znamenitosti/holostyak-2026-final-v-yacheslav-kravcov-ne-obrav-peremozhnicyu-yak-vidreaguvali-bevz-i-konate-50670993.html",
+   "photo": "data/news/4089b705cf69.jpg",
+   "date": "2026-12-25"
+  },
   {
    "title": "«Залишаю цю нагороду позаду». Таїсія Онофрійчук підбила підсумки сезону-2026 та назвала цілі на олімпійський відбір",
    "source": "Суспільне",
@@ -21,13 +28,6 @@
    "link": "https://styler.rbc.ua/rus/people/vid-riki-martina-enni-lennoks-zirki-ki-narodilisya-1798183391.html",
    "photo": "data/news/dfb7a2e66a41.jpg",
    "date": "2026-12-25"
-  },
-  {
-   "title": "Зеленський відзначив нагородами та присвоїв почесні звання 28 підприємцям і представникам бізнесу",
-   "source": "Укрінформ: економіка",
-   "link": "https://www.ukrinform.ua/rubric-economy/4198571-zelenskij-vidznaciv-nagorodami-ta-prisvoiv-pocesni-zvanna-28-pidpriemcam-i-predstavnikam-biznesu.html",
-   "photo": "data/news/f2e7d2416349.jpg",
-   "date": "2026-12-24"
   }
  ]
 }
