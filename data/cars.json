@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:16:48+00:00",
+ "updated": "2026-12-25T07:16:49+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -126,6 +126,20 @@
    "photo": "data/cars/14529.jpg",
    "photos": [
     "data/cars/14529.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2006,
+   "price_usd": 2999,
+   "city": "",
+   "pct": 56,
+   "market_usd": 6800,
+   "why": "на 56% дешевше за схожі (≈ $6 800)",
+   "link": "https://t.me/ua_autobazar/80385",
+   "photo": "data/cars/14610.jpg",
+   "photos": [
+    "data/cars/14610.jpg"
    ]
   },
   {
@@ -541,18 +555,6 @@
    "market_usd": 18150,
    "why": "на 19% дешевше за схожі (≈ $18 150)",
    "link": "https://t.me/sgaevskiy/29174",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Volkswagen Golf",
-   "year": 2007,
-   "price_usd": 4530,
-   "city": "Львів",
-   "pct": 19,
-   "market_usd": 5600,
-   "why": "на 19% дешевше за схожі (≈ $5 600)",
-   "link": "https://t.me/autoparkua4/85593",
    "photo": "",
    "photos": []
   }

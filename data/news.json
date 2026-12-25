@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:37:23+00:00",
+ "updated": "2026-12-25T07:37:25+00:00",
  "news": [
   {
    "title": "Як врятувати пересолений борщ на Святвечір: 4 способи повернути різдвяній страві правильний смак",
@@ -9,24 +9,24 @@
    "date": "2026-12-24"
   },
   {
-   "title": "Президент відзначив державними нагородами двох підприємців Херсонщини",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/kherson/1469660-prezident-vidznaciv-derzavnimi-nagorodami-dvoh-pidpriemciv-hersonsini/",
-   "photo": "data/news/572f9e728025.jpg",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "У Подільському зоопарку на Вінниччині напередодні Різдва народилися козенята та ягнята",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/vinnytsia/1469691-u-podilskomu-zooparku-na-vinniccini-naperedodni-rizdva-narodilisa-kozenata-ta-agnata/",
-   "photo": "data/news/9cad23dbfc72.jpg",
-   "date": "2026-12-24"
-  },
-  {
    "title": "Зеленський відзначив нагородами та присвоїв почесні звання 28 підприємцям і представникам бізнесу",
    "source": "Укрінформ: економіка",
    "link": "https://www.ukrinform.ua/rubric-economy/4198571-zelenskij-vidznaciv-nagorodami-ta-prisvoiv-pocesni-zvanna-28-pidpriemcam-i-predstavnikam-biznesu.html",
    "photo": "data/news/f2e7d2416349.jpg",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Чому кутя виходить сухою: 5 поширених помилок під час приготування та як врятувати різдвяну страву",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/useful/chomu-kutya-vihodit-suhoyu-5-poshirenih-pomilok-1798039037.html",
+   "photo": "data/news/4a9283406c7b.jpg",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Дитина народилася поза шлюбом: які права та обов'язки має батько за законом",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/useful/ditina-narodilasya-poza-shlyubom-ki-prava-1798029889.html",
+   "photo": "data/news/c10afddb8c0c.jpg",
    "date": "2026-12-24"
   }
  ]
