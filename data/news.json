@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:37:23+00:00",
+ "updated": "2026-12-25T17:37:23+00:00",
  "news": [
   {
    "title": "«Залишаю цю нагороду позаду». Таїсія Онофрійчук підбила підсумки сезону-2026 та назвала цілі на олімпійський відбір",
@@ -16,18 +16,18 @@
    "date": "2026-12-25"
   },
   {
-   "title": "У Харкові врятували чоловіка, який провалився під кригу під час риболовлі",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/kharkiv/1469896-u-harkovi-vratuvali-colovika-akij-provalivsa-pid-krigu-pid-cas-ribolovli/",
-   "photo": "data/news/d8538dfe5b12.jpg",
-   "date": "2026-12-25"
-  },
-  {
    "title": "Від Рікі Мартіна до Енні Леннокс: зірки, які народилися на Різдво та Святвечір",
    "source": "РБК-Україна",
    "link": "https://styler.rbc.ua/rus/people/vid-riki-martina-enni-lennoks-zirki-ki-narodilisya-1798183391.html",
    "photo": "data/news/dfb7a2e66a41.jpg",
    "date": "2026-12-25"
+  },
+  {
+   "title": "Зеленський відзначив нагородами та присвоїв почесні звання 28 підприємцям і представникам бізнесу",
+   "source": "Укрінформ: економіка",
+   "link": "https://www.ukrinform.ua/rubric-economy/4198571-zelenskij-vidznaciv-nagorodami-ta-prisvoiv-pocesni-zvanna-28-pidpriemcam-i-predstavnikam-biznesu.html",
+   "photo": "data/news/f2e7d2416349.jpg",
+   "date": "2026-12-24"
   }
  ]
 }
