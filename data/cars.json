@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T15:16:49+00:00",
+ "updated": "2026-12-25T19:16:50+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
+  {
+   "title": "Hyundai Ioniq",
+   "year": 2018,
+   "price_usd": 6800,
+   "city": "Київ",
+   "pct": 48,
+   "market_usd": 13100,
+   "why": "на 48% дешевше за схожі (≈ $13 100)",
+   "link": "https://t.me/KievavtoSale/18913",
+   "photo": "data/cars/14704.jpg",
+   "photos": [
+    "data/cars/14704.jpg"
+   ]
+  },
   {
    "title": "BMW X3",
    "year": 2023,
@@ -269,18 +283,6 @@
    ]
   },
   {
-   "title": "Land Rover Range Rover",
-   "year": 2012,
-   "price_usd": 16000,
-   "city": "",
-   "pct": 28,
-   "market_usd": 22200,
-   "why": "на 28% дешевше за схожі (≈ $22 200)",
-   "link": "https://t.me/kievavto2/152045",
-   "photo": "",
-   "photos": []
-  },
-  {
    "title": "Mercedes-Benz GLS-Class",
    "year": 2017,
    "price_usd": 24000,
@@ -365,20 +367,6 @@
    ]
   },
   {
-   "title": "Skoda Octavia",
-   "year": 2013,
-   "price_usd": 7200,
-   "city": "Рівне",
-   "pct": 24,
-   "market_usd": 9450,
-   "why": "на 24% дешевше за схожі (≈ $9 450)",
-   "link": "https://t.me/avtobazar_group/232591",
-   "photo": "data/cars/14229.jpg",
-   "photos": [
-    "data/cars/14229.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Jetta",
    "year": 2013,
    "price_usd": 6422,
@@ -390,34 +378,6 @@
    "photo": "data/cars/14467.jpg",
    "photos": [
     "data/cars/14467.jpg"
-   ]
-  },
-  {
-   "title": "Opel Astra",
-   "year": 2013,
-   "price_usd": 5500,
-   "city": "Рівне",
-   "pct": 23,
-   "market_usd": 7150,
-   "why": "на 23% дешевше за схожі (≈ $7 150)",
-   "link": "https://t.me/lutsk_autobazar/33487",
-   "photo": "data/cars/14249.jpg",
-   "photos": [
-    "data/cars/14249.jpg"
-   ]
-  },
-  {
-   "title": "BMW 7 Series",
-   "year": 2022,
-   "price_usd": 73000,
-   "city": "Львів",
-   "pct": 21,
-   "market_usd": 92400,
-   "why": "на 21% дешевше за схожі (≈ $92 400)",
-   "link": "https://t.me/kievavto2/152023",
-   "photo": "data/cars/14221.jpg",
-   "photos": [
-    "data/cars/14221.jpg"
    ]
   },
   {
@@ -545,16 +505,56 @@
    ]
   },
   {
-   "title": "Renault Fluence",
-   "year": 2014,
-   "price_usd": 6000,
+   "title": "Volkswagen Passat",
+   "year": 2010,
+   "price_usd": 5999,
+   "city": "Запоріжжя",
+   "pct": 18,
+   "market_usd": 7300,
+   "why": "на 18% дешевше за схожі (≈ $7 300)",
+   "link": "https://t.me/avto1_zp/19793",
+   "photo": "data/cars/14706.jpg",
+   "photos": [
+    "data/cars/14706.jpg"
+   ]
+  },
+  {
+   "title": "BMW X7",
+   "year": 2023,
+   "price_usd": 73000,
    "city": "",
    "pct": 17,
-   "market_usd": 7250,
-   "why": "на 17% дешевше за схожі (≈ $7 250)",
-   "link": "https://t.me/Avto_Odesa/33166",
+   "market_usd": 87950,
+   "why": "на 17% дешевше за схожі (≈ $87 950)",
+   "link": "https://t.me/autobazarkhmelnytskyiua/37692",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "Peugeot 207",
+   "year": 2008,
+   "price_usd": 3600,
+   "city": "",
+   "pct": 16,
+   "market_usd": 4300,
+   "why": "на 16% дешевше за схожі (≈ $4 300)",
+   "link": "https://t.me/autobazar_lutsk_ua/45861",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Audi A3",
+   "year": 2014,
+   "price_usd": 9200,
+   "city": "Івано-Франківськ",
+   "pct": 16,
+   "market_usd": 10950,
+   "why": "на 16% дешевше за схожі (≈ $10 950)",
+   "link": "https://t.me/prodazhavtoif/13636",
+   "photo": "data/cars/14525.jpg",
+   "photos": [
+    "data/cars/14525.jpg"
+   ]
   }
  ]
 }

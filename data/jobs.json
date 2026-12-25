@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-25T17:10:33+00:00",
+ "updated": "2026-12-25T19:10:33+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Вантажник",
+   "city": "Ужгород",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2026-12-25T17:58:52+00:00",
+   "link": "https://t.me/rabotag_vakansiid_podrabotkaqw2/43416"
+  },
+  {
+   "position": "Касир",
+   "city": "Київ",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2026-12-25T17:44:56+00:00",
+   "link": "https://t.me/rabota_kieve01/837976"
+  },
+  {
+   "position": "Автослюсар, Вантажник",
+   "city": "Вінниця",
+   "district": "",
+   "salary": "від 40 000 грн",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-25T17:36:36+00:00",
+   "link": "https://t.me/vinnitsa_rabota_vakansii/8241"
+  },
+  {
+   "position": "Кур'єр",
+   "city": "Запоріжжя",
+   "district": "",
+   "salary": "від 35 000 грн",
+   "employment": "",
+   "date": "2026-12-25T17:27:53+00:00",
+   "link": "https://t.me/zaporozhe_robota_vakansii/7964"
+  },
+  {
+   "position": "Бармен",
+   "city": "Черкаси",
+   "district": "",
+   "salary": "від 25 000 грн",
+   "employment": "Повна зайнятість",
+   "date": "2026-12-25T17:14:34+00:00",
+   "link": "https://t.me/workua_cherkasy/64563"
+  },
   {
    "position": "Водій",
    "city": "Київ",
@@ -136,51 +181,6 @@
    "employment": "Повна зайнятість",
    "date": "2026-12-25T15:39:12+00:00",
    "link": "https://t.me/workua_cherkasy/64559"
-  },
-  {
-   "position": "Продавець",
-   "city": "Вінниця",
-   "district": "",
-   "salary": "від 16 400 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-25T15:36:26+00:00",
-   "link": "https://t.me/workua_vinnytsya/72729"
-  },
-  {
-   "position": "Адміністратор",
-   "city": "Ужгород",
-   "district": "",
-   "salary": "",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-25T15:36:26+00:00",
-   "link": "https://t.me/workua_uzhhorod/59161"
-  },
-  {
-   "position": "Пекар",
-   "city": "Полтава",
-   "district": "",
-   "salary": "від 21 600 грн",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-25T15:36:26+00:00",
-   "link": "https://t.me/workua_poltava/63467"
-  },
-  {
-   "position": "Дизайнер",
-   "city": "Київ",
-   "district": "Печерський р-н",
-   "salary": "",
-   "employment": "Повна зайнятість",
-   "date": "2026-12-25T15:33:31+00:00",
-   "link": "https://t.me/beejob_kyiv/10027"
-  },
-  {
-   "position": "Продавець-консультант, Продавець",
-   "city": "Чернівці",
-   "district": "",
-   "salary": "від 23 000 грн",
-   "employment": "Позмінно (4/2) · Стажування",
-   "date": "2026-12-25T15:30:47+00:00",
-   "link": "https://t.me/vakansii_chernovtsy_rabota2/34622"
   }
  ]
 }
