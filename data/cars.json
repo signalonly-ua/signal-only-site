@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-25T11:16:49+00:00",
+ "updated": "2026-12-25T15:16:49+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "BMW X5",
-   "year": 2025,
-   "price_usd": 47000,
-   "city": "Київ",
-   "pct": 48,
-   "market_usd": 90400,
-   "why": "на 48% дешевше за схожі (≈ $90 400)",
-   "link": "https://t.me/kievavto2/151975",
-   "photo": "data/cars/14126.jpg",
-   "photos": [
-    "data/cars/14126.jpg"
-   ]
-  },
   {
    "title": "BMW X3",
    "year": 2023,
@@ -45,20 +31,6 @@
    ]
   },
   {
-   "title": "BMW X5",
-   "year": 2014,
-   "price_usd": 13300,
-   "city": "Київ",
-   "pct": 34,
-   "market_usd": 20150,
-   "why": "на 34% дешевше за схожі (≈ $20 150)",
-   "link": "https://t.me/KievavtoSale/18868",
-   "photo": "data/cars/14119.jpg",
-   "photos": [
-    "data/cars/14119.jpg"
-   ]
-  },
-  {
    "title": "Toyota Camry",
    "year": 2017,
    "price_usd": 14990,
@@ -70,20 +42,6 @@
    "photo": "data/cars/14660.jpg",
    "photos": [
     "data/cars/14660.jpg"
-   ]
-  },
-  {
-   "title": "Mazda 3",
-   "year": 2019,
-   "price_usd": 14500,
-   "city": "Київ",
-   "pct": 22,
-   "market_usd": 18600,
-   "why": "на 22% дешевше за схожі (≈ $18 600)",
-   "link": "https://t.me/kievautotrade/11845",
-   "photo": "data/cars/14162.jpg",
-   "photos": [
-    "data/cars/14162.jpg"
    ]
   },
   {
@@ -227,20 +185,6 @@
    ]
   },
   {
-   "title": "Audi Q7",
-   "year": 2013,
-   "price_usd": 9600,
-   "city": "Дніпро",
-   "pct": 38,
-   "market_usd": 15500,
-   "why": "на 38% дешевше за схожі (≈ $15 500)",
-   "link": "https://t.me/kupim_avto_dp/7115",
-   "photo": "data/cars/14175.jpg",
-   "photos": [
-    "data/cars/14175.jpg"
-   ]
-  },
-  {
    "title": "Subaru Forester",
    "year": 2014,
    "price_usd": 7300,
@@ -379,6 +323,20 @@
    ]
   },
   {
+   "title": "Honda Accord",
+   "year": 2005,
+   "price_usd": 3999,
+   "city": "Запоріжжя",
+   "pct": 27,
+   "market_usd": 5500,
+   "why": "на 27% дешевше за схожі (≈ $5 500)",
+   "link": "https://t.me/avto1_zp/19780",
+   "photo": "data/cars/14679.jpg",
+   "photos": [
+    "data/cars/14679.jpg"
+   ]
+  },
+  {
    "title": "Kia Niro",
    "year": 2018,
    "price_usd": 12500,
@@ -404,20 +362,6 @@
    "photo": "data/cars/14490.jpg",
    "photos": [
     "data/cars/14490.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 2006,
-   "price_usd": 5999,
-   "city": "",
-   "pct": 24,
-   "market_usd": 7900,
-   "why": "на 24% дешевше за схожі (≈ $7 900)",
-   "link": "https://t.me/avtobazar_group/232526",
-   "photo": "data/cars/14191.jpg",
-   "photos": [
-    "data/cars/14191.jpg"
    ]
   },
   {
@@ -557,6 +501,60 @@
    "photos": [
     "data/cars/14591.jpg"
    ]
+  },
+  {
+   "title": "Mercedes-Benz GLE",
+   "year": 2017,
+   "price_usd": 23000,
+   "city": "Суми",
+   "pct": 19,
+   "market_usd": 28400,
+   "why": "на 19% дешевше за схожі (≈ $28 400)",
+   "link": "https://t.me/kievavto2/152272",
+   "photo": "data/cars/14694.jpg",
+   "photos": [
+    "data/cars/14694.jpg"
+   ]
+  },
+  {
+   "title": "BMW X5",
+   "year": 2021,
+   "price_usd": 42500,
+   "city": "Луцьк",
+   "pct": 18,
+   "market_usd": 51850,
+   "why": "на 18% дешевше за схожі (≈ $51 850)",
+   "link": "https://t.me/avto_lutsk1/8910",
+   "photo": "data/cars/14644.jpg",
+   "photos": [
+    "data/cars/14644.jpg"
+   ]
+  },
+  {
+   "title": "Porsche Taycan",
+   "year": 2020,
+   "price_usd": 45000,
+   "city": "Луцьк",
+   "pct": 18,
+   "market_usd": 54900,
+   "why": "на 18% дешевше за схожі (≈ $54 900)",
+   "link": "https://t.me/imperiya_auto/96302",
+   "photo": "data/cars/14659.jpg",
+   "photos": [
+    "data/cars/14659.jpg"
+   ]
+  },
+  {
+   "title": "Renault Fluence",
+   "year": 2014,
+   "price_usd": 6000,
+   "city": "",
+   "pct": 17,
+   "market_usd": 7250,
+   "why": "на 17% дешевше за схожі (≈ $7 250)",
+   "link": "https://t.me/Avto_Odesa/33166",
+   "photo": "",
+   "photos": []
   }
  ]
 }
