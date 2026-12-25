@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T09:37:24+00:00",
+ "updated": "2026-12-25T10:37:47+00:00",
  "news": [
+  {
+   "title": "У Харкові врятували чоловіка, який провалився під кригу під час риболовлі",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/kharkiv/1469896-u-harkovi-vratuvali-colovika-akij-provalivsa-pid-krigu-pid-cas-ribolovli/",
+   "photo": "data/news/d8538dfe5b12.jpg",
+   "date": "2026-12-25"
+  },
   {
    "title": "У ніч на Різдво волинянка народила дівчинку у кареті швидкої допомоги",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/other/iak-vriatuvaty-peresolenyy-borshch-na-sviatvechir-4-sposoby-povernuty-rizdvianiy-stravi-pravylnyy-smak-3247507.html",
    "photo": "data/news/139b659a41b4.jpg",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Зеленський відзначив нагородами та присвоїв почесні звання 28 підприємцям і представникам бізнесу",
-   "source": "Укрінформ: економіка",
-   "link": "https://www.ukrinform.ua/rubric-economy/4198571-zelenskij-vidznaciv-nagorodami-ta-prisvoiv-pocesni-zvanna-28-pidpriemcam-i-predstavnikam-biznesu.html",
-   "photo": "data/news/f2e7d2416349.jpg",
    "date": "2026-12-24"
   }
  ]
