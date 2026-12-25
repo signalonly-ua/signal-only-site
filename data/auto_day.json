@@ -1,56 +1,4 @@
 {
- "2026-12-24": {
-  "avatar_cars_20261224": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "BMW X5 · 2025",
-     "price": "$47 000",
-     "pct": 48,
-     "link": "https://t.me/kievavto2/151975",
-     "photo": "data/cars/14126.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Mazda 3 · 2019",
-     "price": "$14 500",
-     "pct": 22,
-     "link": "https://t.me/kievautotrade/11845",
-     "photo": "data/cars/14162.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Audi A4 · 2017",
-     "price": "$13 000",
-     "pct": 19,
-     "link": "https://t.me/KievavtoSale/18825",
-     "photo": "data/cars/13776.jpg"
-    }
-   ]
-  },
-  "avatar_cars2_20261224": {
-   "slot": "20:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Opel Astra · 2006",
-     "price": "$2 300",
-     "pct": 47,
-     "link": "https://t.me/autobazarkhersonua/33281",
-     "photo": "data/cars/14071.jpg"
-    },
-    {
-     "place": 2,
-     "title": "BMW 7 Series · 2022",
-     "price": "$73 000",
-     "pct": 21,
-     "link": "https://t.me/kievavto2/152023",
-     "photo": "data/cars/14221.jpg"
-    }
-   ]
-  }
- },
  "2026-12-25": {
   "avatar_cars_20261225": {
    "slot": "16:15",
@@ -151,6 +99,58 @@
      "pct": 38,
      "link": "https://t.me/autosellkyiv/67495",
      "photo": "data/cars/14362.jpg"
+    }
+   ]
+  }
+ },
+ "2026-12-27": {
+  "avatar_cars_20261227": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Toyota Camry · 2006",
+     "price": "$2 999",
+     "pct": 56,
+     "link": "https://t.me/ua_autobazar/80385",
+     "photo": "data/cars/14610.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Toyota Camry · 2017",
+     "price": "$14 990",
+     "pct": 30,
+     "link": "https://t.me/autofocus_ua_tg/75801",
+     "photo": "data/cars/14660.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Opel Astra · 2011",
+     "price": "$4 100",
+     "pct": 27,
+     "link": "https://t.me/autobazar_nikolaev/42336",
+     "photo": "data/cars/14396.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20261227": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Hyundai Ioniq · 2018",
+     "price": "$6 800",
+     "pct": 48,
+     "link": "https://t.me/KievavtoSale/18913",
+     "photo": "data/cars/14704.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Skoda Octavia · 2018",
+     "price": "$9 750",
+     "pct": 25,
+     "link": "https://t.me/avto_kh/106576",
+     "photo": "data/cars/14490.jpg"
     }
    ]
   }
