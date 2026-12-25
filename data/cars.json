@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:16:50+00:00",
+ "updated": "2026-12-25T23:16:50+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -14,6 +14,20 @@
    "photo": "data/cars/14704.jpg",
    "photos": [
     "data/cars/14704.jpg"
+   ]
+  },
+  {
+   "title": "SEAT Ibiza",
+   "year": 2011,
+   "price_usd": 2900,
+   "city": "Ірпінь",
+   "pct": 40,
+   "market_usd": 4850,
+   "why": "на 40% дешевше за схожі (≈ $4 850)",
+   "link": "https://t.me/avtobazar_group/233746",
+   "photo": "data/cars/14727.jpg",
+   "photos": [
+    "data/cars/14727.jpg"
    ]
   },
   {
@@ -154,20 +168,6 @@
    "photo": "data/cars/14502.jpg",
    "photos": [
     "data/cars/14502.jpg"
-   ]
-  },
-  {
-   "title": "MINI Cooper",
-   "year": 2015,
-   "price_usd": 7489,
-   "city": "",
-   "pct": 42,
-   "market_usd": 12900,
-   "why": "на 42% дешевше за схожі (≈ $12 900)",
-   "link": "https://t.me/avto_kyiv_adt/29891",
-   "photo": "data/cars/14260.jpg",
-   "photos": [
-    "data/cars/14260.jpg"
    ]
   },
   {
