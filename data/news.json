@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-26T09:37:22+00:00",
+ "updated": "2026-12-26T10:37:24+00:00",
  "news": [
+  {
+   "title": "5 звичок, які роблять людей старше 60 років по-справжньому щасливими",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/sekret-trivalogo-shchastya-psihiatr-nazvav-5-zvichok-yaki-varto-pereynyati-u-litnih-lyudey-13603251.html",
+   "photo": "data/news/e8f4fe6115ff.jpg",
+   "date": "2026-12-26"
+  },
   {
    "title": "Алан Бадоєв уперше розсекретив свій роман і який він насправді у стосунках зараз: \"Я щасливчик\"",
    "source": "ТСН",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/sport/1470174-lebron-dzejms-proti-bronni-batko-ta-sin-vperse-v-istorii-nba-zijslisa-na-majdanciku-ak-superniki/",
    "photo": "data/news/6687f82ac996.jpg",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Українські паралижники здобули сім нагород на першому етапі Кубка світу в Фінляндії: усі медалі",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/sport/1470167-ukrainski-paralizniki-zdobuli-sim-nagorod-na-persomu-etapi-kubka-svitu-v-finlandii-usi-medali/",
-   "photo": "data/news/ddc33b748fcb.jpg",
    "date": "2026-12-26"
   }
  ]
