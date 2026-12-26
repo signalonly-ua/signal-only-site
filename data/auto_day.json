@@ -1,56 +1,4 @@
 {
- "2026-12-25": {
-  "avatar_cars_20261225": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Subaru Forester · 2014",
-     "price": "$7 300",
-     "pct": 38,
-     "link": "https://t.me/autobazarlvivua/49029",
-     "photo": "data/cars/14315.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Mercedes-Benz GLS-Class · 2017",
-     "price": "$24 000",
-     "pct": 28,
-     "link": "https://t.me/avto_kh/106552",
-     "photo": "data/cars/14322.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Audi A4 · 2005",
-     "price": "$3 999",
-     "pct": 27,
-     "link": "https://t.me/avto_kh/106510",
-     "photo": "data/cars/14118.jpg"
-    }
-   ]
-  },
-  "avatar_cars2_20261225": {
-   "slot": "20:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Kia Niro · 2018",
-     "price": "$12 500",
-     "pct": 26,
-     "link": "https://t.me/borodaautoo/16615",
-     "photo": "data/cars/14326.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Opel Astra · 2013",
-     "price": "$5 500",
-     "pct": 23,
-     "link": "https://t.me/lutsk_autobazar/33487",
-     "photo": "data/cars/14249.jpg"
-    }
-   ]
-  }
- },
  "2026-12-26": {
   "avatar_cars_20261226": {
    "slot": "16:15",
@@ -151,6 +99,37 @@
      "pct": 25,
      "link": "https://t.me/avto_kh/106576",
      "photo": "data/cars/14490.jpg"
+    }
+   ]
+  }
+ },
+ "2026-12-28": {
+  "avatar_cars_20261228": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Mercedes-Benz E-Class · 2020",
+     "price": "$26 500",
+     "pct": 35,
+     "link": "https://t.me/kievavto2/152329",
+     "photo": "data/cars/14756.jpg"
+    },
+    {
+     "place": 2,
+     "title": "BMW X5 · 2017",
+     "price": "$19 500",
+     "pct": 28,
+     "link": "https://t.me/imperiya_auto/96383",
+     "photo": "data/cars/14832.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Honda Accord · 2005",
+     "price": "$3 999",
+     "pct": 27,
+     "link": "https://t.me/avto1_zp/19780",
+     "photo": "data/cars/14679.jpg"
     }
    ]
   }
