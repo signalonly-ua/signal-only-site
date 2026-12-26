@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:16:51+00:00",
+ "updated": "2026-12-26T19:16:51+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -73,6 +73,20 @@
    ]
   },
   {
+   "title": "Skoda Superb",
+   "year": 2004,
+   "price_usd": 3300,
+   "city": "Київ",
+   "pct": 27,
+   "market_usd": 4500,
+   "why": "на 27% дешевше за схожі (≈ $4 500)",
+   "link": "https://t.me/KievavtoSale/18930",
+   "photo": "data/cars/14845.jpg",
+   "photos": [
+    "data/cars/14845.jpg"
+   ]
+  },
+  {
    "title": "Honda Civic",
    "year": 2015,
    "price_usd": 9500,
@@ -84,6 +98,34 @@
    "photo": "data/cars/14732.jpg",
    "photos": [
     "data/cars/14732.jpg"
+   ]
+  },
+  {
+   "title": "Hyundai Getz",
+   "year": 2007,
+   "price_usd": 3900,
+   "city": "Київ",
+   "pct": 20,
+   "market_usd": 4900,
+   "why": "на 20% дешевше за схожі (≈ $4 900)",
+   "link": "https://t.me/KievavtoSale/18937",
+   "photo": "data/cars/14870.jpg",
+   "photos": [
+    "data/cars/14870.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2017,
+   "price_usd": 10800,
+   "city": "Київ",
+   "pct": 19,
+   "market_usd": 13350,
+   "why": "на 19% дешевше за схожі (≈ $13 350)",
+   "link": "https://t.me/avto_kyiv_adt/30033",
+   "photo": "data/cars/14860.jpg",
+   "photos": [
+    "data/cars/14860.jpg"
    ]
   },
   {
@@ -284,6 +326,20 @@
    ]
   },
   {
+   "title": "Ford Focus",
+   "year": 2010,
+   "price_usd": 4100,
+   "city": "Запоріжжя",
+   "pct": 26,
+   "market_usd": 5550,
+   "why": "на 26% дешевше за схожі (≈ $5 550)",
+   "link": "https://t.me/avto1_zp/19860",
+   "photo": "data/cars/14880.jpg",
+   "photos": [
+    "data/cars/14880.jpg"
+   ]
+  },
+  {
    "title": "Skoda Octavia",
    "year": 2018,
    "price_usd": 9750,
@@ -326,31 +382,17 @@
    ]
   },
   {
-   "title": "Audi A3",
-   "year": 2015,
-   "price_usd": 9200,
+   "title": "Nissan Qashqai",
+   "year": 2010,
+   "price_usd": 8300,
    "city": "Львів",
    "pct": 21,
-   "market_usd": 11650,
-   "why": "на 21% дешевше за схожі (≈ $11 650)",
-   "link": "https://t.me/GoldCarsLviv/39604",
-   "photo": "data/cars/14411.jpg",
+   "market_usd": 10500,
+   "why": "на 21% дешевше за схожі (≈ $10 500)",
+   "link": "https://t.me/avtobazar_group/234030",
+   "photo": "data/cars/14878.jpg",
    "photos": [
-    "data/cars/14411.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2018,
-   "price_usd": 11559,
-   "city": "",
-   "pct": 19,
-   "market_usd": 14250,
-   "why": "на 19% дешевше за схожі (≈ $14 250)",
-   "link": "https://t.me/avtobazar_group/232937",
-   "photo": "data/cars/14414.jpg",
-   "photos": [
-    "data/cars/14414.jpg"
+    "data/cars/14878.jpg"
    ]
   },
   {
@@ -396,6 +438,20 @@
    ]
   },
   {
+   "title": "Audi Q5",
+   "year": 2018,
+   "price_usd": 18500,
+   "city": "Дніпро",
+   "pct": 19,
+   "market_usd": 22850,
+   "why": "на 19% дешевше за схожі (≈ $22 850)",
+   "link": "https://t.me/avtobazar_group/233959",
+   "photo": "data/cars/14841.jpg",
+   "photos": [
+    "data/cars/14841.jpg"
+   ]
+  },
+  {
    "title": "BMW X5",
    "year": 2021,
    "price_usd": 42500,
@@ -438,6 +494,34 @@
    ]
   },
   {
+   "title": "Toyota Camry",
+   "year": 2011,
+   "price_usd": 9500,
+   "city": "Запоріжжя",
+   "pct": 17,
+   "market_usd": 11450,
+   "why": "на 17% дешевше за схожі (≈ $11 450)",
+   "link": "https://t.me/avto1_zp/19850",
+   "photo": "data/cars/14855.jpg",
+   "photos": [
+    "data/cars/14855.jpg"
+   ]
+  },
+  {
+   "title": "BMW X5",
+   "year": 2019,
+   "price_usd": 35500,
+   "city": "Луцьк",
+   "pct": 17,
+   "market_usd": 42750,
+   "why": "на 17% дешевше за схожі (≈ $42 750)",
+   "link": "https://t.me/avtobazar_ukraina/94097",
+   "photo": "data/cars/14879.jpg",
+   "photos": [
+    "data/cars/14879.jpg"
+   ]
+  },
+  {
    "title": "Audi A3",
    "year": 2014,
    "price_usd": 9200,
@@ -475,32 +559,6 @@
    "photo": "data/cars/14736.jpg",
    "photos": [
     "data/cars/14736.jpg"
-   ]
-  },
-  {
-   "title": "Renault Megane",
-   "year": 2018,
-   "price_usd": 11480,
-   "city": "Одеса",
-   "pct": 15,
-   "market_usd": 13500,
-   "why": "на 15% дешевше за схожі (≈ $13 500)",
-   "link": "https://t.me/autoparkua4/85610",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2017,
-   "price_usd": 32500,
-   "city": "Львів",
-   "pct": 15,
-   "market_usd": 38250,
-   "why": "на 15% дешевше за схожі (≈ $38 250)",
-   "link": "https://t.me/GoldCarsLviv/39696",
-   "photo": "data/cars/14809.jpg",
-   "photos": [
-    "data/cars/14809.jpg"
    ]
   }
  ]
