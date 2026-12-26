@@ -132,6 +132,27 @@
      "photo": "data/cars/14679.jpg"
     }
    ]
+  },
+  "avatar_cars2_20261228": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Volkswagen Passat · 2015",
+     "price": "$6 500",
+     "pct": 43,
+     "link": "https://t.me/avtobazar_group/233857",
+     "photo": "data/cars/14772.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Nissan Qashqai · 2010",
+     "price": "$8 300",
+     "pct": 21,
+     "link": "https://t.me/avtobazar_group/234030",
+     "photo": "data/cars/14878.jpg"
+    }
+   ]
   }
  }
 }
