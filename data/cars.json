@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:16:50+00:00",
+ "updated": "2026-12-26T07:16:50+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -70,6 +70,20 @@
    "photo": "data/cars/14660.jpg",
    "photos": [
     "data/cars/14660.jpg"
+   ]
+  },
+  {
+   "title": "Honda Civic",
+   "year": 2015,
+   "price_usd": 9500,
+   "city": "Київ",
+   "pct": 20,
+   "market_usd": 11900,
+   "why": "на 20% дешевше за схожі (≈ $11 900)",
+   "link": "https://t.me/avtobazar_ukraina/94071",
+   "photo": "data/cars/14732.jpg",
+   "photos": [
+    "data/cars/14732.jpg"
    ]
   },
   {
@@ -541,20 +555,6 @@
    "link": "https://t.me/autobazar_lutsk_ua/45861",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Audi A3",
-   "year": 2014,
-   "price_usd": 9200,
-   "city": "Івано-Франківськ",
-   "pct": 16,
-   "market_usd": 10950,
-   "why": "на 16% дешевше за схожі (≈ $10 950)",
-   "link": "https://t.me/prodazhavtoif/13636",
-   "photo": "data/cars/14525.jpg",
-   "photos": [
-    "data/cars/14525.jpg"
-   ]
   }
  ]
 }
