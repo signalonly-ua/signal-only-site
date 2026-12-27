@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:16:54+00:00",
+ "updated": "2026-12-27T23:16:54+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -42,6 +42,20 @@
    "photo": "data/cars/14635.jpg",
    "photos": [
     "data/cars/14635.jpg"
+   ]
+  },
+  {
+   "title": "Mitsubishi Lancer",
+   "year": 2008,
+   "price_usd": 3500,
+   "city": "Київ",
+   "pct": 33,
+   "market_usd": 5200,
+   "why": "на 33% дешевше за схожі (≈ $5 200)",
+   "link": "https://t.me/avtobazar_group/234389",
+   "photo": "data/cars/15035.jpg",
+   "photos": [
+    "data/cars/15035.jpg"
    ]
   },
   {
@@ -548,20 +562,6 @@
    "photo": "data/cars/14659.jpg",
    "photos": [
     "data/cars/14659.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2010,
-   "price_usd": 5999,
-   "city": "Запоріжжя",
-   "pct": 18,
-   "market_usd": 7300,
-   "why": "на 18% дешевше за схожі (≈ $7 300)",
-   "link": "https://t.me/avto1_zp/19793",
-   "photo": "data/cars/14706.jpg",
-   "photos": [
-    "data/cars/14706.jpg"
    ]
   }
  ]
