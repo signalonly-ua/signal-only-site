@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-27T20:37:23+00:00",
+ "updated": "2026-12-27T21:37:22+00:00",
  "news": [
+  {
+   "title": "\"Арсенал\" втратив перемогу в лондонському дербі: \"Крістал Пелас\" врятувався наприкінці матчу",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/football/arsenal-vtrativ-peremogu-londonskomu-derbi-1798406871.html",
+   "photo": "data/news/3e6b036afa8b.jpg",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Не викидайте светр, який сів після прання: ось як його можна врятувати",
+   "source": "ТСН",
+   "link": "https://tsn.ua/tsikavinki/ne-vykydayte-svetr-iakyy-siv-pislia-prannia-os-iak-yoho-mozna-vriatuvaty-3254099.html",
+   "photo": "data/news/5cedb83e8f74.jpg",
+   "date": "2026-12-27"
+  },
   {
    "title": "Як допомогти дитині стати щасливішою: 5 порад від психолога",
    "source": "УНІАН",
@@ -14,20 +28,6 @@
    "link": "https://suspilne.media/kyiv/1470481-vidaleni-ikla-ta-zlamana-psihika-na-kiivsini-vratuvali-leoparda-iz-budinku-kitajskogo-blogera/",
    "photo": "data/news/8e7222e7f513.jpg",
    "date": "2026-12-27"
-  },
-  {
-   "title": "Леопарда без іклів тримали в підвалі заради відео: на Київщині врятували хижака (відео)",
-   "source": "ТСН",
-   "link": "https://kyiv.tsn.ua/kyiv/leoparda-bez-ikliv-trymaly-v-pidvali-zarady-video-na-kyyivshchyni-vriatuvaly-khyzaka-video-3253663.html",
-   "photo": "data/news/a034cda0c977.jpg",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Українські паралижники виграли сім нагород на етапі Кубка світу",
-   "source": "Укрінформ: спорт",
-   "link": "https://www.ukrinform.ua/rubric-sports/4199075-ukrainski-paralizniki-vigrali-sim-nagorod-na-etapi-kubka-svitu.html",
-   "photo": "data/news/d666c513c6b3.jpg",
-   "date": "2026-12-26"
   }
  ]
 }
