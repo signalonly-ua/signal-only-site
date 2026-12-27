@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:16:54+00:00",
+ "updated": "2026-12-27T19:16:54+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -126,6 +126,20 @@
    "photo": "data/cars/14870.jpg",
    "photos": [
     "data/cars/14870.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz C-Class",
+   "year": 2013,
+   "price_usd": 9000,
+   "city": "Київ",
+   "pct": 20,
+   "market_usd": 11250,
+   "why": "на 20% дешевше за схожі (≈ $11 250)",
+   "link": "https://t.me/KievavtoSale/18953",
+   "photo": "data/cars/15019.jpg",
+   "photos": [
+    "data/cars/15019.jpg"
    ]
   },
   {
@@ -436,20 +450,6 @@
    "photo": "data/cars/14964.jpg",
    "photos": [
     "data/cars/14964.jpg"
-   ]
-  },
-  {
-   "title": "Skoda Fabia",
-   "year": 2011,
-   "price_usd": 3650,
-   "city": "Кропивницький",
-   "pct": 19,
-   "market_usd": 4500,
-   "why": "на 19% дешевше за схожі (≈ $4 500)",
-   "link": "https://t.me/autoexpert_kropyvnytskyi/5443",
-   "photo": "data/cars/14591.jpg",
-   "photos": [
-    "data/cars/14591.jpg"
    ]
   },
   {
