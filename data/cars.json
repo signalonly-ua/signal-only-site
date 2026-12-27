@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:16:52+00:00",
+ "updated": "2026-12-27T07:16:52+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -126,20 +126,6 @@
    "photo": "data/cars/14860.jpg",
    "photos": [
     "data/cars/14860.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Golf",
-   "year": 2014,
-   "price_usd": 8199,
-   "city": "Київ",
-   "pct": 16,
-   "market_usd": 9750,
-   "why": "на 16% дешевше за схожі (≈ $9 750)",
-   "link": "https://t.me/autofocus_ua_tg/75622",
-   "photo": "data/cars/14471.jpg",
-   "photos": [
-    "data/cars/14471.jpg"
    ]
   },
   {
@@ -562,6 +548,18 @@
    "photos": [
     "data/cars/14892.jpg"
    ]
+  },
+  {
+   "title": "Audi A3",
+   "year": 2014,
+   "price_usd": 9200,
+   "city": "Івано-Франківськ",
+   "pct": 16,
+   "market_usd": 10950,
+   "why": "на 16% дешевше за схожі (≈ $10 950)",
+   "link": "https://t.me/prodazhavtoif/13636",
+   "photo": "",
+   "photos": []
   }
  ]
 }
