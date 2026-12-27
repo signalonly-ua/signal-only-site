@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:16:53+00:00",
+ "updated": "2026-12-27T15:16:54+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -157,6 +157,20 @@
    ]
   },
   {
+   "title": "BMW 3 Series",
+   "year": 2015,
+   "price_usd": 10490,
+   "city": "Київ",
+   "pct": 19,
+   "market_usd": 12950,
+   "why": "на 19% дешевше за схожі (≈ $12 950)",
+   "link": "https://t.me/autofocus_ua_tg/76095",
+   "photo": "data/cars/14968.jpg",
+   "photos": [
+    "data/cars/14968.jpg"
+   ]
+  },
+  {
    "title": "Land Rover Range Rover Sport",
    "year": 2018,
    "price_usd": 32000,
@@ -171,17 +185,17 @@
    ]
   },
   {
-   "title": "Volkswagen Touareg",
-   "year": 2014,
-   "price_usd": 17950,
+   "title": "Nissan Qashqai",
+   "year": 2010,
+   "price_usd": 8900,
    "city": "Київ",
    "pct": 15,
-   "market_usd": 21100,
-   "why": "на 15% дешевше за схожі (≈ $21 100)",
-   "link": "https://t.me/kievautotrade/11901",
-   "photo": "data/cars/14529.jpg",
+   "market_usd": 10450,
+   "why": "на 15% дешевше за схожі (≈ $10 450)",
+   "link": "https://t.me/imperiya_auto/96415",
+   "photo": "data/cars/14961.jpg",
    "photos": [
-    "data/cars/14529.jpg"
+    "data/cars/14961.jpg"
    ]
   },
   {
@@ -214,6 +228,20 @@
   },
   {
    "title": "BMW 3 Series",
+   "year": 1998,
+   "price_usd": 2300,
+   "city": "",
+   "pct": 43,
+   "market_usd": 4050,
+   "why": "на 43% дешевше за схожі (≈ $4 050)",
+   "link": "https://t.me/autobazarlvivua/49091",
+   "photo": "data/cars/14952.jpg",
+   "photos": [
+    "data/cars/14952.jpg"
+   ]
+  },
+  {
+   "title": "BMW 3 Series",
    "year": 2003,
    "price_usd": 2900,
    "city": "",
@@ -224,34 +252,6 @@
    "photo": "data/cars/14887.jpg",
    "photos": [
     "data/cars/14887.jpg"
-   ]
-  },
-  {
-   "title": "Honda CR-V",
-   "year": 2007,
-   "price_usd": 5700,
-   "city": "",
-   "pct": 40,
-   "market_usd": 9500,
-   "why": "на 40% дешевше за схожі (≈ $9 500)",
-   "link": "https://t.me/autobazarcherkasyua/35835",
-   "photo": "data/cars/14535.jpg",
-   "photos": [
-    "data/cars/14535.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 1999,
-   "price_usd": 3200,
-   "city": "Львів",
-   "pct": 36,
-   "market_usd": 5000,
-   "why": "на 36% дешевше за схожі (≈ $5 000)",
-   "link": "https://t.me/avtobazar_group/233263",
-   "photo": "data/cars/14518.jpg",
-   "photos": [
-    "data/cars/14518.jpg"
    ]
   },
   {
@@ -284,6 +284,20 @@
    "photos": []
   },
   {
+   "title": "Audi Q7",
+   "year": 2006,
+   "price_usd": 7000,
+   "city": "",
+   "pct": 35,
+   "market_usd": 10750,
+   "why": "на 35% дешевше за схожі (≈ $10 750)",
+   "link": "https://t.me/autobazardnepr/46512",
+   "photo": "data/cars/14983.jpg",
+   "photos": [
+    "data/cars/14983.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz GLC-Class",
    "year": 2019,
    "price_usd": 18900,
@@ -312,20 +326,6 @@
    "photo": "data/cars/14909.jpg",
    "photos": [
     "data/cars/14909.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2008,
-   "price_usd": 5500,
-   "city": "Запоріжжя",
-   "pct": 29,
-   "market_usd": 7750,
-   "why": "на 29% дешевше за схожі (≈ $7 750)",
-   "link": "https://t.me/avto1_zp/19736",
-   "photo": "data/cars/14568.jpg",
-   "photos": [
-    "data/cars/14568.jpg"
    ]
   },
   {
@@ -408,6 +408,34 @@
    "photo": "data/cars/14895.jpg",
    "photos": [
     "data/cars/14895.jpg"
+   ]
+  },
+  {
+   "title": "MINI Cooper",
+   "year": 2015,
+   "price_usd": 9500,
+   "city": "Кременчук",
+   "pct": 21,
+   "market_usd": 12050,
+   "why": "на 21% дешевше за схожі (≈ $12 050)",
+   "link": "https://t.me/avtobazar_group/234231",
+   "photo": "data/cars/14956.jpg",
+   "photos": [
+    "data/cars/14956.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2018,
+   "price_usd": 11200,
+   "city": "Львів",
+   "pct": 20,
+   "market_usd": 14000,
+   "why": "на 20% дешевше за схожі (≈ $14 000)",
+   "link": "https://t.me/avtobazar_group/234251",
+   "photo": "data/cars/14964.jpg",
+   "photos": [
+    "data/cars/14964.jpg"
    ]
   },
   {
@@ -534,34 +562,6 @@
    "photo": "data/cars/14706.jpg",
    "photos": [
     "data/cars/14706.jpg"
-   ]
-  },
-  {
-   "title": "BMW 3 Series",
-   "year": 1999,
-   "price_usd": 3300,
-   "city": "",
-   "pct": 18,
-   "market_usd": 4000,
-   "why": "на 18% дешевше за схожі (≈ $4 000)",
-   "link": "https://t.me/autobazarcherkasyua/35899",
-   "photo": "data/cars/14926.jpg",
-   "photos": [
-    "data/cars/14926.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2011,
-   "price_usd": 9500,
-   "city": "Запоріжжя",
-   "pct": 17,
-   "market_usd": 11450,
-   "why": "на 17% дешевше за схожі (≈ $11 450)",
-   "link": "https://t.me/avto1_zp/19850",
-   "photo": "data/cars/14855.jpg",
-   "photos": [
-    "data/cars/14855.jpg"
    ]
   }
  ]
