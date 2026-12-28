@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-28T17:37:24+00:00",
+ "updated": "2026-12-28T18:37:23+00:00",
  "news": [
+  {
+   "title": "«Видирає з рота, що добріше»: у Черкаському зоопарку показали малюків, які народилися у 2026 році",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/cherkasy/1470720-vidirae-z-rota-so-dobrise-u-cerkaskomu-zooparku-pokazali-malukiv-aki-narodilisa-u-2026-roci/",
+   "photo": "data/news/9f7d1a6ac532.jpg",
+   "date": "2026-12-28"
+  },
   {
    "title": "Голодні коти на горах сміття. Мешканці багатоповерхівки у Кривому Розі хочуть врятувати тварин, яких залишила сусідка",
    "source": "Суспільне",
@@ -21,13 +28,6 @@
    "link": "https://www.rbc.ua/rus/news/teleskop-hubble-vpershe-istoriyi-zafiksuvav-1798211459.html",
    "photo": "data/news/4e8eae3be693.jpg",
    "date": "2026-12-28"
-  },
-  {
-   "title": "\"Арсенал\" втратив перемогу в лондонському дербі: \"Крістал Пелас\" врятувався наприкінці матчу",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/football/arsenal-vtrativ-peremogu-londonskomu-derbi-1798406871.html",
-   "photo": "data/news/3e6b036afa8b.jpg",
-   "date": "2026-12-27"
   }
  ]
 }
