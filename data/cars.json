@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:15:19+00:00",
+ "updated": "2026-12-28T07:15:20+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -224,20 +224,6 @@
    "photo": "data/cars/14961.jpg",
    "photos": [
     "data/cars/14961.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2006,
-   "price_usd": 2999,
-   "city": "",
-   "pct": 56,
-   "market_usd": 6800,
-   "why": "на 56% дешевше за схожі (≈ $6 800)",
-   "link": "https://t.me/ua_autobazar/80385",
-   "photo": "data/cars/14610.jpg",
-   "photos": [
-    "data/cars/14610.jpg"
    ]
   },
   {
@@ -563,6 +549,18 @@
    "photos": [
     "data/cars/14659.jpg"
    ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2010,
+   "price_usd": 5999,
+   "city": "Запоріжжя",
+   "pct": 18,
+   "market_usd": 7300,
+   "why": "на 18% дешевше за схожі (≈ $7 300)",
+   "link": "https://t.me/avto1_zp/19793",
+   "photo": "",
+   "photos": []
   }
  ]
 }

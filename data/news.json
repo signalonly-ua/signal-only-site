@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-28T06:37:22+00:00",
+ "updated": "2026-12-28T07:37:23+00:00",
  "news": [
+  {
+   "title": "Ветерана з Тернопільщини нагородили орденом Богдана Хмельницького III ступеня",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/ternopil/1470525-veterana-z-ternopilsini-nagorodili-ordenom-bogdana-hmelnickogo-iii-stupena/",
+   "photo": "data/news/148fbd82ef62.jpg",
+   "date": "2026-12-28"
+  },
   {
    "title": "Телескоп Hubble вперше в історії зафіксував, як зірка краде атмосферу у сусідньої планети",
    "source": "РБК-Україна",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/tsikavinki/ne-vykydayte-svetr-iakyy-siv-pislia-prannia-os-iak-yoho-mozna-vriatuvaty-3254099.html",
    "photo": "data/news/5cedb83e8f74.jpg",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Як допомогти дитині стати щасливішою: 5 порад від психолога",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/curiosities/psiholog-dav-5-porad-batkam-shchodo-pravilnogo-vihovannya-ditini-13604265.html",
-   "photo": "data/news/5bf4e5eb72f7.jpg",
    "date": "2026-12-27"
   }
  ]
