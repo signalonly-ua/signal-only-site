@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T07:15:20+00:00",
+ "updated": "2026-12-28T11:15:20+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
+  {
+   "title": "Jaguar I-Pace",
+   "year": 2019,
+   "price_usd": 10800,
+   "city": "Київ",
+   "pct": 49,
+   "market_usd": 21200,
+   "why": "на 49% дешевше за схожі (≈ $21 200)",
+   "link": "https://t.me/PerekupiKievLive/4402",
+   "photo": "data/cars/15082.jpg",
+   "photos": [
+    "data/cars/15082.jpg"
+   ]
+  },
   {
    "title": "Hyundai Ioniq",
    "year": 2018,
@@ -31,20 +45,6 @@
    ]
   },
   {
-   "title": "Toyota Land Cruiser",
-   "year": 2017,
-   "price_usd": 29700,
-   "city": "Київ",
-   "pct": 37,
-   "market_usd": 47150,
-   "why": "на 37% дешевше за схожі (≈ $47 150)",
-   "link": "https://t.me/imperiya_auto/96293",
-   "photo": "data/cars/14635.jpg",
-   "photos": [
-    "data/cars/14635.jpg"
-   ]
-  },
-  {
    "title": "Mitsubishi Lancer",
    "year": 2008,
    "price_usd": 3500,
@@ -56,20 +56,6 @@
    "photo": "data/cars/15035.jpg",
    "photos": [
     "data/cars/15035.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2017,
-   "price_usd": 14990,
-   "city": "Київ",
-   "pct": 30,
-   "market_usd": 21400,
-   "why": "на 30% дешевше за схожі (≈ $21 400)",
-   "link": "https://t.me/autofocus_ua_tg/75801",
-   "photo": "data/cars/14660.jpg",
-   "photos": [
-    "data/cars/14660.jpg"
    ]
   },
   {
@@ -98,6 +84,20 @@
    "photo": "data/cars/14845.jpg",
    "photos": [
     "data/cars/14845.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Atlas",
+   "year": 2019,
+   "price_usd": 12800,
+   "city": "Київ",
+   "pct": 26,
+   "market_usd": 17300,
+   "why": "на 26% дешевше за схожі (≈ $17 300)",
+   "link": "https://t.me/kievavto2/152548",
+   "photo": "data/cars/15062.jpg",
+   "photos": [
+    "data/cars/15062.jpg"
    ]
   },
   {
@@ -383,6 +383,20 @@
    "photos": []
   },
   {
+   "title": "BMW 5 Series",
+   "year": 1998,
+   "price_usd": 3000,
+   "city": "",
+   "pct": 23,
+   "market_usd": 3900,
+   "why": "на 23% дешевше за схожі (≈ $3 900)",
+   "link": "https://t.me/ua_autobazar/80482",
+   "photo": "data/cars/15079.jpg",
+   "photos": [
+    "data/cars/15079.jpg"
+   ]
+  },
+  {
    "title": "BMW 3 Series",
    "year": 2015,
    "price_usd": 10160,
@@ -450,6 +464,20 @@
    "photo": "data/cars/14964.jpg",
    "photos": [
     "data/cars/14964.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2021,
+   "price_usd": 23100,
+   "city": "",
+   "pct": 20,
+   "market_usd": 28900,
+   "why": "на 20% дешевше за схожі (≈ $28 900)",
+   "link": "https://t.me/avtobazar_group/234515",
+   "photo": "data/cars/15078.jpg",
+   "photos": [
+    "data/cars/15078.jpg"
    ]
   },
   {
@@ -524,43 +552,17 @@
   },
   {
    "title": "BMW X5",
-   "year": 2021,
-   "price_usd": 42500,
-   "city": "Луцьк",
-   "pct": 18,
-   "market_usd": 51850,
-   "why": "на 18% дешевше за схожі (≈ $51 850)",
-   "link": "https://t.me/avto_lutsk1/8910",
-   "photo": "data/cars/14644.jpg",
-   "photos": [
-    "data/cars/14644.jpg"
-   ]
-  },
-  {
-   "title": "Porsche Taycan",
    "year": 2020,
-   "price_usd": 45000,
-   "city": "Луцьк",
-   "pct": 18,
-   "market_usd": 54900,
-   "why": "на 18% дешевше за схожі (≈ $54 900)",
-   "link": "https://t.me/imperiya_auto/96302",
-   "photo": "data/cars/14659.jpg",
+   "price_usd": 38500,
+   "city": "",
+   "pct": 19,
+   "market_usd": 47550,
+   "why": "на 19% дешевше за схожі (≈ $47 550)",
+   "link": "https://t.me/robota_in_uzhgorod/27098",
+   "photo": "data/cars/15086.jpg",
    "photos": [
-    "data/cars/14659.jpg"
+    "data/cars/15086.jpg"
    ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2010,
-   "price_usd": 5999,
-   "city": "Запоріжжя",
-   "pct": 18,
-   "market_usd": 7300,
-   "why": "на 18% дешевше за схожі (≈ $7 300)",
-   "link": "https://t.me/avto1_zp/19793",
-   "photo": "",
-   "photos": []
   }
  ]
 }
