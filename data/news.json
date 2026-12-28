@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:37:22+00:00",
+ "updated": "2026-12-28T17:37:24+00:00",
  "news": [
   {
    "title": "Голодні коти на горах сміття. Мешканці багатоповерхівки у Кривому Розі хочуть врятувати тварин, яких залишила сусідка",
@@ -16,18 +16,18 @@
    "date": "2026-12-28"
   },
   {
-   "title": "Цей тиждень стане найщасливішим для трьох китайських знаків Зодіаку",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/astrology/goroskop-na-tizhden-ci-kitayski-znaki-zodiaku-stanut-golovnimi-shchaslivchikami-13604778.html",
-   "photo": "data/news/f2ed7b221399.jpg",
-   "date": "2026-12-28"
-  },
-  {
    "title": "Телескоп Hubble вперше в історії зафіксував, як зірка краде атмосферу у сусідньої планети",
    "source": "РБК-Україна",
    "link": "https://www.rbc.ua/rus/news/teleskop-hubble-vpershe-istoriyi-zafiksuvav-1798211459.html",
    "photo": "data/news/4e8eae3be693.jpg",
    "date": "2026-12-28"
+  },
+  {
+   "title": "\"Арсенал\" втратив перемогу в лондонському дербі: \"Крістал Пелас\" врятувався наприкінці матчу",
+   "source": "РБК-Україна",
+   "link": "https://sport.rbc.ua/rus/football/arsenal-vtrativ-peremogu-londonskomu-derbi-1798406871.html",
+   "photo": "data/news/3e6b036afa8b.jpg",
+   "date": "2026-12-27"
   }
  ]
 }
