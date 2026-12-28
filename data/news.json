@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-28T05:37:38+00:00",
+ "updated": "2026-12-28T06:37:22+00:00",
  "news": [
+  {
+   "title": "Телескоп Hubble вперше в історії зафіксував, як зірка краде атмосферу у сусідньої планети",
+   "source": "РБК-Україна",
+   "link": "https://www.rbc.ua/rus/news/teleskop-hubble-vpershe-istoriyi-zafiksuvav-1798211459.html",
+   "photo": "data/news/4e8eae3be693.jpg",
+   "date": "2026-12-28"
+  },
   {
    "title": "\"Арсенал\" втратив перемогу в лондонському дербі: \"Крістал Пелас\" врятувався наприкінці матчу",
    "source": "РБК-Україна",
@@ -16,10 +23,10 @@
    "date": "2026-12-27"
   },
   {
-   "title": "Видалені ікла та «зламана психіка». На Київщині врятували леопарда із будинку китайського блогера",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/kyiv/1470481-vidaleni-ikla-ta-zlamana-psihika-na-kiivsini-vratuvali-leoparda-iz-budinku-kitajskogo-blogera/",
-   "photo": "data/news/8e7222e7f513.jpg",
+   "title": "Як допомогти дитині стати щасливішою: 5 порад від психолога",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/curiosities/psiholog-dav-5-porad-batkam-shchodo-pravilnogo-vihovannya-ditini-13604265.html",
+   "photo": "data/news/5bf4e5eb72f7.jpg",
    "date": "2026-12-27"
   }
  ]
