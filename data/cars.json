@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:15:20+00:00",
+ "updated": "2026-12-28T15:15:20+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -199,6 +199,20 @@
    ]
   },
   {
+   "title": "Toyota Land Cruiser",
+   "year": 2022,
+   "price_usd": 59500,
+   "city": "Київ",
+   "pct": 18,
+   "market_usd": 72550,
+   "why": "на 18% дешевше за схожі (≈ $72 550)",
+   "link": "https://t.me/imperiya_auto/96490",
+   "photo": "data/cars/15141.jpg",
+   "photos": [
+    "data/cars/15141.jpg"
+   ]
+  },
+  {
    "title": "Land Rover Range Rover Sport",
    "year": 2018,
    "price_usd": 32000,
@@ -224,6 +238,20 @@
    "photo": "data/cars/14961.jpg",
    "photos": [
     "data/cars/14961.jpg"
+   ]
+  },
+  {
+   "title": "Jeep Compass",
+   "year": 2015,
+   "price_usd": 8490,
+   "city": "Київ",
+   "pct": 15,
+   "market_usd": 10000,
+   "why": "на 15% дешевше за схожі (≈ $10 000)",
+   "link": "https://t.me/autofocus_ua_tg/76223",
+   "photo": "data/cars/15115.jpg",
+   "photos": [
+    "data/cars/15115.jpg"
    ]
   },
   {
@@ -312,6 +340,20 @@
    ]
   },
   {
+   "title": "BMW X6",
+   "year": 2008,
+   "price_usd": 7000,
+   "city": "Харків",
+   "pct": 35,
+   "market_usd": 10750,
+   "why": "на 35% дешевше за схожі (≈ $10 750)",
+   "link": "https://t.me/autobazar_kharkiv/45887",
+   "photo": "data/cars/15113.jpg",
+   "photos": [
+    "data/cars/15113.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz GLC-Class",
    "year": 2019,
    "price_usd": 18900,
@@ -343,20 +385,6 @@
    ]
   },
   {
-   "title": "Honda Accord",
-   "year": 2005,
-   "price_usd": 3999,
-   "city": "Запоріжжя",
-   "pct": 27,
-   "market_usd": 5500,
-   "why": "на 27% дешевше за схожі (≈ $5 500)",
-   "link": "https://t.me/avto1_zp/19780",
-   "photo": "data/cars/14679.jpg",
-   "photos": [
-    "data/cars/14679.jpg"
-   ]
-  },
-  {
    "title": "Ford Focus",
    "year": 2010,
    "price_usd": 4100,
@@ -368,6 +396,20 @@
    "photo": "data/cars/14880.jpg",
    "photos": [
     "data/cars/14880.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Golf",
+   "year": 2007,
+   "price_usd": 4200,
+   "city": "Івано-Франківськ",
+   "pct": 25,
+   "market_usd": 5600,
+   "why": "на 25% дешевше за схожі (≈ $5 600)",
+   "link": "https://t.me/prodazhavtoif/13796",
+   "photo": "data/cars/15107.jpg",
+   "photos": [
+    "data/cars/15107.jpg"
    ]
   },
   {
@@ -408,6 +450,20 @@
    "photo": "data/cars/14754.jpg",
    "photos": [
     "data/cars/14754.jpg"
+   ]
+  },
+  {
+   "title": "Renault Scenic",
+   "year": 2011,
+   "price_usd": 5300,
+   "city": "",
+   "pct": 22,
+   "market_usd": 6800,
+   "why": "на 22% дешевше за схожі (≈ $6 800)",
+   "link": "https://t.me/auto_ua777/25527",
+   "photo": "data/cars/15136.jpg",
+   "photos": [
+    "data/cars/15136.jpg"
    ]
   },
   {
@@ -481,20 +537,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz GLE",
-   "year": 2017,
-   "price_usd": 23000,
-   "city": "Суми",
-   "pct": 19,
-   "market_usd": 28400,
-   "why": "на 19% дешевше за схожі (≈ $28 400)",
-   "link": "https://t.me/kievavto2/152272",
-   "photo": "data/cars/14694.jpg",
-   "photos": [
-    "data/cars/14694.jpg"
-   ]
-  },
-  {
    "title": "Skoda Octavia",
    "year": 2010,
    "price_usd": 5800,
@@ -520,48 +562,6 @@
    "photo": "data/cars/14841.jpg",
    "photos": [
     "data/cars/14841.jpg"
-   ]
-  },
-  {
-   "title": "Mitsubishi Outlander",
-   "year": 2007,
-   "price_usd": 6490,
-   "city": "",
-   "pct": 19,
-   "market_usd": 8000,
-   "why": "на 19% дешевше за схожі (≈ $8 000)",
-   "link": "https://t.me/autofocus_ua_tg/76075",
-   "photo": "data/cars/14937.jpg",
-   "photos": [
-    "data/cars/14937.jpg"
-   ]
-  },
-  {
-   "title": "Nissan Rogue",
-   "year": 2023,
-   "price_usd": 17000,
-   "city": "",
-   "pct": 19,
-   "market_usd": 21000,
-   "why": "на 19% дешевше за схожі (≈ $21 000)",
-   "link": "https://t.me/avtobazar_group/234184",
-   "photo": "data/cars/14940.jpg",
-   "photos": [
-    "data/cars/14940.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2020,
-   "price_usd": 38500,
-   "city": "",
-   "pct": 19,
-   "market_usd": 47550,
-   "why": "на 19% дешевше за схожі (≈ $47 550)",
-   "link": "https://t.me/robota_in_uzhgorod/27098",
-   "photo": "data/cars/15086.jpg",
-   "photos": [
-    "data/cars/15086.jpg"
    ]
   }
  ]
