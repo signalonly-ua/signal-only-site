@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:15:20+00:00",
+ "updated": "2026-12-28T19:15:21+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -17,17 +17,17 @@
    ]
   },
   {
-   "title": "Hyundai Ioniq",
-   "year": 2018,
-   "price_usd": 6800,
+   "title": "Toyota Camry",
+   "year": 2021,
+   "price_usd": 14500,
    "city": "Київ",
-   "pct": 48,
-   "market_usd": 13100,
-   "why": "на 48% дешевше за схожі (≈ $13 100)",
-   "link": "https://t.me/KievavtoSale/18913",
-   "photo": "data/cars/14704.jpg",
+   "pct": 49,
+   "market_usd": 28450,
+   "why": "на 49% дешевше за схожі (≈ $28 450)",
+   "link": "https://t.me/avtobazar_group/234654",
+   "photo": "data/cars/15151.jpg",
    "photos": [
-    "data/cars/14704.jpg"
+    "data/cars/15151.jpg"
    ]
   },
   {
@@ -56,6 +56,20 @@
    "photo": "data/cars/15035.jpg",
    "photos": [
     "data/cars/15035.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2017,
+   "price_usd": 14490,
+   "city": "Київ",
+   "pct": 32,
+   "market_usd": 21300,
+   "why": "на 32% дешевше за схожі (≈ $21 300)",
+   "link": "https://t.me/autofocus_ua_tg/76294",
+   "photo": "data/cars/15172.jpg",
+   "photos": [
+    "data/cars/15172.jpg"
    ]
   },
   {
@@ -255,6 +269,20 @@
    ]
   },
   {
+   "title": "Audi A6",
+   "year": 2018,
+   "price_usd": 9940,
+   "city": "Луцьк",
+   "pct": 59,
+   "market_usd": 24250,
+   "why": "на 59% дешевше за схожі (≈ $24 250)",
+   "link": "https://t.me/lutsk_autobazar/33557",
+   "photo": "data/cars/15159.jpg",
+   "photos": [
+    "data/cars/15159.jpg"
+   ]
+  },
+  {
    "title": "Volkswagen Passat",
    "year": 2015,
    "price_usd": 6500,
@@ -364,10 +392,7 @@
    "link": "https://t.me/lutsk_autobazar/33507",
    "photo": "data/cars/14890.jpg",
    "photos": [
-    "data/cars/14890.jpg",
-    "data/cars/14890_2.jpg",
-    "data/cars/14890_3.jpg",
-    "data/cars/14890_4.jpg"
+    "data/cars/14890.jpg"
    ]
   },
   {
@@ -534,34 +559,6 @@
    "photo": "data/cars/15078.jpg",
    "photos": [
     "data/cars/15078.jpg"
-   ]
-  },
-  {
-   "title": "Skoda Octavia",
-   "year": 2010,
-   "price_usd": 5800,
-   "city": "Запоріжжя",
-   "pct": 19,
-   "market_usd": 7150,
-   "why": "на 19% дешевше за схожі (≈ $7 150)",
-   "link": "https://t.me/avto1_zp/19844",
-   "photo": "data/cars/14836.jpg",
-   "photos": [
-    "data/cars/14836.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q5",
-   "year": 2018,
-   "price_usd": 18500,
-   "city": "Дніпро",
-   "pct": 19,
-   "market_usd": 22850,
-   "why": "на 19% дешевше за схожі (≈ $22 850)",
-   "link": "https://t.me/avtobazar_group/233959",
-   "photo": "data/cars/14841.jpg",
-   "photos": [
-    "data/cars/14841.jpg"
    ]
   }
  ]
