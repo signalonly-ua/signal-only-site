@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:15:21+00:00",
+ "updated": "2026-12-28T23:15:21+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -28,20 +28,6 @@
    "photo": "data/cars/15151.jpg",
    "photos": [
     "data/cars/15151.jpg"
-   ]
-  },
-  {
-   "title": "SEAT Ibiza",
-   "year": 2011,
-   "price_usd": 2900,
-   "city": "Ірпінь",
-   "pct": 40,
-   "market_usd": 4850,
-   "why": "на 40% дешевше за схожі (≈ $4 850)",
-   "link": "https://t.me/avtobazar_group/233746",
-   "photo": "data/cars/14727.jpg",
-   "photos": [
-    "data/cars/14727.jpg"
    ]
   },
   {
@@ -560,6 +546,18 @@
    "photos": [
     "data/cars/15078.jpg"
    ]
+  },
+  {
+   "title": "Skoda Octavia",
+   "year": 2010,
+   "price_usd": 5800,
+   "city": "Запоріжжя",
+   "pct": 19,
+   "market_usd": 7150,
+   "why": "на 19% дешевше за схожі (≈ $7 150)",
+   "link": "https://t.me/avto1_zp/19844",
+   "photo": "",
+   "photos": []
   }
  ]
 }
