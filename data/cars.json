@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:15:22+00:00",
+ "updated": "2026-12-29T15:15:22+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -56,20 +56,6 @@
    "photo": "data/cars/15172.jpg",
    "photos": [
     "data/cars/15172.jpg"
-   ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2017,
-   "price_usd": 19500,
-   "city": "Київ",
-   "pct": 28,
-   "market_usd": 27100,
-   "why": "на 28% дешевше за схожі (≈ $27 100)",
-   "link": "https://t.me/imperiya_auto/96383",
-   "photo": "data/cars/14832.jpg",
-   "photos": [
-    "data/cars/14832.jpg"
    ]
   },
   {
@@ -241,6 +227,20 @@
    ]
   },
   {
+   "title": "Mercedes-Benz C-Class",
+   "year": 2019,
+   "price_usd": 22900,
+   "city": "Київ",
+   "pct": 17,
+   "market_usd": 27600,
+   "why": "на 17% дешевше за схожі (≈ $27 600)",
+   "link": "https://t.me/imperiya_auto/96529",
+   "photo": "data/cars/15272.jpg",
+   "photos": [
+    "data/cars/15272.jpg"
+   ]
+  },
+  {
    "title": "Nissan Qashqai",
    "year": 2010,
    "price_usd": 8900,
@@ -336,6 +336,20 @@
    "photo": "data/cars/14887.jpg",
    "photos": [
     "data/cars/14887.jpg"
+   ]
+  },
+  {
+   "title": "Mazda 3",
+   "year": 2007,
+   "price_usd": 3200,
+   "city": "",
+   "pct": 40,
+   "market_usd": 5350,
+   "why": "на 40% дешевше за схожі (≈ $5 350)",
+   "link": "https://t.me/avtorynok_odesa/23064",
+   "photo": "data/cars/15245.jpg",
+   "photos": [
+    "data/cars/15245.jpg"
    ]
   },
   {
@@ -463,6 +477,34 @@
    ]
   },
   {
+   "title": "BMW 3 Series",
+   "year": 2015,
+   "price_usd": 10146,
+   "city": "Одеса",
+   "pct": 22,
+   "market_usd": 13000,
+   "why": "на 22% дешевше за схожі (≈ $13 000)",
+   "link": "https://t.me/avtobazar_group/234934",
+   "photo": "data/cars/15270.jpg",
+   "photos": [
+    "data/cars/15270.jpg"
+   ]
+  },
+  {
+   "title": "Audi A4",
+   "year": 2015,
+   "price_usd": 10900,
+   "city": "Вінниця",
+   "pct": 22,
+   "market_usd": 13950,
+   "why": "на 22% дешевше за схожі (≈ $13 950)",
+   "link": "https://t.me/sgaevskiy/29430",
+   "photo": "data/cars/15301.jpg",
+   "photos": [
+    "data/cars/15301.jpg"
+   ]
+  },
+  {
    "title": "Nissan Qashqai",
    "year": 2010,
    "price_usd": 8300,
@@ -517,44 +559,6 @@
    "photos": [
     "data/cars/14964.jpg"
    ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2021,
-   "price_usd": 23100,
-   "city": "",
-   "pct": 20,
-   "market_usd": 28900,
-   "why": "на 20% дешевше за схожі (≈ $28 900)",
-   "link": "https://t.me/avtobazar_group/234515",
-   "photo": "data/cars/15078.jpg",
-   "photos": [
-    "data/cars/15078.jpg"
-   ]
-  },
-  {
-   "title": "Skoda Octavia",
-   "year": 2010,
-   "price_usd": 5800,
-   "city": "Запоріжжя",
-   "pct": 19,
-   "market_usd": 7150,
-   "why": "на 19% дешевше за схожі (≈ $7 150)",
-   "link": "https://t.me/avto1_zp/19844",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Audi Q5",
-   "year": 2018,
-   "price_usd": 18500,
-   "city": "Дніпро",
-   "pct": 19,
-   "market_usd": 22850,
-   "why": "на 19% дешевше за схожі (≈ $22 850)",
-   "link": "https://t.me/avtobazar_group/233959",
-   "photo": "",
-   "photos": []
   }
  ]
 }
