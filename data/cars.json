@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:15:21+00:00",
+ "updated": "2026-12-29T11:15:22+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -101,6 +101,20 @@
    ]
   },
   {
+   "title": "Mercedes-Benz GLC-Class",
+   "year": 2018,
+   "price_usd": 22700,
+   "city": "Київ",
+   "pct": 24,
+   "market_usd": 29850,
+   "why": "на 24% дешевше за схожі (≈ $29 850)",
+   "link": "https://t.me/KievavtoLocation/24051",
+   "photo": "data/cars/15243.jpg",
+   "photos": [
+    "data/cars/15243.jpg"
+   ]
+  },
+  {
    "title": "Audi A6",
    "year": 2015,
    "price_usd": 12000,
@@ -112,6 +126,20 @@
    "photo": "data/cars/14934.jpg",
    "photos": [
     "data/cars/14934.jpg"
+   ]
+  },
+  {
+   "title": "Ford Escape",
+   "year": 2025,
+   "price_usd": 18990,
+   "city": "Київ",
+   "pct": 21,
+   "market_usd": 24050,
+   "why": "на 21% дешевше за схожі (≈ $24 050)",
+   "link": "https://t.me/autofocus_ua_tg/76328",
+   "photo": "data/cars/15218.jpg",
+   "photos": [
+    "data/cars/15218.jpg"
    ]
   },
   {
@@ -185,6 +213,20 @@
    ]
   },
   {
+   "title": "Audi Q7",
+   "year": 2016,
+   "price_usd": 20500,
+   "city": "Київ",
+   "pct": 19,
+   "market_usd": 25300,
+   "why": "на 19% дешевше за схожі (≈ $25 300)",
+   "link": "https://t.me/kievavto2/152643",
+   "photo": "data/cars/15203.jpg",
+   "photos": [
+    "data/cars/15203.jpg"
+   ]
+  },
+  {
    "title": "Toyota Land Cruiser",
    "year": 2022,
    "price_usd": 59500,
@@ -196,20 +238,6 @@
    "photo": "data/cars/15141.jpg",
    "photos": [
     "data/cars/15141.jpg"
-   ]
-  },
-  {
-   "title": "Land Rover Range Rover Sport",
-   "year": 2018,
-   "price_usd": 32000,
-   "city": "Київ",
-   "pct": 16,
-   "market_usd": 38100,
-   "why": "на 16% дешевше за схожі (≈ $38 100)",
-   "link": "https://t.me/kievavto2/152319",
-   "photo": "data/cars/14738.jpg",
-   "photos": [
-    "data/cars/14738.jpg"
    ]
   },
   {
@@ -255,17 +283,17 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2015,
-   "price_usd": 6500,
+   "title": "Kia Ceed",
+   "year": 2008,
+   "price_usd": 2500,
    "city": "",
-   "pct": 43,
-   "market_usd": 11400,
-   "why": "на 43% дешевше за схожі (≈ $11 400)",
-   "link": "https://t.me/avtobazar_group/233857",
-   "photo": "data/cars/14772.jpg",
+   "pct": 55,
+   "market_usd": 5550,
+   "why": "на 55% дешевше за схожі (≈ $5 550)",
+   "link": "https://t.me/autobazarkropyvnytskyiua/37015",
+   "photo": "data/cars/15193.jpg",
    "photos": [
-    "data/cars/14772.jpg"
+    "data/cars/15193.jpg"
    ]
   },
   {
@@ -283,6 +311,20 @@
    ]
   },
   {
+   "title": "Ford C-Max",
+   "year": 2010,
+   "price_usd": 3200,
+   "city": "",
+   "pct": 42,
+   "market_usd": 5500,
+   "why": "на 42% дешевше за схожі (≈ $5 500)",
+   "link": "https://t.me/autobazarlvivua/49158",
+   "photo": "data/cars/15216.jpg",
+   "photos": [
+    "data/cars/15216.jpg"
+   ]
+  },
+  {
    "title": "BMW 3 Series",
    "year": 2003,
    "price_usd": 2900,
@@ -295,35 +337,6 @@
    "photos": [
     "data/cars/14887.jpg"
    ]
-  },
-  {
-   "title": "Mercedes-Benz E-Class",
-   "year": 2020,
-   "price_usd": 26500,
-   "city": "Одеса",
-   "pct": 35,
-   "market_usd": 40750,
-   "why": "на 35% дешевше за схожі (≈ $40 750)",
-   "link": "https://t.me/kievavto2/152329",
-   "photo": "data/cars/14756.jpg",
-   "photos": [
-    "data/cars/14756.jpg",
-    "data/cars/14756_2.jpg",
-    "data/cars/14756_3.jpg",
-    "data/cars/14756_4.jpg"
-   ]
-  },
-  {
-   "title": "Ford Focus",
-   "year": 2013,
-   "price_usd": 4500,
-   "city": "Дніпро",
-   "pct": 35,
-   "market_usd": 6900,
-   "why": "на 35% дешевше за схожі (≈ $6 900)",
-   "link": "https://t.me/kupim_avto_dp/7201",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "Audi Q7",
@@ -433,20 +446,6 @@
    "photo": "data/cars/15079.jpg",
    "photos": [
     "data/cars/15079.jpg"
-   ]
-  },
-  {
-   "title": "BMW 3 Series",
-   "year": 2015,
-   "price_usd": 10160,
-   "city": "Одеса",
-   "pct": 22,
-   "market_usd": 13050,
-   "why": "на 22% дешевше за схожі (≈ $13 050)",
-   "link": "https://t.me/avtobazar_group/233813",
-   "photo": "data/cars/14754.jpg",
-   "photos": [
-    "data/cars/14754.jpg"
    ]
   },
   {
