@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:15:21+00:00",
+ "updated": "2026-12-29T07:15:21+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -112,20 +112,6 @@
    "photo": "data/cars/14934.jpg",
    "photos": [
     "data/cars/14934.jpg"
-   ]
-  },
-  {
-   "title": "Honda Civic",
-   "year": 2015,
-   "price_usd": 9500,
-   "city": "Київ",
-   "pct": 20,
-   "market_usd": 11900,
-   "why": "на 20% дешевше за схожі (≈ $11 900)",
-   "link": "https://t.me/avtobazar_ukraina/94071",
-   "photo": "data/cars/14732.jpg",
-   "photos": [
-    "data/cars/14732.jpg"
    ]
   },
   {
@@ -556,6 +542,18 @@
    "market_usd": 7150,
    "why": "на 19% дешевше за схожі (≈ $7 150)",
    "link": "https://t.me/avto1_zp/19844",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Audi Q5",
+   "year": 2018,
+   "price_usd": 18500,
+   "city": "Дніпро",
+   "pct": 19,
+   "market_usd": 22850,
+   "why": "на 19% дешевше за схожі (≈ $22 850)",
+   "link": "https://t.me/avtobazar_group/233959",
    "photo": "",
    "photos": []
   }
