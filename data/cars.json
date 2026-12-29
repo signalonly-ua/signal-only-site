@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:44:04+00:00",
+ "updated": "2026-12-29T21:13:39+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -463,20 +463,6 @@
    ]
   },
   {
-   "title": "Volkswagen Passat",
-   "year": 2017,
-   "price_usd": 10500,
-   "city": "",
-   "pct": 21,
-   "market_usd": 13300,
-   "why": "на 21% дешевше за схожі (≈ $13 300)",
-   "link": "https://t.me/avtobazar_group/234077",
-   "photo": "data/cars/14895.jpg",
-   "photos": [
-    "data/cars/14895.jpg"
-   ]
-  },
-  {
    "title": "MINI Cooper",
    "year": 2015,
    "price_usd": 9500,
@@ -554,6 +540,20 @@
    "photo": "data/cars/15086.jpg",
    "photos": [
     "data/cars/15086.jpg"
+   ]
+  },
+  {
+   "title": "Skoda Superb",
+   "year": 2012,
+   "price_usd": 7200,
+   "city": "Одеса",
+   "pct": 19,
+   "market_usd": 8900,
+   "why": "на 19% дешевше за схожі (≈ $8 900)",
+   "link": "https://t.me/avtobazar_group/234561",
+   "photo": "data/cars/15098.jpg",
+   "photos": [
+    "data/cars/15098.jpg"
    ]
   }
  ]
