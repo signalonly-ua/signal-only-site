@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:15:22+00:00",
+ "updated": "2026-12-29T19:44:04+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -311,20 +311,6 @@
    ]
   },
   {
-   "title": "BMW 3 Series",
-   "year": 2003,
-   "price_usd": 2900,
-   "city": "",
-   "pct": 41,
-   "market_usd": 4900,
-   "why": "на 41% дешевше за схожі (≈ $4 900)",
-   "link": "https://t.me/ua_autobazar/80448",
-   "photo": "data/cars/14887.jpg",
-   "photos": [
-    "data/cars/14887.jpg"
-   ]
-  },
-  {
    "title": "Mazda 3",
    "year": 2007,
    "price_usd": 3200,
@@ -378,20 +364,6 @@
    "photo": "data/cars/15338.jpg",
    "photos": [
     "data/cars/15338.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz GLC-Class",
-   "year": 2019,
-   "price_usd": 18900,
-   "city": "Луцьк",
-   "pct": 32,
-   "market_usd": 27800,
-   "why": "на 32% дешевше за схожі (≈ $27 800)",
-   "link": "https://t.me/lutsk_autobazar/33507",
-   "photo": "data/cars/14890.jpg",
-   "photos": [
-    "data/cars/14890.jpg"
    ]
   },
   {
@@ -557,6 +529,32 @@
    "link": "https://t.me/autofocus_ua_tg/76075",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "Nissan Rogue",
+   "year": 2023,
+   "price_usd": 17000,
+   "city": "",
+   "pct": 19,
+   "market_usd": 21000,
+   "why": "на 19% дешевше за схожі (≈ $21 000)",
+   "link": "https://t.me/avtobazar_group/234184",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "BMW X5",
+   "year": 2020,
+   "price_usd": 38500,
+   "city": "",
+   "pct": 19,
+   "market_usd": 47550,
+   "why": "на 19% дешевше за схожі (≈ $47 550)",
+   "link": "https://t.me/robota_in_uzhgorod/27098",
+   "photo": "data/cars/15086.jpg",
+   "photos": [
+    "data/cars/15086.jpg"
+   ]
   }
  ]
 }
