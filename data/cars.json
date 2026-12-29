@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:15:22+00:00",
+ "updated": "2026-12-29T19:15:22+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -59,20 +59,6 @@
    ]
   },
   {
-   "title": "Skoda Superb",
-   "year": 2004,
-   "price_usd": 3300,
-   "city": "Київ",
-   "pct": 27,
-   "market_usd": 4500,
-   "why": "на 27% дешевше за схожі (≈ $4 500)",
-   "link": "https://t.me/KievavtoSale/18930",
-   "photo": "data/cars/14845.jpg",
-   "photos": [
-    "data/cars/14845.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Atlas",
    "year": 2019,
    "price_usd": 12800,
@@ -98,6 +84,20 @@
    "photo": "data/cars/15243.jpg",
    "photos": [
     "data/cars/15243.jpg"
+   ]
+  },
+  {
+   "title": "Audi Q8",
+   "year": 2021,
+   "price_usd": 40500,
+   "city": "Київ",
+   "pct": 24,
+   "market_usd": 53300,
+   "why": "на 24% дешевше за схожі (≈ $53 300)",
+   "link": "https://t.me/kievavto2/152726",
+   "photo": "data/cars/15317.jpg",
+   "photos": [
+    "data/cars/15317.jpg"
    ]
   },
   {
@@ -129,20 +129,6 @@
    ]
   },
   {
-   "title": "Hyundai Getz",
-   "year": 2007,
-   "price_usd": 3900,
-   "city": "Київ",
-   "pct": 20,
-   "market_usd": 4900,
-   "why": "на 20% дешевше за схожі (≈ $4 900)",
-   "link": "https://t.me/KievavtoSale/18937",
-   "photo": "data/cars/14870.jpg",
-   "photos": [
-    "data/cars/14870.jpg"
-   ]
-  },
-  {
    "title": "Mercedes-Benz C-Class",
    "year": 2013,
    "price_usd": 9000,
@@ -154,20 +140,6 @@
    "photo": "data/cars/15019.jpg",
    "photos": [
     "data/cars/15019.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Passat",
-   "year": 2017,
-   "price_usd": 10800,
-   "city": "Київ",
-   "pct": 19,
-   "market_usd": 13350,
-   "why": "на 19% дешевше за схожі (≈ $13 350)",
-   "link": "https://t.me/avto_kyiv_adt/30033",
-   "photo": "data/cars/14860.jpg",
-   "photos": [
-    "data/cars/14860.jpg"
    ]
   },
   {
@@ -297,6 +269,20 @@
    ]
   },
   {
+   "title": "Audi A6",
+   "year": 2017,
+   "price_usd": 7900,
+   "city": "",
+   "pct": 54,
+   "market_usd": 17150,
+   "why": "на 54% дешевше за схожі (≈ $17 150)",
+   "link": "https://t.me/autobazarlvivua/49163",
+   "photo": "data/cars/15318.jpg",
+   "photos": [
+    "data/cars/15318.jpg"
+   ]
+  },
+  {
    "title": "BMW 3 Series",
    "year": 1998,
    "price_usd": 2300,
@@ -381,6 +367,20 @@
    ]
   },
   {
+   "title": "ВАЗ / Lada 2107",
+   "year": 2007,
+   "price_usd": 2499,
+   "city": "",
+   "pct": 34,
+   "market_usd": 3800,
+   "why": "на 34% дешевше за схожі (≈ $3 800)",
+   "link": "https://t.me/autobazarcherkasyua/35980",
+   "photo": "data/cars/15338.jpg",
+   "photos": [
+    "data/cars/15338.jpg"
+   ]
+  },
+  {
    "title": "Mercedes-Benz GLC-Class",
    "year": 2019,
    "price_usd": 18900,
@@ -406,20 +406,6 @@
    "photo": "data/cars/14909.jpg",
    "photos": [
     "data/cars/14909.jpg"
-   ]
-  },
-  {
-   "title": "Ford Focus",
-   "year": 2010,
-   "price_usd": 4100,
-   "city": "Запоріжжя",
-   "pct": 26,
-   "market_usd": 5550,
-   "why": "на 26% дешевше за схожі (≈ $5 550)",
-   "link": "https://t.me/avto1_zp/19860",
-   "photo": "data/cars/14880.jpg",
-   "photos": [
-    "data/cars/14880.jpg"
    ]
   },
   {
@@ -505,20 +491,6 @@
    ]
   },
   {
-   "title": "Nissan Qashqai",
-   "year": 2010,
-   "price_usd": 8300,
-   "city": "Львів",
-   "pct": 21,
-   "market_usd": 10500,
-   "why": "на 21% дешевше за схожі (≈ $10 500)",
-   "link": "https://t.me/avtobazar_group/234030",
-   "photo": "data/cars/14878.jpg",
-   "photos": [
-    "data/cars/14878.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Passat",
    "year": 2017,
    "price_usd": 10500,
@@ -559,6 +531,32 @@
    "photos": [
     "data/cars/14964.jpg"
    ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2021,
+   "price_usd": 23100,
+   "city": "",
+   "pct": 20,
+   "market_usd": 28900,
+   "why": "на 20% дешевше за схожі (≈ $28 900)",
+   "link": "https://t.me/avtobazar_group/234515",
+   "photo": "data/cars/15078.jpg",
+   "photos": [
+    "data/cars/15078.jpg"
+   ]
+  },
+  {
+   "title": "Mitsubishi Outlander",
+   "year": 2007,
+   "price_usd": 6490,
+   "city": "",
+   "pct": 19,
+   "market_usd": 8000,
+   "why": "на 19% дешевше за схожі (≈ $8 000)",
+   "link": "https://t.me/autofocus_ua_tg/76075",
+   "photo": "",
+   "photos": []
   }
  ]
 }
