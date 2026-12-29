@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T15:37:24+00:00",
+ "updated": "2026-12-29T16:37:25+00:00",
  "news": [
+  {
+   "title": "Тернополянина нагородили відзнакою «Хрест Сухопутних військ»",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/ternopil/1471404-ternopolanina-nagorodili-vidznakou-hrest-suhoputnih-vijsk/",
+   "photo": "data/news/1a681b8811e8.jpg",
+   "date": "2026-12-29"
+  },
   {
    "title": "Найщасливіші дати народження у 2027 році: астрологи назвали 10 особливих днів",
    "source": "УНІАН",
@@ -21,13 +28,6 @@
    "link": "https://styler.rbc.ua/rus/people/marina-borzhemska-noviy-rik-pereyidannya-1798534827.html",
    "photo": "data/news/cd6121359fe6.jpg",
    "date": "2026-12-29"
-  },
-  {
-   "title": "Телескоп Hubble вперше в історії зафіксував, як зірка краде атмосферу у сусідньої планети",
-   "source": "РБК-Україна",
-   "link": "https://www.rbc.ua/rus/news/teleskop-hubble-vpershe-istoriyi-zafiksuvav-1798211459.html",
-   "photo": "data/news/4e8eae3be693.jpg",
-   "date": "2026-12-28"
   }
  ]
 }
