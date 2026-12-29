@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T07:37:23+00:00",
+ "updated": "2026-12-29T08:37:25+00:00",
  "news": [
+  {
+   "title": "Мессі показав фото біля басейну після нагородження Роналду на Globe Soccer Awards: фанати побачили підтекст",
+   "source": "NV",
+   "link": "https://sport.nv.ua/ukr/football/lionel-messi-opublikuvav-foto-pislya-nagorodi-krishtianu-ronaldu-v-dubaji-50671626.html",
+   "photo": "data/news/c629dcb6cb8d.jpg",
+   "date": "2026-12-29"
+  },
   {
    "title": "Програв конкуренту з Барселони, але виграв премію Марадони: зірка Реала отримав особливу нагороду в Дубаї",
    "source": "NV",
@@ -21,13 +28,6 @@
    "link": "https://www.rbc.ua/rus/news/teleskop-hubble-vpershe-istoriyi-zafiksuvav-1798211459.html",
    "photo": "data/news/4e8eae3be693.jpg",
    "date": "2026-12-28"
-  },
-  {
-   "title": "\"Арсенал\" втратив перемогу в лондонському дербі: \"Крістал Пелас\" врятувався наприкінці матчу",
-   "source": "РБК-Україна",
-   "link": "https://sport.rbc.ua/rus/football/arsenal-vtrativ-peremogu-londonskomu-derbi-1798406871.html",
-   "photo": "data/news/3e6b036afa8b.jpg",
-   "date": "2026-12-27"
   }
  ]
 }
