@@ -1,56 +1,4 @@
 {
- "2026-12-28": {
-  "avatar_cars_20261228": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Mercedes-Benz E-Class · 2020",
-     "price": "$26 500",
-     "pct": 35,
-     "link": "https://t.me/kievavto2/152329",
-     "photo": "data/cars/14756.jpg"
-    },
-    {
-     "place": 2,
-     "title": "BMW X5 · 2017",
-     "price": "$19 500",
-     "pct": 28,
-     "link": "https://t.me/imperiya_auto/96383",
-     "photo": "data/cars/14832.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Honda Accord · 2005",
-     "price": "$3 999",
-     "pct": 27,
-     "link": "https://t.me/avto1_zp/19780",
-     "photo": "data/cars/14679.jpg"
-    }
-   ]
-  },
-  "avatar_cars2_20261228": {
-   "slot": "20:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Volkswagen Passat · 2015",
-     "price": "$6 500",
-     "pct": 43,
-     "link": "https://t.me/avtobazar_group/233857",
-     "photo": "data/cars/14772.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Nissan Qashqai · 2010",
-     "price": "$8 300",
-     "pct": 21,
-     "link": "https://t.me/avtobazar_group/234030",
-     "photo": "data/cars/14878.jpg"
-    }
-   ]
-  }
- },
  "2026-12-29": {
   "avatar_cars_20261229": {
    "slot": "16:15",
@@ -130,6 +78,58 @@
      "pct": 21,
      "link": "https://t.me/avtobazar_group/234077",
      "photo": "data/cars/14895.jpg"
+    }
+   ]
+  }
+ },
+ "2026-12-31": {
+  "avatar_cars_20261231": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Kia Ceed · 2008",
+     "price": "$2 500",
+     "pct": 55,
+     "link": "https://t.me/autobazarkropyvnytskyiua/37015",
+     "photo": "data/cars/15193.jpg"
+    },
+    {
+     "place": 2,
+     "title": "BMW 3 Series · 1998",
+     "price": "$2 300",
+     "pct": 43,
+     "link": "https://t.me/autobazarlvivua/49091",
+     "photo": "data/cars/14952.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Ford C-Max · 2010",
+     "price": "$3 200",
+     "pct": 42,
+     "link": "https://t.me/autobazarlvivua/49158",
+     "photo": "data/cars/15216.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20261231": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Audi Q7 · 2006",
+     "price": "$7 000",
+     "pct": 35,
+     "link": "https://t.me/autobazardnepr/46512",
+     "photo": "data/cars/14983.jpg"
+    },
+    {
+     "place": 2,
+     "title": "ВАЗ / Lada 2107 · 2007",
+     "price": "$2 499",
+     "pct": 34,
+     "link": "https://t.me/autobazarcherkasyua/35980",
+     "photo": "data/cars/15338.jpg"
     }
    ]
   }
