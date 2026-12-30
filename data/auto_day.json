@@ -1,35 +1,4 @@
 {
- "2026-12-29": {
-  "avatar_cars_20261229": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Mitsubishi Lancer · 2008",
-     "price": "$3 700",
-     "pct": 30,
-     "link": "https://t.me/avto1_zp/19870",
-     "photo": "data/cars/14909.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Ford Focus · 2010",
-     "price": "$4 100",
-     "pct": 26,
-     "link": "https://t.me/avto1_zp/19860",
-     "photo": "data/cars/14880.jpg"
-    },
-    {
-     "place": 3,
-     "title": "MINI Cooper · 2015",
-     "price": "$9 500",
-     "pct": 21,
-     "link": "https://t.me/avtobazar_group/234231",
-     "photo": "data/cars/14956.jpg"
-    }
-   ]
-  }
- },
  "2026-12-30": {
   "avatar_cars_20261230": {
    "slot": "16:15",
@@ -130,6 +99,58 @@
      "pct": 34,
      "link": "https://t.me/autobazarcherkasyua/35980",
      "photo": "data/cars/15338.jpg"
+    }
+   ]
+  }
+ },
+ "2027-01-01": {
+  "avatar_cars_20270101": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "BMW 5 Series · 2019",
+     "price": "$17 000",
+     "pct": 41,
+     "link": "https://t.me/autobazarcherkasyua/36006",
+     "photo": "data/cars/15425.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Mazda 3 · 2007",
+     "price": "$3 200",
+     "pct": 40,
+     "link": "https://t.me/avtorynok_odesa/23064",
+     "photo": "data/cars/15245.jpg"
+    },
+    {
+     "place": 3,
+     "title": "BMW 3 Series · 2015",
+     "price": "$10 146",
+     "pct": 22,
+     "link": "https://t.me/avtobazar_group/234934",
+     "photo": "data/cars/15270.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20270101": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Audi Q8 · 2021",
+     "price": "$40 500",
+     "pct": 24,
+     "link": "https://t.me/kievavto2/152726",
+     "photo": "data/cars/15317.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Mercedes-Benz S-Class · 2007",
+     "price": "$8 900",
+     "pct": 21,
+     "link": "https://t.me/GoldCarsLviv/39859",
+     "photo": "data/cars/15393.jpg"
     }
    ]
   }
