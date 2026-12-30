@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:07:46+00:00",
+ "updated": "2026-12-30T21:07:47+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -31,20 +31,6 @@
    ]
   },
   {
-   "title": "Mitsubishi Lancer",
-   "year": 2008,
-   "price_usd": 3500,
-   "city": "Київ",
-   "pct": 33,
-   "market_usd": 5200,
-   "why": "на 33% дешевше за схожі (≈ $5 200)",
-   "link": "https://t.me/avtobazar_group/234389",
-   "photo": "data/cars/15035.jpg",
-   "photos": [
-    "data/cars/15035.jpg"
-   ]
-  },
-  {
    "title": "Tesla Model 3",
    "year": 2021,
    "price_usd": 13599,
@@ -55,7 +41,10 @@
    "link": "https://t.me/PerekupiKievLive/4409",
    "photo": "data/cars/15448.jpg",
    "photos": [
-    "data/cars/15448.jpg"
+    "data/cars/15448.jpg",
+    "data/cars/15448_2.jpg",
+    "data/cars/15448_3.jpg",
+    "data/cars/15448_4.jpg"
    ]
   },
   {
@@ -126,20 +115,6 @@
    "photo": "data/cars/15218.jpg",
    "photos": [
     "data/cars/15218.jpg"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz C-Class",
-   "year": 2013,
-   "price_usd": 9000,
-   "city": "Київ",
-   "pct": 20,
-   "market_usd": 11250,
-   "why": "на 20% дешевше за схожі (≈ $11 250)",
-   "link": "https://t.me/KievavtoSale/18953",
-   "photo": "data/cars/15019.jpg",
-   "photos": [
-    "data/cars/15019.jpg"
    ]
   },
   {
@@ -543,16 +518,46 @@
    ]
   },
   {
-   "title": "Ford Fusion",
-   "year": 2020,
-   "price_usd": 10300,
-   "city": "",
+   "title": "Audi Q5",
+   "year": 2018,
+   "price_usd": 19000,
+   "city": "Івано-Франківськ",
    "pct": 17,
-   "market_usd": 12400,
-   "why": "на 17% дешевше за схожі (≈ $12 400)",
-   "link": "https://t.me/Avto_Odesa/33339",
-   "photo": "",
-   "photos": []
+   "market_usd": 22900,
+   "why": "на 17% дешевше за схожі (≈ $22 900)",
+   "link": "https://t.me/prodazhavtoif/13828",
+   "photo": "data/cars/15254.jpg",
+   "photos": [
+    "data/cars/15254.jpg"
+   ]
+  },
+  {
+   "title": "Ford Escape",
+   "year": 2025,
+   "price_usd": 19700,
+   "city": "Полтава",
+   "pct": 16,
+   "market_usd": 23450,
+   "why": "на 16% дешевше за схожі (≈ $23 450)",
+   "link": "https://t.me/borodaautoo/16804",
+   "photo": "data/cars/15239.jpg",
+   "photos": [
+    "data/cars/15239.jpg"
+   ]
+  },
+  {
+   "title": "Audi A6",
+   "year": 2010,
+   "price_usd": 8100,
+   "city": "",
+   "pct": 16,
+   "market_usd": 9650,
+   "why": "на 16% дешевше за схожі (≈ $9 650)",
+   "link": "https://t.me/autobazarchernivtsi/44511",
+   "photo": "data/cars/15402.jpg",
+   "photos": [
+    "data/cars/15402.jpg"
+   ]
   }
  ]
 }
