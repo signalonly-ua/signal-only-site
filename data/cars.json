@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:07:46+00:00",
+ "updated": "2026-12-30T17:07:46+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -42,6 +42,20 @@
    "photo": "data/cars/15035.jpg",
    "photos": [
     "data/cars/15035.jpg"
+   ]
+  },
+  {
+   "title": "Tesla Model 3",
+   "year": 2021,
+   "price_usd": 13599,
+   "city": "Київ",
+   "pct": 33,
+   "market_usd": 20300,
+   "why": "на 33% дешевше за схожі (≈ $20 300)",
+   "link": "https://t.me/PerekupiKievLive/4409",
+   "photo": "data/cars/15448.jpg",
+   "photos": [
+    "data/cars/15448.jpg"
    ]
   },
   {
@@ -227,6 +241,20 @@
    ]
   },
   {
+   "title": "Hyundai Santa FE",
+   "year": 2013,
+   "price_usd": 6400,
+   "city": "",
+   "pct": 56,
+   "market_usd": 14550,
+   "why": "на 56% дешевше за схожі (≈ $14 550)",
+   "link": "https://t.me/autobazar_zp/45067",
+   "photo": "data/cars/15454.jpg",
+   "photos": [
+    "data/cars/15454.jpg"
+   ]
+  },
+  {
    "title": "Kia Ceed",
    "year": 2008,
    "price_usd": 2500,
@@ -294,20 +322,6 @@
    "photo": "data/cars/15245.jpg",
    "photos": [
     "data/cars/15245.jpg"
-   ]
-  },
-  {
-   "title": "Audi Q7",
-   "year": 2006,
-   "price_usd": 7000,
-   "city": "",
-   "pct": 35,
-   "market_usd": 10750,
-   "why": "на 35% дешевше за схожі (≈ $10 750)",
-   "link": "https://t.me/autobazardnepr/46512",
-   "photo": "data/cars/14983.jpg",
-   "photos": [
-    "data/cars/14983.jpg"
    ]
   },
   {
@@ -539,20 +553,6 @@
    "link": "https://t.me/Avto_Odesa/33339",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Audi Q5",
-   "year": 2018,
-   "price_usd": 19000,
-   "city": "Івано-Франківськ",
-   "pct": 17,
-   "market_usd": 22900,
-   "why": "на 17% дешевше за схожі (≈ $22 900)",
-   "link": "https://t.me/prodazhavtoif/13828",
-   "photo": "data/cars/15254.jpg",
-   "photos": [
-    "data/cars/15254.jpg"
-   ]
   }
  ]
 }
