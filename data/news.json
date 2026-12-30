@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-30T12:37:26+00:00",
+ "updated": "2026-12-30T13:37:24+00:00",
  "news": [
+  {
+   "title": "100 000 грн за перемогу в турнірі ONE POINT: Lytvyn Foundation нагородив юного тенісиста",
+   "source": "РБК-Україна",
+   "link": "https://www.rbc.ua/rus/news/100-000-grn-peremogu-turniri-one-point-lytvyn-1798635045.html",
+   "photo": "data/news/bef23003b0fe.jpg",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Військовослужбовця з Волині нагородили «Хрестом бойових заслуг»",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/lutsk/1471760-vijskovosluzbovca-z-volini-nagorodili-hrestom-bojovih-zaslug/",
+   "photo": "data/news/3d130f9d89da.jpg",
+   "date": "2026-12-30"
+  },
   {
    "title": "Шість днів у реанімації: у Луцьку врятували хлопчика з важким перебігом хвороби Кавасакі",
    "source": "Суспільне",
@@ -14,20 +28,6 @@
    "link": "https://styler.rbc.ua/rus/deliciously/k-vryatuvati-holodets-kshcho-vin-zastig-nich-1798489921.html",
    "photo": "data/news/df86aa051685.jpg",
    "date": "2026-12-30"
-  },
-  {
-   "title": "Як красиво подякувати людині: щирі слова вдячності своїми словами, у прозі та повідомленнях",
-   "source": "ТСН",
-   "link": "https://tsn.ua/other/iak-krasyvo-podiakuvaty-liudyni-shchyri-slova-vdiachnosti-svoyimy-slovamy-u-prozi-ta-povidomlenniakh-3227403.html",
-   "photo": "data/news/8c5c11cc2836.jpg",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Марина Боржемська про Новий рік без переїдання та дієт: бліц із тренеркою \"Зважених та щасливих\"",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/people/marina-borzhemska-noviy-rik-pereyidannya-1798534827.html",
-   "photo": "data/news/cd6121359fe6.jpg",
-   "date": "2026-12-29"
   }
  ]
 }
