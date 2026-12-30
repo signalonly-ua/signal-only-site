@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30T06:37:38+00:00",
+ "updated": "2026-12-30T07:37:24+00:00",
  "news": [
+  {
+   "title": "Локалізував і погасив – Буданов заявив, що врятував ситуацію з сутичками в Петропавлівській Борщагівці",
+   "source": "Українська правда",
+   "link": "https://www.pravda.com.ua/news/2026/12/30/8070029/",
+   "photo": "data/news/3b919c2fcaf2.jpg",
+   "date": "2026-12-30"
+  },
   {
    "title": "Люди, які народилися в ці 4 місяці, ніби застрягли в іншій епосі",
    "source": "УНІАН",
@@ -20,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/ternopil/1471404-ternopolanina-nagorodili-vidznakou-hrest-suhoputnih-vijsk/",
    "photo": "data/news/1a681b8811e8.jpg",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Марина Боржемська про Новий рік без переїдання та дієт: бліц із тренеркою \"Зважених та щасливих\"",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/people/marina-borzhemska-noviy-rik-pereyidannya-1798534827.html",
-   "photo": "data/news/cd6121359fe6.jpg",
    "date": "2026-12-29"
   }
  ]
