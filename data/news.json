@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30T07:37:24+00:00",
+ "updated": "2026-12-30T08:37:24+00:00",
  "news": [
+  {
+   "title": "Єврофани обрали переможців премії Eurovision Awards 2026: хто забрав найбільше нагород",
+   "source": "NV",
+   "link": "https://nv.ua/ukr/kultura/eurovision-awards-2026-yevrofani-viznachili-peremozhciv-u-12-nominaciyah-chi-ye-sered-nih-ukrajina-50671925.html",
+   "photo": "data/news/2d873563ea3b.jpg",
+   "date": "2026-12-30"
+  },
   {
    "title": "Локалізував і погасив – Буданов заявив, що врятував ситуацію з сутичками в Петропавлівській Борщагівці",
    "source": "Українська правда",
@@ -20,13 +27,6 @@
    "source": "ТСН",
    "link": "https://tsn.ua/other/iak-krasyvo-podiakuvaty-liudyni-shchyri-slova-vdiachnosti-svoyimy-slovamy-u-prozi-ta-povidomlenniakh-3227403.html",
    "photo": "data/news/8c5c11cc2836.jpg",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Тернополянина нагородили відзнакою «Хрест Сухопутних військ»",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/ternopil/1471404-ternopolanina-nagorodili-vidznakou-hrest-suhoputnih-vijsk/",
-   "photo": "data/news/1a681b8811e8.jpg",
    "date": "2026-12-29"
   }
  ]
