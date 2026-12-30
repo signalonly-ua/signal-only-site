@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T09:37:26+00:00",
+ "updated": "2026-12-30T10:37:56+00:00",
  "news": [
   {
-   "title": "Єврофани обрали переможців премії Eurovision Awards 2026: хто забрав найбільше нагород",
-   "source": "NV",
-   "link": "https://nv.ua/ukr/kultura/eurovision-awards-2026-yevrofani-viznachili-peremozhciv-u-12-nominaciyah-chi-ye-sered-nih-ukrajina-50671925.html",
-   "photo": "data/news/2d873563ea3b.jpg",
+   "title": "Як врятувати холодець, якщо він не застиг за ніч або вийшов пересоленим",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/deliciously/k-vryatuvati-holodets-kshcho-vin-zastig-nich-1798489921.html",
+   "photo": "data/news/df86aa051685.jpg",
    "date": "2026-12-30"
   },
   {
@@ -16,17 +16,17 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Люди, які народилися в ці 4 місяці, ніби застрягли в іншій епосі",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/astrology/numerologiya-lyudi-yaki-narodilisya-v-ci-4-misyaci-nibi-zastryagli-v-inshiy-eposi-13606620.html",
-   "photo": "data/news/8fc1ad48ea3e.jpg",
-   "date": "2026-12-29"
-  },
-  {
    "title": "Як красиво подякувати людині: щирі слова вдячності своїми словами, у прозі та повідомленнях",
    "source": "ТСН",
    "link": "https://tsn.ua/other/iak-krasyvo-podiakuvaty-liudyni-shchyri-slova-vdiachnosti-svoyimy-slovamy-u-prozi-ta-povidomlenniakh-3227403.html",
    "photo": "data/news/8c5c11cc2836.jpg",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Марина Боржемська про Новий рік без переїдання та дієт: бліц із тренеркою \"Зважених та щасливих\"",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/people/marina-borzhemska-noviy-rik-pereyidannya-1798534827.html",
+   "photo": "data/news/cd6121359fe6.jpg",
    "date": "2026-12-29"
   }
  ]
