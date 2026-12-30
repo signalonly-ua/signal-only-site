@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:07:30+00:00",
+ "updated": "2026-12-30T09:07:43+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -185,6 +185,20 @@
    ]
   },
   {
+   "title": "BMW X3",
+   "year": 2009,
+   "price_usd": 8499,
+   "city": "Київ",
+   "pct": 19,
+   "market_usd": 10500,
+   "why": "на 19% дешевше за схожі (≈ $10 500)",
+   "link": "https://t.me/autofocus_ua_tg/76444",
+   "photo": "data/cars/15367.jpg",
+   "photos": [
+    "data/cars/15367.jpg"
+   ]
+  },
+  {
    "title": "Toyota Land Cruiser",
    "year": 2022,
    "price_usd": 59500,
@@ -367,20 +381,6 @@
    ]
   },
   {
-   "title": "Mitsubishi Lancer",
-   "year": 2008,
-   "price_usd": 3700,
-   "city": "Запоріжжя",
-   "pct": 30,
-   "market_usd": 5300,
-   "why": "на 30% дешевше за схожі (≈ $5 300)",
-   "link": "https://t.me/avto1_zp/19870",
-   "photo": "data/cars/14909.jpg",
-   "photos": [
-    "data/cars/14909.jpg"
-   ]
-  },
-  {
    "title": "Volkswagen Golf",
    "year": 2007,
    "price_usd": 4200,
@@ -478,6 +478,18 @@
   },
   {
    "title": "Volkswagen Passat",
+   "year": 2015,
+   "price_usd": 8990,
+   "city": "Вінниця",
+   "pct": 21,
+   "market_usd": 11400,
+   "why": "на 21% дешевше за схожі (≈ $11 400)",
+   "link": "https://t.me/autoparkua4/85668",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Volkswagen Passat",
    "year": 2018,
    "price_usd": 11200,
    "city": "Львів",
@@ -540,20 +552,6 @@
    "photo": "data/cars/15086.jpg",
    "photos": [
     "data/cars/15086.jpg"
-   ]
-  },
-  {
-   "title": "Skoda Superb",
-   "year": 2012,
-   "price_usd": 7200,
-   "city": "Одеса",
-   "pct": 19,
-   "market_usd": 8900,
-   "why": "на 19% дешевше за схожі (≈ $8 900)",
-   "link": "https://t.me/avtobazar_group/234561",
-   "photo": "data/cars/15098.jpg",
-   "photos": [
-    "data/cars/15098.jpg"
    ]
   }
  ]
