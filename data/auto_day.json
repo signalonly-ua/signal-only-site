@@ -1,56 +1,4 @@
 {
- "2026-12-30": {
-  "avatar_cars_20261230": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Audi A6 · 2018",
-     "price": "$9 940",
-     "pct": 59,
-     "link": "https://t.me/lutsk_autobazar/33557",
-     "photo": "data/cars/15159.jpg"
-    },
-    {
-     "place": 2,
-     "title": "BMW X6 · 2008",
-     "price": "$7 000",
-     "pct": 35,
-     "link": "https://t.me/autobazar_kharkiv/45887",
-     "photo": "data/cars/15113.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Volkswagen Golf · 2007",
-     "price": "$4 200",
-     "pct": 25,
-     "link": "https://t.me/prodazhavtoif/13796",
-     "photo": "data/cars/15107.jpg"
-    }
-   ]
-  },
-  "avatar_cars2_20261230": {
-   "slot": "20:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Jaguar I-Pace · 2019",
-     "price": "$10 800",
-     "pct": 49,
-     "link": "https://t.me/PerekupiKievLive/4402",
-     "photo": "data/cars/15082.jpg"
-    },
-    {
-     "place": 2,
-     "title": "Volkswagen Passat · 2017",
-     "price": "$10 500",
-     "pct": 21,
-     "link": "https://t.me/avtobazar_group/234077",
-     "photo": "data/cars/14895.jpg"
-    }
-   ]
-  }
- },
  "2026-12-31": {
   "avatar_cars_20261231": {
    "slot": "16:15",
@@ -151,6 +99,58 @@
      "pct": 21,
      "link": "https://t.me/GoldCarsLviv/39859",
      "photo": "data/cars/15393.jpg"
+    }
+   ]
+  }
+ },
+ "2027-01-02": {
+  "avatar_cars_20270102": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Opel Insignia · 2009",
+     "price": "$3 400",
+     "pct": 48,
+     "link": "https://t.me/autobazarlvivua/49228",
+     "photo": "data/cars/15603.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Volkswagen Passat · 2005",
+     "price": "$2 300",
+     "pct": 48,
+     "link": "https://t.me/autobazarvinnytsia/46512",
+     "photo": "data/cars/15608.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Volkswagen Jetta · 2007",
+     "price": "$3 600",
+     "pct": 29,
+     "link": "https://t.me/ua_autobazar/80669",
+     "photo": "data/cars/15619.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20270102": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Tesla Model 3 · 2021",
+     "price": "$13 599",
+     "pct": 33,
+     "link": "https://t.me/PerekupiKievLive/4409",
+     "photo": "data/cars/15448.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Ford Escape · 2025",
+     "price": "$18 990",
+     "pct": 21,
+     "link": "https://t.me/autofocus_ua_tg/76328",
+     "photo": "data/cars/15218.jpg"
     }
    ]
   }
