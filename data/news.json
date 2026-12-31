@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-31T12:37:23+00:00",
+ "updated": "2026-12-31T13:37:23+00:00",
  "news": [
+  {
+   "title": "Відома українська ведуча народила другого сина: перше фото малюка",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/lite/stars/ivanna-onufriychuk-vdruge-stala-mamoyu-foto-novonarodzhenogo-sina-13608504.html",
+   "photo": "data/news/33bdb9aa6a17.jpg",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Нік Парк, Ннена Калу та Голді серед лауреатів новорічних нагород короля Великої Британії",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/culture/1472246-nik-park-nnena-kalu-ta-goldi-sered-laureativ-novoricnih-nagorod-korola-velikoi-britanii/",
+   "photo": "data/news/4582b5ec96a1.jpg",
+   "date": "2026-12-31"
+  },
   {
    "title": "Зеленський відзначив п'ятьох медиків із Миколаївщини державними нагородами",
    "source": "Суспільне",
@@ -9,24 +23,10 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Перед Новим роком в Одеському зоопарку народилися дві козочки",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/odesa/1472122-pered-novim-rokom-v-odeskomu-zooparku-narodilisa-dvi-kozocki/",
-   "photo": "data/news/6ebb501f8f6e.jpg",
-   "date": "2026-12-31"
-  },
-  {
    "title": "Як врятувати пересолений салат, м'ясо та інші святкові страви",
    "source": "РБК-Україна",
    "link": "https://styler.rbc.ua/rus/useful/k-vryatuvati-peresoleniy-salat-m-yaso-ta-1798535510.html",
    "photo": "data/news/26165cce860d.jpg",
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Зеленський вручив держнагороди медикам у центрі трансплантології імені Шалімова",
-   "source": "Укрінформ: суспільство",
-   "link": "https://www.ukrinform.ua/rubric-society/4200589-zelenskij-vruciv-derznagorodi-medikam-u-centri-transplantologii-imeni-salimova.html",
-   "photo": "data/news/ef9760b9bb3b.jpg",
    "date": "2026-12-31"
   }
  ]

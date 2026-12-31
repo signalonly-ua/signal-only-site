@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-31T09:07:48+00:00",
+ "updated": "2026-12-31T13:07:48+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "Jaguar I-Pace",
-   "year": 2019,
-   "price_usd": 10800,
-   "city": "Київ",
-   "pct": 49,
-   "market_usd": 21200,
-   "why": "на 49% дешевше за схожі (≈ $21 200)",
-   "link": "https://t.me/PerekupiKievLive/4402",
-   "photo": "data/cars/15082.jpg",
-   "photos": [
-    "data/cars/15082.jpg"
-   ]
-  },
   {
    "title": "Toyota Camry",
    "year": 2021,
@@ -56,6 +42,20 @@
    "photo": "data/cars/15172.jpg",
    "photos": [
     "data/cars/15172.jpg"
+   ]
+  },
+  {
+   "title": "Honda Civic",
+   "year": 2008,
+   "price_usd": 4190,
+   "city": "Київ",
+   "pct": 26,
+   "market_usd": 5650,
+   "why": "на 26% дешевше за схожі (≈ $5 650)",
+   "link": "https://t.me/autofocus_ua_tg/76632",
+   "photo": "data/cars/15566.jpg",
+   "photos": [
+    "data/cars/15566.jpg"
    ]
   },
   {
@@ -157,20 +157,6 @@
    ]
   },
   {
-   "title": "Jeep Compass",
-   "year": 2015,
-   "price_usd": 8490,
-   "city": "Київ",
-   "pct": 15,
-   "market_usd": 10000,
-   "why": "на 15% дешевше за схожі (≈ $10 000)",
-   "link": "https://t.me/autofocus_ua_tg/76223",
-   "photo": "data/cars/15115.jpg",
-   "photos": [
-    "data/cars/15115.jpg"
-   ]
-  },
-  {
    "title": "Porsche Panamera",
    "year": 2019,
    "price_usd": 38000,
@@ -258,6 +244,34 @@
    ]
   },
   {
+   "title": "Audi A8",
+   "year": 2012,
+   "price_usd": 7100,
+   "city": "",
+   "pct": 49,
+   "market_usd": 13900,
+   "why": "на 49% дешевше за схожі (≈ $13 900)",
+   "link": "https://t.me/ua_autobazar/80639",
+   "photo": "data/cars/15547.jpg",
+   "photos": [
+    "data/cars/15547.jpg"
+   ]
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2003,
+   "price_usd": 3999,
+   "city": "",
+   "pct": 48,
+   "market_usd": 7700,
+   "why": "на 48% дешевше за схожі (≈ $7 700)",
+   "link": "https://t.me/autobazarchernihivua/36492",
+   "photo": "data/cars/15555.jpg",
+   "photos": [
+    "data/cars/15555.jpg"
+   ]
+  },
+  {
    "title": "Ford C-Max",
    "year": 2010,
    "price_usd": 3200,
@@ -300,20 +314,6 @@
    ]
   },
   {
-   "title": "BMW X6",
-   "year": 2008,
-   "price_usd": 7000,
-   "city": "Харків",
-   "pct": 35,
-   "market_usd": 10750,
-   "why": "на 35% дешевше за схожі (≈ $10 750)",
-   "link": "https://t.me/autobazar_kharkiv/45887",
-   "photo": "data/cars/15113.jpg",
-   "photos": [
-    "data/cars/15113.jpg"
-   ]
-  },
-  {
    "title": "ВАЗ / Lada 2107",
    "year": 2007,
    "price_usd": 2499,
@@ -339,34 +339,6 @@
    "photo": "data/cars/15432.jpg",
    "photos": [
     "data/cars/15432.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Golf",
-   "year": 2007,
-   "price_usd": 4200,
-   "city": "Івано-Франківськ",
-   "pct": 25,
-   "market_usd": 5600,
-   "why": "на 25% дешевше за схожі (≈ $5 600)",
-   "link": "https://t.me/prodazhavtoif/13796",
-   "photo": "data/cars/15107.jpg",
-   "photos": [
-    "data/cars/15107.jpg"
-   ]
-  },
-  {
-   "title": "BMW 5 Series",
-   "year": 1998,
-   "price_usd": 3000,
-   "city": "",
-   "pct": 23,
-   "market_usd": 3900,
-   "why": "на 23% дешевше за схожі (≈ $3 900)",
-   "link": "https://t.me/ua_autobazar/80482",
-   "photo": "data/cars/15079.jpg",
-   "photos": [
-    "data/cars/15079.jpg"
    ]
   },
   {
@@ -438,56 +410,18 @@
    ]
   },
   {
-   "title": "Toyota Camry",
-   "year": 2021,
-   "price_usd": 23100,
+   "title": "Renault Megane",
+   "year": 2011,
+   "price_usd": 5290,
    "city": "",
    "pct": 20,
-   "market_usd": 28900,
-   "why": "на 20% дешевше за схожі (≈ $28 900)",
-   "link": "https://t.me/avtobazar_group/234515",
-   "photo": "data/cars/15078.jpg",
+   "market_usd": 6600,
+   "why": "на 20% дешевше за схожі (≈ $6 600)",
+   "link": "https://t.me/autofocus_ua_tg/76611",
+   "photo": "data/cars/15544.jpg",
    "photos": [
-    "data/cars/15078.jpg"
+    "data/cars/15544.jpg"
    ]
-  },
-  {
-   "title": "BMW X5",
-   "year": 2020,
-   "price_usd": 38500,
-   "city": "",
-   "pct": 19,
-   "market_usd": 47550,
-   "why": "на 19% дешевше за схожі (≈ $47 550)",
-   "link": "https://t.me/robota_in_uzhgorod/27098",
-   "photo": "data/cars/15086.jpg",
-   "photos": [
-    "data/cars/15086.jpg"
-   ]
-  },
-  {
-   "title": "Skoda Superb",
-   "year": 2012,
-   "price_usd": 7200,
-   "city": "Одеса",
-   "pct": 19,
-   "market_usd": 8900,
-   "why": "на 19% дешевше за схожі (≈ $8 900)",
-   "link": "https://t.me/avtobazar_group/234561",
-   "photo": "",
-   "photos": []
-  },
-  {
-   "title": "Jeep Compass",
-   "year": 2023,
-   "price_usd": 16700,
-   "city": "Харків",
-   "pct": 19,
-   "market_usd": 20600,
-   "why": "на 19% дешевше за схожі (≈ $20 600)",
-   "link": "https://t.me/avto_kh/106704",
-   "photo": "",
-   "photos": []
   },
   {
    "title": "Mercedes-Benz S-Class",
@@ -557,6 +491,58 @@
    "photo": "data/cars/15402.jpg",
    "photos": [
     "data/cars/15402.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Land Cruiser Prado",
+   "year": 2007,
+   "price_usd": 13500,
+   "city": "Харків",
+   "pct": 15,
+   "market_usd": 15900,
+   "why": "на 15% дешевше за схожі (≈ $15 900)",
+   "link": "https://t.me/avtobazar_group/234875",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Mercedes-Benz GLS-Class",
+   "year": 2019,
+   "price_usd": 47000,
+   "city": "",
+   "pct": 15,
+   "market_usd": 55300,
+   "why": "на 15% дешевше за схожі (≈ $55 300)",
+   "link": "https://t.me/kievavto2/152688",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Mercedes-Benz GLS-Class",
+   "year": 2022,
+   "price_usd": 67900,
+   "city": "Одеса",
+   "pct": 15,
+   "market_usd": 79900,
+   "why": "на 15% дешевше за схожі (≈ $79 900)",
+   "link": "https://t.me/odesaplatinumauto/9336",
+   "photo": "data/cars/15444.jpg",
+   "photos": [
+    "data/cars/15444.jpg"
+   ]
+  },
+  {
+   "title": "Infiniti Q50",
+   "year": 2019,
+   "price_usd": 15900,
+   "city": "",
+   "pct": 15,
+   "market_usd": 18700,
+   "why": "на 15% дешевше за схожі (≈ $18 700)",
+   "link": "https://t.me/autobazarchernivtsi/44579",
+   "photo": "data/cars/15533.jpg",
+   "photos": [
+    "data/cars/15533.jpg"
    ]
   }
  ]
