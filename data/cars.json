@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:07:49+00:00",
+ "updated": "2026-12-31T21:07:50+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -14,20 +14,6 @@
    "photo": "data/cars/15448.jpg",
    "photos": [
     "data/cars/15448.jpg"
-   ]
-  },
-  {
-   "title": "Toyota Camry",
-   "year": 2017,
-   "price_usd": 14490,
-   "city": "Київ",
-   "pct": 32,
-   "market_usd": 21300,
-   "why": "на 32% дешевше за схожі (≈ $21 300)",
-   "link": "https://t.me/autofocus_ua_tg/76294",
-   "photo": "data/cars/15172.jpg",
-   "photos": [
-    "data/cars/15172.jpg"
    ]
   },
   {
@@ -363,6 +349,20 @@
    "photo": "data/cars/15338.jpg",
    "photos": [
     "data/cars/15338.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Jetta",
+   "year": 2007,
+   "price_usd": 3600,
+   "city": "",
+   "pct": 29,
+   "market_usd": 5050,
+   "why": "на 29% дешевше за схожі (≈ $5 050)",
+   "link": "https://t.me/ua_autobazar/80669",
+   "photo": "data/cars/15619.jpg",
+   "photos": [
+    "data/cars/15619.jpg"
    ]
   },
   {
