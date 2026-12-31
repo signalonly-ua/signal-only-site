@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-31T08:37:22+00:00",
+ "updated": "2026-12-31T09:37:25+00:00",
  "news": [
+  {
+   "title": "Перед Новим роком в Одеському зоопарку народилися дві козочки",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/odesa/1472122-pered-novim-rokom-v-odeskomu-zooparku-narodilisa-dvi-kozocki/",
+   "photo": "data/news/6ebb501f8f6e.jpg",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Як врятувати пересолений салат, м'ясо та інші святкові страви",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/useful/k-vryatuvati-peresoleniy-salat-m-yaso-ta-1798535510.html",
+   "photo": "data/news/26165cce860d.jpg",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Зеленський вручив держнагороди медикам у центрі трансплантології імені Шалімова",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4200589-zelenskij-vruciv-derznagorodi-medikam-u-centri-transplantologii-imeni-salimova.html",
+   "photo": "data/news/ef9760b9bb3b.jpg",
+   "date": "2026-12-31"
+  },
   {
    "title": "Кому циганський гороскоп пророкує удачу на весь 2027 рік: таких щасливців аж п’ять",
    "source": "ТСН",
    "link": "https://tsn.ua/other/komu-tsyhanskyy-horoskop-prorokuye-udachu-na-ves-2027-rik-takykh-shchaslyvtsiv-az-piat-3255903.html",
    "photo": "data/news/4b715587b7f1.jpg",
    "date": "2026-12-31"
-  },
-  {
-   "title": "У Віталія Лобача і його дружини народилася друга дитина: як співак назвав доньку й фото з виписування",
-   "source": "ТСН",
-   "link": "https://tsn.ua/glamur/u-vitaliia-lobacha-i-yoho-druzyny-narodylasia-druha-dytyna-iak-spivak-nazvav-donku-y-foto-z-vypysuvannia-3256879.html",
-   "photo": "data/news/cde54319b09f.jpg",
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Зеленський відзначив нагородами та присвоїв почесні звання 53 працівникам системи охорони здоров’я",
-   "source": "Укрінформ: суспільство",
-   "link": "https://www.ukrinform.ua/rubric-society/4200510-zelenskij-vidznaciv-nagorodami-ta-prisvoiv-pocesni-zvanna-53-pracivnikam-sistemi-ohoroni-zdorova.html",
-   "photo": "data/news/045805394d89.jpg",
-   "date": "2026-12-31"
-  },
-  {
-   "title": "У Чернівцях патрульний врятував собаку, який застряг серед замерзлого озера (Відео)",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/chernivtsi/1471985-u-cernivcah-patrulnij-vratuvav-sobaku-akij-buv-sered-zamerzlogo-ozera/",
-   "photo": "data/news/105940ad43bd.jpg",
-   "date": "2026-12-30"
   }
  ]
 }

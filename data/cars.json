@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:07:47+00:00",
+ "updated": "2026-12-31T09:07:48+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -41,10 +41,7 @@
    "link": "https://t.me/PerekupiKievLive/4409",
    "photo": "data/cars/15448.jpg",
    "photos": [
-    "data/cars/15448.jpg",
-    "data/cars/15448_2.jpg",
-    "data/cars/15448_3.jpg",
-    "data/cars/15448_4.jpg"
+    "data/cars/15448.jpg"
    ]
   },
   {
@@ -59,20 +56,6 @@
    "photo": "data/cars/15172.jpg",
    "photos": [
     "data/cars/15172.jpg"
-   ]
-  },
-  {
-   "title": "Volkswagen Atlas",
-   "year": 2019,
-   "price_usd": 12800,
-   "city": "Київ",
-   "pct": 26,
-   "market_usd": 17300,
-   "why": "на 26% дешевше за схожі (≈ $17 300)",
-   "link": "https://t.me/kievavto2/152548",
-   "photo": "data/cars/15062.jpg",
-   "photos": [
-    "data/cars/15062.jpg"
    ]
   },
   {
@@ -241,6 +224,23 @@
    "photo": "data/cars/15193.jpg",
    "photos": [
     "data/cars/15193.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz E-Class",
+   "year": 2007,
+   "price_usd": 3600,
+   "city": "",
+   "pct": 55,
+   "market_usd": 8000,
+   "why": "на 55% дешевше за схожі (≈ $8 000)",
+   "link": "https://t.me/autobazar_kharkiv/45964",
+   "photo": "data/cars/15527.jpg",
+   "photos": [
+    "data/cars/15527.jpg",
+    "data/cars/15527_2.jpg",
+    "data/cars/15527_3.jpg",
+    "data/cars/15527_4.jpg"
    ]
   },
   {
