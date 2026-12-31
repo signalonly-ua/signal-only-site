@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-31T01:37:22+00:00",
+ "updated": "2026-12-31T02:37:23+00:00",
  "news": [
+  {
+   "title": "Зеленський відзначив нагородами та присвоїв почесні звання 53 працівникам системи охорони здоров’я",
+   "source": "Укрінформ",
+   "link": "https://www.ukrinform.ua/rubric-society/4200510-zelenskij-vidznaciv-nagorodami-ta-prisvoiv-pocesni-zvanna-53-pracivnikam-sistemi-ohoroni-zdorova.html",
+   "photo": "data/news/045805394d89.jpg",
+   "date": "2026-12-31"
+  },
   {
    "title": "У Чернівцях патрульний врятував собаку, який застряг серед замерзлого озера (Відео)",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "РБК-Україна",
    "link": "https://www.rbc.ua/rus/news/100-000-grn-peremogu-turniri-one-point-lytvyn-1798635045.html",
    "photo": "data/news/bef23003b0fe.jpg",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Як врятувати холодець, якщо він не застиг за ніч або вийшов пересоленим",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/deliciously/k-vryatuvati-holodets-kshcho-vin-zastig-nich-1798489921.html",
-   "photo": "data/news/df86aa051685.jpg",
    "date": "2026-12-30"
   }
  ]
