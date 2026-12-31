@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-31T13:07:48+00:00",
+ "updated": "2026-12-31T17:07:49+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
-  {
-   "title": "Toyota Camry",
-   "year": 2021,
-   "price_usd": 14500,
-   "city": "Київ",
-   "pct": 49,
-   "market_usd": 28450,
-   "why": "на 49% дешевше за схожі (≈ $28 450)",
-   "link": "https://t.me/avtobazar_group/234654",
-   "photo": "data/cars/15151.jpg",
-   "photos": [
-    "data/cars/15151.jpg"
-   ]
-  },
   {
    "title": "Tesla Model 3",
    "year": 2021,
@@ -129,17 +115,17 @@
    ]
   },
   {
-   "title": "Toyota Land Cruiser",
-   "year": 2022,
-   "price_usd": 59500,
+   "title": "Audi A3",
+   "year": 2013,
+   "price_usd": 8900,
    "city": "Київ",
-   "pct": 18,
-   "market_usd": 72550,
-   "why": "на 18% дешевше за схожі (≈ $72 550)",
-   "link": "https://t.me/imperiya_auto/96490",
-   "photo": "data/cars/15141.jpg",
+   "pct": 19,
+   "market_usd": 11000,
+   "why": "на 19% дешевше за схожі (≈ $11 000)",
+   "link": "https://t.me/imperiya_auto/96654",
+   "photo": "data/cars/15592.jpg",
    "photos": [
-    "data/cars/15141.jpg"
+    "data/cars/15592.jpg"
    ]
   },
   {
@@ -168,20 +154,6 @@
    "photo": "data/cars/15410.jpg",
    "photos": [
     "data/cars/15410.jpg"
-   ]
-  },
-  {
-   "title": "Audi A6",
-   "year": 2018,
-   "price_usd": 9940,
-   "city": "Луцьк",
-   "pct": 59,
-   "market_usd": 24250,
-   "why": "на 59% дешевше за схожі (≈ $24 250)",
-   "link": "https://t.me/lutsk_autobazar/33557",
-   "photo": "data/cars/15159.jpg",
-   "photos": [
-    "data/cars/15159.jpg"
    ]
   },
   {
@@ -272,6 +244,34 @@
    ]
   },
   {
+   "title": "Opel Insignia",
+   "year": 2009,
+   "price_usd": 3400,
+   "city": "",
+   "pct": 48,
+   "market_usd": 6550,
+   "why": "на 48% дешевше за схожі (≈ $6 550)",
+   "link": "https://t.me/autobazarlvivua/49228",
+   "photo": "data/cars/15603.jpg",
+   "photos": [
+    "data/cars/15603.jpg"
+   ]
+  },
+  {
+   "title": "Volkswagen Passat",
+   "year": 2005,
+   "price_usd": 2300,
+   "city": "",
+   "pct": 48,
+   "market_usd": 4400,
+   "why": "на 48% дешевше за схожі (≈ $4 400)",
+   "link": "https://t.me/autobazarvinnytsia/46512",
+   "photo": "data/cars/15608.jpg",
+   "photos": [
+    "data/cars/15608.jpg"
+   ]
+  },
+  {
    "title": "Ford C-Max",
    "year": 2010,
    "price_usd": 3200,
@@ -314,6 +314,44 @@
    ]
   },
   {
+   "title": "Porsche Cayenne",
+   "year": 2011,
+   "price_usd": 12499,
+   "city": "Тернопіль",
+   "pct": 37,
+   "market_usd": 19850,
+   "why": "на 37% дешевше за схожі (≈ $19 850)",
+   "link": "https://t.me/kievavto2/152844",
+   "photo": "data/cars/15595.jpg",
+   "photos": [
+    "data/cars/15595.jpg"
+   ]
+  },
+  {
+   "title": "Toyota Camry",
+   "year": 2008,
+   "price_usd": 5000,
+   "city": "Харків",
+   "pct": 35,
+   "market_usd": 7700,
+   "why": "на 35% дешевше за схожі (≈ $7 700)",
+   "link": "https://t.me/autoparkua4/85686",
+   "photo": "",
+   "photos": []
+  },
+  {
+   "title": "Mitsubishi Lancer",
+   "year": 2008,
+   "price_usd": 3290,
+   "city": "",
+   "pct": 35,
+   "market_usd": 5050,
+   "why": "на 35% дешевше за схожі (≈ $5 050)",
+   "link": "https://t.me/autofocus_ua_tg/76672",
+   "photo": "",
+   "photos": []
+  },
+  {
    "title": "ВАЗ / Lada 2107",
    "year": 2007,
    "price_usd": 2499,
@@ -339,20 +377,6 @@
    "photo": "data/cars/15432.jpg",
    "photos": [
     "data/cars/15432.jpg"
-   ]
-  },
-  {
-   "title": "Renault Scenic",
-   "year": 2011,
-   "price_usd": 5300,
-   "city": "",
-   "pct": 22,
-   "market_usd": 6800,
-   "why": "на 22% дешевше за схожі (≈ $6 800)",
-   "link": "https://t.me/auto_ua777/25527",
-   "photo": "data/cars/15136.jpg",
-   "photos": [
-    "data/cars/15136.jpg"
    ]
   },
   {
@@ -438,6 +462,20 @@
    ]
   },
   {
+   "title": "BMW 5 Series",
+   "year": 2003,
+   "price_usd": 6100,
+   "city": "Полтава",
+   "pct": 19,
+   "market_usd": 7550,
+   "why": "на 19% дешевше за схожі (≈ $7 550)",
+   "link": "https://t.me/autobazar_kharkiv/45972",
+   "photo": "data/cars/15607.jpg",
+   "photos": [
+    "data/cars/15607.jpg"
+   ]
+  },
+  {
    "title": "Jeep Renegade",
    "year": 2018,
    "price_usd": 11100,
@@ -516,34 +554,6 @@
    "link": "https://t.me/kievavto2/152688",
    "photo": "",
    "photos": []
-  },
-  {
-   "title": "Mercedes-Benz GLS-Class",
-   "year": 2022,
-   "price_usd": 67900,
-   "city": "Одеса",
-   "pct": 15,
-   "market_usd": 79900,
-   "why": "на 15% дешевше за схожі (≈ $79 900)",
-   "link": "https://t.me/odesaplatinumauto/9336",
-   "photo": "data/cars/15444.jpg",
-   "photos": [
-    "data/cars/15444.jpg"
-   ]
-  },
-  {
-   "title": "Infiniti Q50",
-   "year": 2019,
-   "price_usd": 15900,
-   "city": "",
-   "pct": 15,
-   "market_usd": 18700,
-   "why": "на 15% дешевше за схожі (≈ $18 700)",
-   "link": "https://t.me/autobazarchernivtsi/44579",
-   "photo": "data/cars/15533.jpg",
-   "photos": [
-    "data/cars/15533.jpg"
-   ]
   }
  ]
 }
