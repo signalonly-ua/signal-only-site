@@ -1,56 +1,4 @@
 {
- "2026-12-31": {
-  "avatar_cars_20261231": {
-   "slot": "16:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Kia Ceed · 2008",
-     "price": "$2 500",
-     "pct": 55,
-     "link": "https://t.me/autobazarkropyvnytskyiua/37015",
-     "photo": "data/cars/15193.jpg"
-    },
-    {
-     "place": 2,
-     "title": "BMW 3 Series · 1998",
-     "price": "$2 300",
-     "pct": 43,
-     "link": "https://t.me/autobazarlvivua/49091",
-     "photo": "data/cars/14952.jpg"
-    },
-    {
-     "place": 3,
-     "title": "Ford C-Max · 2010",
-     "price": "$3 200",
-     "pct": 42,
-     "link": "https://t.me/autobazarlvivua/49158",
-     "photo": "data/cars/15216.jpg"
-    }
-   ]
-  },
-  "avatar_cars2_20261231": {
-   "slot": "20:15",
-   "cars": [
-    {
-     "place": 1,
-     "title": "Audi Q7 · 2006",
-     "price": "$7 000",
-     "pct": 35,
-     "link": "https://t.me/autobazardnepr/46512",
-     "photo": "data/cars/14983.jpg"
-    },
-    {
-     "place": 2,
-     "title": "ВАЗ / Lada 2107 · 2007",
-     "price": "$2 499",
-     "pct": 34,
-     "link": "https://t.me/autobazarcherkasyua/35980",
-     "photo": "data/cars/15338.jpg"
-    }
-   ]
-  }
- },
  "2027-01-01": {
   "avatar_cars_20270101": {
    "slot": "16:15",
@@ -151,6 +99,58 @@
      "pct": 21,
      "link": "https://t.me/autofocus_ua_tg/76328",
      "photo": "data/cars/15218.jpg"
+    }
+   ]
+  }
+ },
+ "2027-01-03": {
+  "avatar_cars_20270103": {
+   "slot": "16:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "BMW 5 Series · 2005",
+     "price": "$3 800",
+     "pct": 50,
+     "link": "https://t.me/autobazarkhersonua/33476",
+     "photo": "data/cars/15701.jpg"
+    },
+    {
+     "place": 2,
+     "title": "BMW 5 Series · 2003",
+     "price": "$3 999",
+     "pct": 48,
+     "link": "https://t.me/autobazarchernihivua/36492",
+     "photo": "data/cars/15555.jpg"
+    },
+    {
+     "place": 3,
+     "title": "Volkswagen Passat · 2008",
+     "price": "$4 399",
+     "pct": 25,
+     "link": "https://t.me/prodazhavtoif/13934",
+     "photo": "data/cars/15641.jpg"
+    }
+   ]
+  },
+  "avatar_cars2_20270103": {
+   "slot": "20:15",
+   "cars": [
+    {
+     "place": 1,
+     "title": "Audi A8 · 2012",
+     "price": "$7 100",
+     "pct": 49,
+     "link": "https://t.me/ua_autobazar/80639",
+     "photo": "data/cars/15547.jpg"
+    },
+    {
+     "place": 2,
+     "title": "Renault Megane · 2011",
+     "price": "$5 290",
+     "pct": 20,
+     "link": "https://t.me/autofocus_ua_tg/76611",
+     "photo": "data/cars/15544.jpg"
     }
    ]
   }
