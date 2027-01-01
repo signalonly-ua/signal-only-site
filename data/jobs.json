@@ -1,7 +1,52 @@
 {
- "updated": "2027-01-01T19:10:34+00:00",
+ "updated": "2027-01-01T21:10:34+00:00",
  "bot": "https://t.me/SignalJobsUA_bot",
  "jobs": [
+  {
+   "position": "Кухар",
+   "city": "Київ",
+   "district": "Дніпровський р-н",
+   "salary": "",
+   "employment": "",
+   "date": "2027-01-01T20:55:22+00:00",
+   "link": "https://t.me/kyiv_jobs/17148"
+  },
+  {
+   "position": "Прибиральник",
+   "city": "Київ",
+   "district": "Дарницький р-н",
+   "salary": "800 грн",
+   "employment": "",
+   "date": "2027-01-01T20:50:19+00:00",
+   "link": "https://t.me/kiev_rabota8/70274"
+  },
+  {
+   "position": "Пакувальник",
+   "city": "",
+   "district": "",
+   "salary": "",
+   "employment": "",
+   "date": "2027-01-01T20:37:27+00:00",
+   "link": "https://t.me/robota_odesa4/54286"
+  },
+  {
+   "position": "Електрик",
+   "city": "Івано-Франківськ",
+   "district": "",
+   "salary": "від 50 000 грн",
+   "employment": "",
+   "date": "2027-01-01T19:33:30+00:00",
+   "link": "https://t.me/rabotaq_podrabotkaq_if/33173"
+  },
+  {
+   "position": "Автослюсар, Вантажник",
+   "city": "Запоріжжя",
+   "district": "",
+   "salary": "від 25 000 грн",
+   "employment": "",
+   "date": "2027-01-01T19:28:21+00:00",
+   "link": "https://t.me/zaporozhe_robota_vakansii/8015"
+  },
   {
    "position": "Пакувальник",
    "city": "Київ",
@@ -136,51 +181,6 @@
    "employment": "Повна зайнятість · Позмінно",
    "date": "2027-01-01T16:13:53+00:00",
    "link": "https://t.me/workua_kyiv/94888"
-  },
-  {
-   "position": "Продавець-консультант",
-   "city": "Запоріжжя",
-   "district": "",
-   "salary": "",
-   "employment": "Повна зайнятість",
-   "date": "2027-01-01T16:00:59+00:00",
-   "link": "https://t.me/workua_zaporizhzhya/66953"
-  },
-  {
-   "position": "Помічник керівника",
-   "city": "Полтава",
-   "district": "",
-   "salary": "від 18 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2027-01-01T16:00:59+00:00",
-   "link": "https://t.me/workua_poltava/63659"
-  },
-  {
-   "position": "Продавець",
-   "city": "Миколаїв",
-   "district": "",
-   "salary": "від 18 000 грн",
-   "employment": "Повна зайнятість · Позмінно (4/2)",
-   "date": "2027-01-01T16:00:59+00:00",
-   "link": "https://t.me/workua_mykolaiv/54262"
-  },
-  {
-   "position": "Водій, Вантажник",
-   "city": "Кропивницький",
-   "district": "",
-   "salary": "від 60 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2027-01-01T16:00:58+00:00",
-   "link": "https://t.me/workua_kropyvnytskyi/52754"
-  },
-  {
-   "position": "Юрист",
-   "city": "Тернопіль",
-   "district": "",
-   "salary": "від 25 000 грн",
-   "employment": "Повна зайнятість",
-   "date": "2027-01-01T15:50:33+00:00",
-   "link": "https://t.me/workua_ternopil/67350"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:07:52+00:00",
+ "updated": "2027-01-01T21:07:53+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -143,6 +143,20 @@
    "photo": "data/cars/15659.jpg",
    "photos": [
     "data/cars/15659.jpg"
+   ]
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2005,
+   "price_usd": 3800,
+   "city": "",
+   "pct": 50,
+   "market_usd": 7600,
+   "why": "на 50% дешевше за схожі (≈ $7 600)",
+   "link": "https://t.me/autobazarkhersonua/33476",
+   "photo": "data/cars/15701.jpg",
+   "photos": [
+    "data/cars/15701.jpg"
    ]
   },
   {
@@ -296,6 +310,20 @@
    ]
   },
   {
+   "title": "Mercedes-Benz E-Class",
+   "year": 2001,
+   "price_usd": 3200,
+   "city": "Івано-Франківськ",
+   "pct": 29,
+   "market_usd": 4500,
+   "why": "на 29% дешевше за схожі (≈ $4 500)",
+   "link": "https://t.me/prodazhavtoif/13962",
+   "photo": "data/cars/15705.jpg",
+   "photos": [
+    "data/cars/15705.jpg"
+   ]
+  },
+  {
    "title": "Audi A4 Allroad",
    "year": 2016,
    "price_usd": 12999,
@@ -321,6 +349,20 @@
    "photo": "data/cars/15641.jpg",
    "photos": [
     "data/cars/15641.jpg"
+   ]
+  },
+  {
+   "title": "BMW 5 Series",
+   "year": 2014,
+   "price_usd": 10800,
+   "city": "",
+   "pct": 24,
+   "market_usd": 14200,
+   "why": "на 24% дешевше за схожі (≈ $14 200)",
+   "link": "https://t.me/autobazarlvivua/49263",
+   "photo": "data/cars/15711.jpg",
+   "photos": [
+    "data/cars/15711.jpg"
    ]
   },
   {
@@ -378,20 +420,6 @@
    ]
   },
   {
-   "title": "Mercedes-Benz S-Class",
-   "year": 2008,
-   "price_usd": 9100,
-   "city": "",
-   "pct": 19,
-   "market_usd": 11250,
-   "why": "на 19% дешевше за схожі (≈ $11 250)",
-   "link": "https://t.me/ua_autobazar/80542",
-   "photo": "data/cars/15356.jpg",
-   "photos": [
-    "data/cars/15356.jpg"
-   ]
-  },
-  {
    "title": "BMW 5 Series",
    "year": 2003,
    "price_usd": 6100,
@@ -445,6 +473,20 @@
    "photo": "data/cars/15672.jpg",
    "photos": [
     "data/cars/15672.jpg"
+   ]
+  },
+  {
+   "title": "Mazda CX-5",
+   "year": 2018,
+   "price_usd": 16800,
+   "city": "",
+   "pct": 16,
+   "market_usd": 20000,
+   "why": "на 16% дешевше за схожі (≈ $20 000)",
+   "link": "https://t.me/autobazar_odessa/53459",
+   "photo": "data/cars/15704.jpg",
+   "photos": [
+    "data/cars/15704.jpg"
    ]
   },
   {
