@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T10:37:28+00:00",
+ "updated": "2027-01-01T11:37:23+00:00",
  "news": [
+  {
+   "title": "На Тернопільщині першою у новорічну ніч народилася дівчинка",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/ternopil/1472509-persou-na-ternopilsini-u-novoricnu-nic-narodilasa-divcinka/",
+   "photo": "data/news/568e30635c99.jpg",
+   "date": "2027-01-01"
+  },
   {
    "title": "У перші години 2027 року в пологовому відділенні першої лікарні Житомира народилися 2 хлопчики",
    "source": "Суспільне",
@@ -20,13 +27,6 @@
    "source": "УНІАН",
    "link": "https://www.unian.ua/curiosities/7-rechey-vid-yakih-vidmovlyayutsya-shchaslivi-lyudi-shcho-nazvali-psihologi-13608621.html",
    "photo": "data/news/f8dfa9116b99.jpg",
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Відома українська ведуча народила другого сина: перше фото малюка",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/lite/stars/ivanna-onufriychuk-vdruge-stala-mamoyu-foto-novonarodzhenogo-sina-13608504.html",
-   "photo": "data/news/33bdb9aa6a17.jpg",
    "date": "2026-12-31"
   }
  ]
