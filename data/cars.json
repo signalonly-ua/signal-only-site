@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:07:51+00:00",
+ "updated": "2027-01-01T09:07:51+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -73,20 +73,6 @@
    ]
   },
   {
-   "title": "Audi Q7",
-   "year": 2016,
-   "price_usd": 20500,
-   "city": "Київ",
-   "pct": 19,
-   "market_usd": 25300,
-   "why": "на 19% дешевше за схожі (≈ $25 300)",
-   "link": "https://t.me/kievavto2/152643",
-   "photo": "data/cars/15203.jpg",
-   "photos": [
-    "data/cars/15203.jpg"
-   ]
-  },
-  {
    "title": "BMW X3",
    "year": 2009,
    "price_usd": 8499,
@@ -154,20 +140,6 @@
    "photo": "data/cars/15454.jpg",
    "photos": [
     "data/cars/15454.jpg"
-   ]
-  },
-  {
-   "title": "Kia Ceed",
-   "year": 2008,
-   "price_usd": 2500,
-   "city": "",
-   "pct": 55,
-   "market_usd": 5550,
-   "why": "на 55% дешевше за схожі (≈ $5 550)",
-   "link": "https://t.me/autobazarkropyvnytskyiua/37015",
-   "photo": "data/cars/15193.jpg",
-   "photos": [
-    "data/cars/15193.jpg"
    ]
   },
   {
@@ -476,20 +448,6 @@
    ]
   },
   {
-   "title": "Jeep Renegade",
-   "year": 2018,
-   "price_usd": 11100,
-   "city": "Харків",
-   "pct": 18,
-   "market_usd": 13550,
-   "why": "на 18% дешевше за схожі (≈ $13 550)",
-   "link": "https://t.me/avto_kh/106725",
-   "photo": "data/cars/15208.jpg",
-   "photos": [
-    "data/cars/15208.jpg"
-   ]
-  },
-  {
    "title": "Audi Q5",
    "year": 2018,
    "price_usd": 19000,
@@ -554,6 +512,34 @@
    "link": "https://t.me/kievavto2/152688",
    "photo": "",
    "photos": []
+  },
+  {
+   "title": "Mercedes-Benz GLS-Class",
+   "year": 2022,
+   "price_usd": 67900,
+   "city": "Одеса",
+   "pct": 15,
+   "market_usd": 79900,
+   "why": "на 15% дешевше за схожі (≈ $79 900)",
+   "link": "https://t.me/odesaplatinumauto/9336",
+   "photo": "data/cars/15444.jpg",
+   "photos": [
+    "data/cars/15444.jpg"
+   ]
+  },
+  {
+   "title": "Infiniti Q50",
+   "year": 2019,
+   "price_usd": 15900,
+   "city": "",
+   "pct": 15,
+   "market_usd": 18700,
+   "why": "на 15% дешевше за схожі (≈ $18 700)",
+   "link": "https://t.me/autobazarchernivtsi/44579",
+   "photo": "data/cars/15533.jpg",
+   "photos": [
+    "data/cars/15533.jpg"
+   ]
   }
  ]
 }
