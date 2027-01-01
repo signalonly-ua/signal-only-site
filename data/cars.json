@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:07:52+00:00",
+ "updated": "2027-01-01T17:07:52+00:00",
  "bot": "https://t.me/filtrautobot",
  "cars": [
   {
@@ -31,17 +31,17 @@
    ]
   },
   {
-   "title": "Audi Q8",
-   "year": 2021,
-   "price_usd": 40500,
+   "title": "Mercedes-Benz E-Class",
+   "year": 2016,
+   "price_usd": 19000,
    "city": "Київ",
    "pct": 24,
-   "market_usd": 53300,
-   "why": "на 24% дешевше за схожі (≈ $53 300)",
-   "link": "https://t.me/kievavto2/152726",
-   "photo": "data/cars/15317.jpg",
+   "market_usd": 25000,
+   "why": "на 24% дешевше за схожі (≈ $25 000)",
+   "link": "https://t.me/autoodesa/65847",
+   "photo": "data/cars/15695.jpg",
    "photos": [
-    "data/cars/15317.jpg"
+    "data/cars/15695.jpg"
    ]
   },
   {
@@ -129,20 +129,6 @@
     "data/cars/15527_2.jpg",
     "data/cars/15527_3.jpg",
     "data/cars/15527_4.jpg"
-   ]
-  },
-  {
-   "title": "Audi A6",
-   "year": 2017,
-   "price_usd": 7900,
-   "city": "",
-   "pct": 54,
-   "market_usd": 17150,
-   "why": "на 54% дешевше за схожі (≈ $17 150)",
-   "link": "https://t.me/autobazarlvivua/49163",
-   "photo": "data/cars/15318.jpg",
-   "photos": [
-    "data/cars/15318.jpg"
    ]
   },
   {
@@ -282,17 +268,17 @@
    "photos": []
   },
   {
-   "title": "ВАЗ / Lada 2107",
-   "year": 2007,
-   "price_usd": 2499,
-   "city": "",
-   "pct": 34,
-   "market_usd": 3800,
-   "why": "на 34% дешевше за схожі (≈ $3 800)",
-   "link": "https://t.me/autobazarcherkasyua/35980",
-   "photo": "data/cars/15338.jpg",
+   "title": "Nissan Rogue",
+   "year": 2017,
+   "price_usd": 8900,
+   "city": "Рівне",
+   "pct": 33,
+   "market_usd": 13300,
+   "why": "на 33% дешевше за схожі (≈ $13 300)",
+   "link": "https://t.me/avtobazar_group/235636",
+   "photo": "data/cars/15693.jpg",
    "photos": [
-    "data/cars/15338.jpg"
+    "data/cars/15693.jpg"
    ]
   },
   {
@@ -335,20 +321,6 @@
    "photo": "data/cars/15641.jpg",
    "photos": [
     "data/cars/15641.jpg"
-   ]
-  },
-  {
-   "title": "Audi A4",
-   "year": 2015,
-   "price_usd": 10900,
-   "city": "Вінниця",
-   "pct": 22,
-   "market_usd": 13950,
-   "why": "на 22% дешевше за схожі (≈ $13 950)",
-   "link": "https://t.me/sgaevskiy/29430",
-   "photo": "data/cars/15301.jpg",
-   "photos": [
-    "data/cars/15301.jpg"
    ]
   },
   {
@@ -459,6 +431,20 @@
    "photo": "data/cars/15402.jpg",
    "photos": [
     "data/cars/15402.jpg"
+   ]
+  },
+  {
+   "title": "Mercedes-Benz Sprinter",
+   "year": 2005,
+   "price_usd": 8000,
+   "city": "",
+   "pct": 16,
+   "market_usd": 9500,
+   "why": "на 16% дешевше за схожі (≈ $9 500)",
+   "link": "https://t.me/robota_in_uzhgorod/27210",
+   "photo": "data/cars/15672.jpg",
+   "photos": [
+    "data/cars/15672.jpg"
    ]
   },
   {
