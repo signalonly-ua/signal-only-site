@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T18:37:23+00:00",
+ "updated": "2027-01-01T19:37:24+00:00",
  "news": [
+  {
+   "title": "А тепер чесно. Чого вам час позбутися, щоб стати щасливішими",
+   "source": "NV",
+   "link": "https://nv.ua/ukr/blogs/zhittyevi-poradi-olga-rudnyeva-pro-te-koli-chas-vidpuskati-zayve-shchob-stati-shchaslivishimi-50672325.html",
+   "photo": "data/news/7db127902071.jpg",
+   "date": "2027-01-01"
+  },
   {
    "title": "«Два свята в один день»: у Кропивницькому напередодні та в перший день нового року народилися п'ятеро немовлят",
    "source": "Суспільне",
@@ -21,13 +28,6 @@
    "link": "https://tsn.ua/tsikavinki/turysty-pomityly-v-lisi-neprymitnu-banku-znakhidka-prynesla-yim-milyonnu-vynahorodu-3235115.html",
    "photo": "data/news/42d20d2be705.jpg",
    "date": "2027-01-01"
-  },
-  {
-   "title": "Як врятувати пересолений салат, м'ясо та інші святкові страви",
-   "source": "РБК-Україна",
-   "link": "https://styler.rbc.ua/rus/useful/k-vryatuvati-peresoleniy-salat-m-yaso-ta-1798535510.html",
-   "photo": "data/news/26165cce860d.jpg",
-   "date": "2026-12-31"
   }
  ]
 }
