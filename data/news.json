@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-01T15:37:23+00:00",
+ "updated": "2027-01-01T16:37:23+00:00",
  "news": [
+  {
+   "title": "«Рік буде вдалим»: в новорічну ніч у Луцьку народилися троє малюків",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/lutsk/1472562-rik-bude-vdalim-v-novoricnu-nic-u-lucku-narodilisa-troe-malukiv/",
+   "photo": "data/news/877e9f84d3fb.jpg",
+   "date": "2027-01-01"
+  },
   {
    "title": "Чотирьох рятувальників Харківського гарнізону ДСНС відзначили державними нагородами",
    "source": "Суспільне",
    "link": "https://suspilne.media/kharkiv/1472602-cotiroh-ratuvalnikiv-harkivskogo-garnizonu-dsns-vidznacili-derzavnimi-nagorodami/",
    "photo": "data/news/2801dcaba617.jpg",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "В Мукачеві першою в новому році народилася дівчинка",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/uzhhorod/1472603-v-mukacevi-persou-v-novomu-roci-narodilasa-divcinka/",
-   "photo": "data/news/e26ae84685d7.jpg",
    "date": "2027-01-01"
   },
   {
@@ -23,10 +23,10 @@
    "date": "2027-01-01"
   },
   {
-   "title": "7 речей, на які щасливі люди ніколи не погоджуються",
-   "source": "УНІАН",
-   "link": "https://www.unian.ua/curiosities/7-rechey-vid-yakih-vidmovlyayutsya-shchaslivi-lyudi-shcho-nazvali-psihologi-13608621.html",
-   "photo": "data/news/f8dfa9116b99.jpg",
+   "title": "Як врятувати пересолений салат, м'ясо та інші святкові страви",
+   "source": "РБК-Україна",
+   "link": "https://styler.rbc.ua/rus/useful/k-vryatuvati-peresoleniy-salat-m-yaso-ta-1798535510.html",
+   "photo": "data/news/26165cce860d.jpg",
    "date": "2026-12-31"
   }
  ]
