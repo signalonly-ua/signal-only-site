@@ -1,6 +1,20 @@
 {
- "updated": "2027-01-02T08:37:22+00:00",
+ "updated": "2027-01-02T09:37:23+00:00",
  "news": [
+  {
+   "title": "Айлін, Ервін та Мія: у пологових Черкас назвали популярні імена малюків, які народилися в грудні",
+   "source": "Суспільне",
+   "link": "https://suspilne.media/cherkasy/1472731-ajlin-ervin-ta-mia-u-pologovih-cerkas-nazvali-popularni-imena-malukiv-aki-narodilisa-v-grudni/",
+   "photo": "data/news/e28d70d7fc00.jpg",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Для трьох знаків Зодіаку новий тиждень стане найщасливішим у році",
+   "source": "УНІАН",
+   "link": "https://www.unian.ua/lite/astrology/goroskop-na-tizhden-ci-znaki-zodiaku-stanut-nayshchaslivishimi-13609509.html",
+   "photo": "data/news/86c9bc83e9e0.jpg",
+   "date": "2027-01-02"
+  },
   {
    "title": "Три корисні звички, які тренерка \"Зважених та щасливих\" Марина Боржемська радить сформувати у 2027 році",
    "source": "РБК-Україна",
@@ -13,13 +27,6 @@
    "source": "Суспільне",
    "link": "https://suspilne.media/kropyvnytskiy/1472618-dva-svata-v-odin-den-u-kropivnickomu-naperedodni-ta-v-persij-den-novogo-roku-narodilisa-patero-nemovlat/",
    "photo": "data/news/82872749ca6a.jpg",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "«Рік буде вдалим»: в новорічну ніч у Луцьку народилися троє малюків",
-   "source": "Суспільне",
-   "link": "https://suspilne.media/lutsk/1472562-rik-bude-vdalim-v-novoricnu-nic-u-lucku-narodilisa-troe-malukiv/",
-   "photo": "data/news/877e9f84d3fb.jpg",
    "date": "2027-01-01"
   }
  ]
